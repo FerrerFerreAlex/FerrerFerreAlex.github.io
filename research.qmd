@@ -297,6 +297,65 @@ Overhangs need support material, so we penalize them directly in the optimizatio
 :::
 :::
 
+### Connectivity: no enclosed voids
+
+A design that traps closed cavities cannot be cleaned of powder or resin after printing. We impose connectivity of the void phase with a level-set and topological-derivative strategy, so that every hole reaches the boundary ([SMO 2026](https://link.springer.com/article/10.1007/s00158-026-04327-5), with G. C. Andrade, A. Donoso and D. Ruiz).
+
+::: {.video-grid}
+::: {.video-card}
+```{=html}
+<video class="media-fixed" src="images/connectivity/connectivity_eigen_1e-3.mp4" poster="images/connectivity/connectivity_eigen_1e-3.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+Maximizing the first eigenvalue in 3D with a connectivity constraint: a tree-like design without enclosed voids.
+:::
+::: {.video-card}
+```{=html}
+<video class="media-fixed" src="images/connectivity/connectivity_benchmarkIII_zcut.mp4" poster="images/connectivity/connectivity_benchmarkIII_zcut.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+3D benchmark, cut along z to show that the interior stays open.
+:::
+::: {.video-card}
+```{=html}
+<video class="media-fixed" src="images/connectivity/connectivity_bridge_case5_p01.mp4" poster="images/connectivity/connectivity_bridge_case5_p01.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+2D bridge with the connectivity constraint.
+:::
+::: {.video-card}
+```{=html}
+<video class="media-fixed" src="images/connectivity/connectivity_cantilever_case5_p02.mp4" poster="images/connectivity/connectivity_cantilever_case5_p02.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+2D cantilever with the connectivity constraint.
+:::
+:::
+
+### Topology optimization as optimal transport
+
+What if material were a cloud of particles that moves to where it is needed? In the PhD thesis of A. A. Méndez-Hernández (with I. Romero), the density is the filtered image of thousands of particles driven by a Wasserstein gradient flow, with a Modica–Mortola perimeter and a penalty that keeps the density below one. The optimal design emerges from where the particles go.
+
+::: {.video-grid}
+::: {.video-card}
+```{=html}
+<video class="media-fixed" src="images/ot/mendez_ot_particles_compliance.mp4" poster="images/ot/mendez_ot_particles_compliance.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+Compliance minimization as an optimal transport of material particles: a uniform cloud condenses into a truss of thin bars.
+:::
+::: {.video-card}
+```{=html}
+<video class="media-fixed" src="images/ot/mendez_ot_density_total_perimeter.mp4" poster="images/ot/mendez_ot_density_total_perimeter.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+The filtered density with a total-perimeter term: material separates into a hierarchical cantilever.
+:::
+:::
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+![Final particles (left) and the density they induce (right).](images/ot/mendez_ot_cantilever_particles_density.jpg){group="ot" loading="lazy"}
+:::
+::: {.g-col-12 .g-col-md-6}
+![With a heat-kernel filter the designs become crisp, with particles lining the member boundaries.](images/ot/mendez_ot_heat_kernel_particles_density.jpg){group="ot" loading="lazy"}
+:::
+:::
+
 ::: {.sims-label}
 Simulations and prototypes (click to enlarge)
 :::

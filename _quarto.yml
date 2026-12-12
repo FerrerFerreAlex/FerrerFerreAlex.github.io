@@ -9,6 +9,8 @@ project:
     - "images/stress/*.jpg"
     - "images/trajectories/*.jpg"
     - "images/tutorials/*"
+    - "images/connectivity/*.jpg"
+    - "images/ot/*.jpg"
     - "files/**"
     - "stl-viewer.js"
   render:
