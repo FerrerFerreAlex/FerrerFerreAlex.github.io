@@ -41,6 +41,8 @@ website:
         text: News
       - href: publications.qmd
         text: Publications
+      - href: talks.qmd
+        text: Talks
       - href: software.qmd
         text: Software
       - href: teaching.qmd

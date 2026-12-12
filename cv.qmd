@@ -68,9 +68,9 @@ The Marie Curie years in Paris (2018–2021), with the MMOF group of Grégoire A
 ## Selected invited talks
 
 - **Keynote**, MECOM 2021, Argentine Congress on Computational Mechanics (online). [Video](https://www.youtube.com/watch?v=byX-h1FdMdQ)
-- RICAM Special Semester on design optimization, Linz, 2025.
-- 1st GIMC–SEMNI joint workshop, Barcelona, 2025: *Dehomogenization of spatially varying complex materials*.
-- New Frontiers in Homogenization and the Fractional Laplacian, CRM, Barcelona, 2025.
+- *Additive manufacturing constraints in topology optimization.* EPFL, Lausanne, 2025; RICAM Special Semester on design optimization, Linz, 2025.
+- 1st GIMC–SEMNI joint workshop, Barcelona, 2025: *Dehomogenization of structures with spatially varying complex inclusions*.
+- New Frontiers in Homogenization and Fractional Calculus, CRM, Barcelona, 2025.
 - *Structural optimization: past and recent advances.* TU Wien, JKU Linz and Oxford PDE group, 2023.
 - *Dehomogenization: a new technique for multiscale topology optimization.* Numerical Analysis Group, Oxford, 2023; Coffee Seminar, The Queen's College, Oxford, 2023.
 - *Dehomogenization in topology optimization.* ICIAM, Tokyo, 2023.
@@ -78,16 +78,10 @@ The Marie Curie years in Paris (2018–2021), with the MMOF group of Grégoire A
 - *PDE-constrained optimization using homogenization for topology optimization and phase-field fracture.* Math to Product, Valencia, 2025.
 - *Stress minimization for lattice structures.* SIM-AM, Pavia, 2019; WCCM-ECCOMAS 2020; COMPLAS 2021; ECCOMAS 2022.
 - MS122, WCCM-ECCOMAS 2020 (online, 2021).
-- ANR-SHAPO Shape Optimization days, Grenoble, 2018; CMAP seminar, École Polytechnique, 2018; SOFIA academic workshop, 2018.
+- ANR-SHAPO Shape Optimization days, Grenoble, 2018; CMAP seminar, École Polytechnique, 2018.
 - Seminars at Universidad de Castilla-La Mancha (2017), Universidade de Lisboa (2017) and Université d'Avignon (2016).
 
-Over forty conference talks since 2015 (ECCOMAS, WCCM, WCSMO, SIM-AM, COMPLAS, CMN, ESMC, EUCCO and others).
-
-::: {.callout-note collapse="true" appearance="minimal"}
-## All talks and conferences, with slides
-
-{{< include _talks.md >}}
-:::
+Over forty conference talks since 2013 (ECCOMAS, WCCM, WCSMO, SIM-AM, COMPLAS, CMN, EUCCO and others). The full list, with slides, posters, sessions organized and talks by the group, is on the [Talks](talks.qmd) page.
 
 ## PhD juries and evaluation panels
 

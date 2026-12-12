@@ -1,0 +1,224 @@
+---
+title: "Talks"
+toc: true
+toc-location: right
+toc-title: "On this page"
+---
+
+Invited talks and seminars, conference talks, posters, the sessions I have organized, and talks given by members of the group. Slides and videos are linked when available. 45 talks since 2013.
+
+## Invited talks and seminars
+
+**2025**
+
+- **20 Nov 2025** · Seminar, EPFL, Lausanne, Switzerland. *Additive manufacturing constraints in topology optimization*. [Slides](https://docs.google.com/presentation/d/1gFIo5w3UtgUUAuMxwP1TGLxT-5K3Yp2Ukf3LVx3PHRY/edit)
+- **27–31 Oct 2025** · [RICAM Special Semester, Workshop: Advanced techniques for design optimization in engineering applications](https://www.ricam.oeaw.ac.at/specsem/specsem2025/workshop2/), Linz, Austria. *Additive manufacturing constraints in topology optimization*. [Slides](https://docs.google.com/presentation/d/1aS2Vme8QyTtRc63Qqm7TtbFU1cNDdRnXeBhMcz80L1Y/edit)
+- **24–25 Mar 2025** · [New Frontiers in Homogenization and Fractional Calculus, CRM](https://www.crm.cat/school-on-new-frontiers-in-homogenization-and-fractional-calculus/), Barcelona, Spain. *Dehomogenization in stress minimization problems*.
+- **30–31 Jan 2025** · [1st GIMC–SEMNI joint workshop](https://gimc.semni.org/), Barcelona, Spain. *Dehomogenization of structures with spatially varying complex inclusions*.
+
+**2024**
+
+- **6–8 Mar 2024** · [A 3 × 60 tour of optimal design](https://membres-ljk.imag.fr/Charles.Dapogny/180.html), Autrans, France. *Dehomogenization in stress minimization problems*.
+
+**2023**
+
+- **16 Mar 2023** · Research seminar, Institut für Analysis und Scientific Computing, TU Wien, Vienna, Austria. *Structural optimization: past and recent advances*. [Slides](https://drive.google.com/file/d/1eFBE2yl7hyMDLKxNZjwQ3x-Lpyu9mnkR/view)
+- **14 Mar 2023** · [Research seminar, Department of Mathematics, JKU Linz](https://numa.jku.at/teaching/courses/2023s/research-seminar/), Linz, Austria. *Structural optimization: past and recent advances*. [Slides](https://drive.google.com/file/d/1eFBE2yl7hyMDLKxNZjwQ3x-Lpyu9mnkR/view)
+- **8 Mar 2023** · Coffee seminar, PDE group, The Queen's College, University of Oxford, Oxford, UK. *Structural optimization: past and recent advances*. [Slides](https://drive.google.com/file/d/1lyKv2ugW6rqGJzFOQpj4Bo8AsqNngIyb/view)
+- **7 Mar 2023** · [Numerical Analysis Group, University of Oxford](https://www.maths.ox.ac.uk/node/62251), Oxford, UK. *Dehomogenization: a new technique for multi-scale topology optimization*. [Slides](https://drive.google.com/file/d/1Ns4IJ1goYpUYpOUVTrai8k_LXAWN2e2M/view)
+
+**2021**
+
+- **3 Nov 2021** · Keynote, MECOM 2021, Argentine Congress on Computational Mechanics, online. *Stress minimization for lattice structures*. [Video](https://www.youtube.com/watch?v=byX-h1FdMdQ)
+- **Jan 2021** · [WCCM-ECCOMAS 2020, invited talk in MS122](https://www.wccm-eccomas2020.org/frontal/MSList.asp), online. *Stress minimization for lattice structures*.
+
+**2018**
+
+- **7 Dec 2018** · [ANR SHAPO, Shape Optimization days](http://www.velichkov.it/workshop_shapo.html), Grenoble, France. *Connecting shape and topological derivatives with the SIMP method*.
+- **4 Dec 2018** · Seminar, Centre de Mathématiques Appliquées (CMAP), École Polytechnique, Palaiseau, France. *A consistent relaxation of optimal design problems for coupling shape and topological derivatives: numerical aspects*.
+
+**2017**
+
+- **17 Nov 2017** · Applied Mathematics seminar, ETSI, Universidad de Castilla-La Mancha, Ciudad Real, Spain. *SIMP-ALL: a generalized SIMP method based on topological and shape derivatives*.
+- **18 Oct 2017** · Seminar, UPC, Castelldefels, Spain. *Multi-scale topological design of structural materials: an integrated approach*.
+- **1 Jun 2017** · Seminar, Faculdade de Ciências, Universidade de Lisboa, Lisbon, Portugal. *Topological derivative for two-scale topology optimization*.
+
+**2016**
+
+- **23 Jun 2016** · Seminar, Laboratoire de Mathématiques d'Avignon, Avignon, France. *An efficient tool for multi-scale material design and structural topology optimization*.
+
+**2013**
+
+- **25 Sep 2013** · Seminar, CIMNE, Barcelona, Spain. *Hierarchical multiscale optimization of microstructure arrangement and macroscopic topology in computational material design*.
+
+## Conference talks
+
+**2025**
+
+- **9–11 Sep 2025** · [SIM-AM 2025, 5th International Conference on Simulation for Additive Manufacturing](https://sim-am2025.cimne.com/), Pavia, Italy. *Dehomogenization in stress minimization problems*.
+- **2–4 Jun 2025** · [Math to Product (M2P 2025)](https://www.m2p2025.com/M2P2025), Valencia, Spain. *PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics*.
+
+**2024**
+
+- **4–6 Sep 2024** · [CMN 2024, Congress on Numerical Methods in Engineering](https://www.ua.pt/en/cmn), Aveiro, Portugal. *Optimization and dehomogenization of structures with spatially varying complex inclusions*.
+- **3–7 Jun 2024** · [ECCOMAS 2024, 9th European Congress on Computational Methods in Applied Sciences and Engineering](https://eccomas2024.org/), Lisbon, Portugal. *Dehomogenization in stress minimization*.
+
+**2023**
+
+- **25–28 Sep 2023** · EUCCO 2023, 6th European Conference on Computational Optimization, Heidelberg, Germany. *Dehomogenization in stress minimization problems*. [Slides](https://drive.google.com/file/d/1YMopQeLL03l-CcYNzp3JlfblErLRTk1z/view)
+- **20–25 Aug 2023** · [ICIAM 2023, 10th International Congress on Industrial and Applied Mathematics](https://iciam2023.org/), Tokyo, Japan. *Dehomogenization in stress minimization problems*.
+- **26–28 Jul 2023** · [SIM-AM 2023, 4th International Conference on Simulation for Additive Manufacturing](https://sim-am2023.cimne.com/), Munich, Germany. *Additive manufacturing constraints in topology optimization through anisotropic perimeter*.
+- **5–9 Jun 2023** · WCSMO-15, 15th World Congress of Structural and Multidisciplinary Optimization, Cork, Ireland. *Dehomogenization in stress minimization problems*. [Slides](https://drive.google.com/file/d/1VpIRr_vq6RjuC4K0wNx7w8VITxvFZNcb/view)
+- **30 May–1 Jun 2023** · M2P 2023, Emerging Technologies in Computational Science for Industry, Sustainability and Innovation, Taormina, Italy. *Dehomogenization in topology optimization*.
+
+**2022**
+
+- **12–14 Sep 2022** · [CMN 2022, Congress on Numerical Methods in Engineering](https://congress.cimne.com/cmn2022/eng/default.asp), Las Palmas de Gran Canaria, Spain. *Stress minimization for lattice structures*.
+- **5–9 Jun 2022** · ECCOMAS 2022, 8th European Congress on Computational Methods in Applied Sciences and Engineering, Oslo, Norway. *Stress minimization for lattice structures*. [Slides](https://drive.google.com/file/d/1fYE576FddAWcw8itx8tWDSZFs_JdoZof/view)
+
+**2021**
+
+- **7–9 Sep 2021** · [COMPLAS 2021, International Conference on Computational Plasticity](https://complas2021.cimne.com/), Barcelona, Spain. *Stress minimization for lattice structures*.
+- **13–18 Jun 2021** · WCSMO-14, 14th World Congress of Structural and Multidisciplinary Optimization, online. *Stress minimization for lattice structures*.
+- **May 2021** · SIAM Conference on Mathematical Aspects of Materials Science (MS21), MS58, online.
+
+**2020**
+
+- **Jan 2020** · Vercors 2020, workshop on shape and topology optimization, Vercors, France. *Stress minimization for lattice structures (with P. Geoffroy-Donders and G. Allaire)*.
+
+**2019**
+
+- **1–3 Sep 2019** · SIM-AM 2019, 2nd International Conference on Simulation for Additive Manufacturing, Pavia, Italy. *Stress minimization for lattice structures*.
+- **3 Jul 2019** · CMN 2019, Congress on Numerical Methods in Engineering, Guimarães, Portugal. *SIMP-ALL: a generalized SIMP method based on the topological derivative concept*.
+
+**2017**
+
+- **Jul 2017** · CMN 2017, Congress on Numerical Methods in Engineering, Valencia, Spain. *Computational design of structures and materials: from micro- to macro-scale*.
+- **8–9 Jun 2017** · JOFA 2017, Journées Optimisation de Formes et Applications, Limoges, France. *A consistent relaxation of optimal design problems for coupling shape and topological derivatives*.
+- **5–9 Jun 2017** · WCSMO-12, 12th World Congress of Structural and Multidisciplinary Optimization, Braunschweig, Germany. *A generalized SIMP method based on topological and shape derivatives*.
+
+**2016**
+
+- **5–10 Jun 2016** · ECCOMAS 2016, 7th European Congress on Computational Methods in Applied Sciences and Engineering, Crete, Greece. *Numerical tools for multi-scale material design and structural topology optimization*.
+- **23–25 May 2016** · Conference in honour of P. Ladevèze's 70th birthday, Cachan, France. *Multi-scale topological design: a vademecum-based approach*.
+
+**2015**
+
+- **1–3 Sep 2015** · COMPLAS 2015, XIII International Conference on Computational Plasticity, Barcelona, Spain. *An efficient tool for multi-scale material design and structural topology optimization; Computational design of engineering materials*.
+- **29 Jun–2 Jul 2015** · CMN 2015, Congress on Numerical Methods in Engineering, Lisbon, Portugal. *On multi-scale structural topology optimization and material design*.
+- **2–4 Feb 2015** · CSMA–SEMNI workshop, Biarritz, France. *Towards real-time analysis in multi-scale computational design of engineering materials*.
+
+**2014**
+
+- **20–25 Jul 2014** · WCCM XI – ECCM V – ECFD VI, Barcelona, Spain. *On macro/microstructure optimization techniques in multiscale computational material design*.
+
+**2013**
+
+- **Sep 2013** · COMPLAS 2013, XII International Conference on Computational Plasticity, Barcelona, Spain. *Hierarchical multiscale optimization of microstructure arrangement and macroscopic topology in computational material design*.
+
+## Posters
+
+**2021**
+
+- **8–10 Dec 2021** · Rencontre en Calcul des Variations (GDR CALVA), Nancy, France. *Stress minimization for lattice structures*.
+
+**2019**
+
+- **Oct 2019** · New trends in PDE-constrained optimization, RICAM Special Semester, Linz, Austria. *Stress minimization for lattice structures (with G. Allaire)*.
+- **Oct 2019** · JOFA 2019, Journées Optimisation de Formes et Applications, Paris, France. *Stress minimization for lattice structures (with G. Allaire)*.
+
+## Mini-symposia, sessions and workshops organized
+
+**2027**
+
+- **5–9 Jul 2027** · ESMC 2027, European Solid Mechanics Conference, Louvain-la-Neuve, Belgium. *Mini-symposium on shape and topology optimization, with F. Jouve (upcoming)*.
+
+**2026**
+
+- **23–25 Sep 2026** · [HyperTop 2026 workshop](https://hypertop.cimne.com/), CIMNE, Barcelona. *Co-organizer, with A. Laurain, E. Comellas, J. Príncipe, R. Rubio and J. C. Bellido*.
+
+**2025**
+
+- **9–11 Sep 2025** · [SIM-AM 2025](https://sim-am2025.cimne.com/), Pavia, Italy. *Invited session IS17: New applications of topology optimization in the context of additive manufacturing, with F. Auricchio and B. Bogosel*.
+- **9–11 Jul 2025** · [MATCOMP 2025, XVI Congreso Nacional de Materiales Compuestos](https://matcomp2025.cimne.com/), Barcelona, Spain. *Scientific organizer*.
+- **7–11 Jul 2025** · [ESMC 2025, 12th European Solid Mechanics Conference](https://esmc2025.sciencesconf.org/), Lyon, France. *Mini-symposium 7.6 on shape and topology optimization, with F. Jouve*.
+- **9–11 Jun 2025** · [ADMOS 2025, XII International Conference on Adaptive Modeling and Simulation](https://admos2025.cimne.com/), Barcelona, Spain. *Mini-symposium: Advances in geometrical model generation based on shape and topology optimization tools, with J. J. Ródenas, E. Nadal, O. Navarro and J. Martínez-Frutos*.
+- **2–4 Jun 2025** · [M2P 2025](https://www.m2p2025.com/M2P2025), Valencia, Spain. *Session co-organizer*.
+
+**2024**
+
+- **4–6 Sep 2024** · [CMN 2024](https://www.ua.pt/en/cmn), Aveiro, Portugal. *Session TS16: Recent advances in shape and topology optimization, with J. Martínez-Frutos*.
+- **2024** · Math-SOMMa Junior Meeting, CRM, Barcelona, Spain. *Organizing committee*.
+
+**2023**
+
+- **26–28 Jul 2023** · [SIM-AM 2023](https://sim-am2023.cimne.com/), Munich, Germany. *Mini-symposium co-organizer*.
+- **30 May–1 Jun 2023** · M2P 2023, Taormina, Italy. *Invited session organizer*.
+
+**2021**
+
+- **May 2021** · SIAM MS21, online. *Mini-symposium MS58: Shape, topology and material optimization, with S. Amstutz*.
+
+**2019**
+
+- **3–4 Dec 2019** · PGMO Days 2019, EDF Lab Paris-Saclay, France. *Session on shape optimization*.
+- **1–3 Jul 2019** · CMN 2019, Guimarães, Portugal. *Symposium: Recent advances in shape and topology optimization*.
+
+## Talks by the group
+Talks presented by PhD students and postdocs of the group on joint work.
+
+**2027**
+
+- **18–22 Jan 2027** · VIII Congreso de Jóvenes Investigadores, RSME, Zaragoza, Spain. Presented by A. A. Méndez-Hernández (upcoming).
+
+**2026**
+
+- **23–25 Sep 2026** · [HyperTop 2026 (poster)](https://hypertop.cimne.com/), CIMNE, Barcelona. *A mollified approach to the minimal compliance problem. Topology optimization with an optimal transport flavor*. Presented by A. A. Méndez-Hernández, with I. Romero.
+- **28 May 2026** · EMMC 2026, European Mechanics of Materials Conference. *Isotropic phase-field models: linking degradation to microstructural homogenisation*. Presented by G. Villalta, with F. Otero.
+
+**2025**
+
+- **27–31 Oct 2025** · [RICAM Special Semester workshop (poster)](https://www.ricam.oeaw.ac.at/specsem/specsem2025/workshop2/), Linz, Austria. *Additive manufacturing constraints in topology optimization*. Presented by J. A. Torres.
+- **9–11 Jul 2025** · [MATCOMP 2025](https://matcomp2025.cimne.com/), Barcelona, Spain. *Definition of shell-like reduced-order models for studying laminated composite structures with discontinuities*. Presented by F. Turon, with F. Otero and X. Martínez.
+- **9–11 Jul 2025** · [MATCOMP 2025](https://matcomp2025.cimne.com/), Barcelona, Spain. *Non-linear filtering for local minimum length and overhang control in topology optimization*. Presented by J. A. Torres, with M. Esmail and F. Otero.
+- **9–11 Jun 2025** · [ADMOS 2025](https://admos2025.cimne.com/), Barcelona, Spain. *Local perimeter and non-linear filtering for controlling minimum length and overhang in topology optimization*. Presented by J. A. Torres, with M. Esmail and F. Otero.
+- **2–4 Jun 2025** · [M2P 2025](https://www.m2p2025.com/M2P2025), Valencia, Spain. Presented by R. Rubio.
+- **25–28 May 2025** · COUPLED 2025, ECCOMAS thematic conference, Villasimius, Italy. *Local perimeter and non-linear filtering for minimum length and overhang control in topology optimization*. Presented by J. A. Torres, with M. Esmail and F. Otero.
+- **30–31 Jan 2025** · [1st GIMC–SEMNI joint workshop](https://gimc.semni.org/), Barcelona, Spain. *Definition of shell-like reduced-order models compatible with classical shell theories*. Presented by F. Turon, with F. Otero and X. Martínez.
+- **22 Jan 2025** · LaCàN seminar, UPC, Barcelona, Spain. *Preconditioning iterative solvers via reduced-order modelling*. Presented by R. Rubio.
+
+**2024**
+
+- **4–6 Sep 2024** · [CMN 2024](https://www.ua.pt/en/cmn), Aveiro, Portugal. *Preconditioning iterative solvers via reduced-order modelling for the simulation of lattice structures*. Presented by R. Rubio, with J. A. Hernández.
+- **4–6 Sep 2024** · [CMN 2024](https://www.ua.pt/en/cmn), Aveiro, Portugal. *Topological derivative in constrained optimization problems via the null-space algorithm*. Presented by J. A. Torres, with F. Otero.
+- **4–6 Sep 2024** · [CMN 2024](https://www.ua.pt/en/cmn), Aveiro, Portugal. *Phase-field damage models via homogenization*. Presented by G. Villalta, with F. Otero.
+- **11 Jul 2024** · AMADE Days, Girona, Spain. *Topology optimization with additive manufacturing constraints*. Presented by J. A. Torres, with F. Otero.
+- **3–7 Jun 2024** · [ECCOMAS 2024](https://eccomas2024.org/), Lisbon, Portugal. *Length scales and overhang control for level set and density approaches via perimeter minimization*. Presented by J. A. Torres, with F. Otero.
+- **9 May 2024** · NewFrac 2024 conference, FEUP, Porto, Portugal. *Phase-field damage models via homogenization*. Presented by G. Villalta, with F. Otero.
+
+**2023**
+
+- **2023** · MATCOMP 2023, Gijón, Spain. *Analysis of composite beams using reduced-order modelling*. Presented by R. Rubio, with J. A. Hernández and X. Martínez.
+
+**2022**
+
+- **5–9 Jun 2022** · ECCOMAS 2022, Oslo, Norway. Presented by A. Fabra.
+
+## Industry and outreach
+
+**2026**
+
+- **Jun 2026** · Jornada CIMNE–CEAM, joint talk with J. A. Torres.
+
+**2025**
+
+- **29–30 Sep 2025** · AVIC delegation visit to UPC and CIMNE, Barcelona, Spain. *Design of lightweight structures*.
+- **11 Mar 2025** · Secpho, the Catalan photonics and deep-tech cluster. *Design of CubeSats with topology optimization*. [Video](https://www.youtube.com/watch?v=N3NHclIc6kE)
+
+**2024**
+
+- **24 Oct 2024** · Presentation to AVIC INTL, EETAC-UPC, Castelldefels, Spain. *Design of lightweight structures*.
+
+**2017**
+
+- **27 Oct 2017** · [Seminar at Altair Engineering](https://www.altair.com.es/), Barcelona, Spain. *New perspectives in topology optimization*.
