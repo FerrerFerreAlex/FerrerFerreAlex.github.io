@@ -257,12 +257,6 @@ The same 3D cantilever optimized for compliance alone, and with total or relativ
 ```
 [Thin-plate cantilever with perimeter.]{.meta}
 :::
-::: {.g-col-12 .g-col-md-6}
-```{=html}
-<video src="images/sims/topopt/shapeopt-moving-mesh.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
-```
-[Shape optimization with a moving body-fitted mesh.]{.meta}
-:::
 :::
 
 ### Designing for 3D printing
