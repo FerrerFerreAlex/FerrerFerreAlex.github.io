@@ -109,7 +109,7 @@ Master thesis: thermo-mechanical topology optimization of EV battery modules as 
 :::
 
 ::: {.person-card}
-[ME]{.initials}
+![](images/people/mohamed-esmail.jpg){fig-alt="Mohamed Esmail"}
 
 **Mohamed Esmail**<br>
 Master thesis: nonlinear filters for topology optimization<br>
