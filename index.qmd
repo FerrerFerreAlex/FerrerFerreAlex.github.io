@@ -11,7 +11,7 @@ page-layout: article
 
 [Associate Professor, Universitat Politècnica de Catalunya (Escola de Camins) · [CIMNE](https://www.cimne.com/) CAMMS and [LaCàN](https://www.lacan.upc.edu/)]{.hero-role}
 
-I use mathematics to design structures and materials that do things ordinary ones cannot: soft lattices that snap between stable shapes and change their function, microstructures with negative Poisson's ratio, lightweight parts whose geometry is computed rather than drawn. My tools are shape and topology optimization, homogenization and fast solvers, and most of them live in the open-source code [Swan](software.qmd).
+I use mathematics to design structures and materials that do things ordinary ones cannot: soft lattices that snap between stable shapes and change their function, microstructures with negative Poisson's ratio, lightweight parts whose geometry is computed rather than drawn. My tools are shape and topology optimization, optimal transport, homogenization, reduced-order models and fast solvers, and most of them live in the open-source code [Swan](software.qmd).
 
 ::: {.hero-links}
 [Research](research.qmd){.btn .btn-primary}
@@ -24,6 +24,25 @@ I use mathematics to design structures and materials that do things ordinary one
 ![](images/profile.jpg){.hero-photo fig-alt="Alex Ferrer"}
 :::
 
+:::
+
+::: {.feature}
+[New · Topology optimization as optimal transport]{.feature-label}
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<video class="media-fixed" src="images/ot/mendez_ot_particles_perimeter.mp4" poster="images/ot/mendez_ot_particles_perimeter.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+:::
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<video class="media-fixed" src="images/ot/mendez_ot_density_total_perimeter.mp4" poster="images/ot/mendez_ot_density_total_perimeter.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+:::
+:::
+
+What if material were a cloud of particles that flows to where it is needed? Minimizing compliance becomes a Wasserstein gradient flow: thousands of particles (left) condense into the optimal cantilever, whose density emerges from where they go (right). PhD work of A. A. Méndez-Hernández, with I. Romero. [More on optimal transport →](research.qmd#optimal-transport)
 :::
 
 ::: {.feature}
@@ -82,35 +101,56 @@ Simulated and printed: one structure, several stable shapes, and hyperelastic si
 
 ::: {.grid}
 
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .theme-card}
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
 [![](images/research/bistable.gif){fig-alt="3D-printed bistable metamaterial switching between states"}](research.qmd#multistable)
 
 #### Multistable metamaterials
 How do we design a soft material so that it has several stable shapes, and control the energy needed to switch between them?
 :::
 
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .theme-card}
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
 [![](images/research/material-design.jpg){fig-alt="Optimized auxetic microstructure"}](research.qmd#materials)
 
 #### Architected materials
 Which microstructure delivers a prescribed effective response, and what are the limits of what a single material can achieve?
 :::
 
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .theme-card}
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
 [![](images/research/dehomogenization.jpg){fig-alt="Dehomogenized lattice with spatially varying holes"}](research.qmd#multiscale)
 
-#### Multiscale design and fast solvers
+#### Multiscale design
 How can we optimize at the scale of the microstructure without paying its full computational cost?
 :::
 
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .theme-card}
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+[![](images/research/rom.jpg){fig-alt="Auxetic lattice solved with an EIFEM-preconditioned solver"}](research.qmd#rom)
+
+#### Reduced-order models and fast solvers
+How can a lattice with thousands of cells be solved in a handful of iterations, inside an optimization loop?
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+[![](images/research/fracture.jpg){fig-alt="Phase-field damage pattern"}](research.qmd#fracture)
+
+#### Fracture and damage
+Can the microstructure decide where and how a material breaks?
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
 [![](images/research/structural3d.jpg){fig-alt="3D topology-optimized structure"}](research.qmd#topopt)
 
 #### Shape and topology optimization
 How do we let topology change freely, while keeping designs regular, connected and manufacturable?
 :::
 
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .theme-card}
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+[![](images/research/optimal-transport.jpg){fig-alt="Particles condensing into an optimal cantilever"}](research.qmd#optimal-transport)
+
+#### Optimal transport and gradient flows
+What if optimal design were material flowing, as particles, to where it is needed?
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
 [![](images/research/trajectories.jpg){fig-alt="Optimal flight path threading three no-fly zones"}](research.qmd#trajectories)
 
 #### Optimal control of flight trajectories

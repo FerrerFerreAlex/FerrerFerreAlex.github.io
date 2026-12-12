@@ -156,13 +156,13 @@ Simulations and prototypes (click to enlarge)
 {{< include _sims_materials_lab.md >}}
 
 
-## Multiscale design and fast solvers {#multiscale}
+## Multiscale design {#multiscale}
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-7}
-Optimizing a structure at the scale of its microstructure is computationally out of reach. Homogenization lets us optimize on a coarse scale; dehomogenization then reconstructs a high-resolution lattice with spatially varying cells, by composing level sets with conformal maps. The same tension between resolution and cost drives our reduced-order models (beam and shell ROM elements, EIFEM) and their use as preconditioners for iterative solvers, linked to domain decomposition methods. Homogenization also gives a route to phase-field fracture models.
+Optimizing a structure at the scale of its microstructure is computationally out of reach. Homogenization lets us optimize on a coarse scale; dehomogenization then reconstructs a high-resolution lattice with spatially varying cells, by composing level sets with conformal maps. The open questions are how much performance is lost between the homogenized optimum and a printable lattice, and how to handle stress, which homogenization averages away.
 
-**Key papers.** [Stress minimization for lattice structures](https://doi.org/10.1098/rsta.2020.0109) (with Allaire and Geoffroy-Donders) · [EIFEM preconditioners](https://www.sciencedirect.com/science/article/abs/pii/S0045782525005298) · [Phase-field fracture via homogenization](https://link.springer.com/article/10.1007/s10704-025-00861-3).
+**Key papers.** [Stress minimization for lattice structures](https://doi.org/10.1098/rsta.2020.0109) (with Allaire and Geoffroy-Donders) · [Two-scale topology optimization in computational material design](https://doi.org/10.1002/nme.5742).
 :::
 ::: {.g-col-12 .g-col-md-5}
 ![Dehomogenized structure with spatially varying inclusions.](images/research/dehomogenization.jpg){loading="lazy"}
@@ -172,12 +172,6 @@ Optimizing a structure at the scale of its microstructure is computationally out
 ![Dehomogenization in three steps: an optimized homogenized design, the orientation field of its microstructure, and the reconstructed high-resolution lattice.](images/multiscale/dehomog-steps.png){group="multiscale" loading="lazy" width="80%" fig-align="center"}
 
 ![Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).](images/multiscale/dehomog-cantilever.png){group="multiscale" loading="lazy" width="40%" fig-align="center"}
-
-### Fracture via homogenization
-
-Homogenization also links damage and fracture to the microstructure: the degradation function of a phase-field model can be derived from the homogenized response of a cracked cell, instead of being postulated (with G. Villalta and F. Otero; [Int. J. Fracture 2025](https://link.springer.com/article/10.1007/s10704-025-00861-3), [Eng. Fract. Mech. 2026](https://www.sciencedirect.com/science/article/pii/S0013794426006594)).
-
-![Phase-field damage pattern computed with a homogenization-based degradation model (G. Villalta).](images/multiscale/phasefield-damage.png){group="multiscale" width="45%" fig-align="center"}
 
 ### Stress-minimizing lattices
 
@@ -231,13 +225,58 @@ Simulations and prototypes (click to enlarge)
 {{< include _sims_multiscale_lab.md >}}
 
 
+## Reduced-order models and fast solvers {#rom}
+
+Every optimization loop solves the same mechanical problem hundreds of times, so solver cost decides what can be designed. We build reduced-order models that keep the physics of a full 3D model at the price of a beam or shell: beam and shell ROM elements for layered and composite structures, and hyper-reduction by empirical cubature. Inside iterative solvers the same ideas become preconditioners: the Empirical Interscale Finite Element Method (EIFEM) supplies a reduced coarse space for conjugate gradients and domain decomposition, and lets lattices with thousands of cells be solved in a few iterations. Bachelor and master theses explore machine learning to accelerate these solvers further (PhD thesis of R. Rubio, with J. A. Hernández).
+
+**Key papers.** [bROM: beam theory through model order reduction](https://www.sciencedirect.com/science/article/pii/S0045794924000555) · [Beam-like ROM element](https://www.sciencedirect.com/science/article/pii/S0045794924001950) · [Shell-like ROM element for layered structures](https://www.sciencedirect.com/science/article/pii/S0045782526000046) · [Empirical cubature](https://www.sciencedirect.com/science/article/pii/S004578251631355X) · [EIFEM preconditioners](https://www.sciencedirect.com/science/article/abs/pii/S0045782525005298) · [EIFEM in structural optimization](https://arxiv.org/abs/2609.20053).
+
+::: {.video-grid}
+::: {.video-card}
+```{=html}
+<video class="media-fixed" src="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.mp4" poster="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+Auxetic lattice solved by conjugate gradients preconditioned with EIFEM (R. Rubio).
+:::
+::: {.video-card}
+```{=html}
+<video class="media-fixed" src="images/sims/multiscale/lab/2024-05-13_gauss-seidel-eifem.mp4" poster="images/sims/multiscale/lab/2024-05-13_gauss-seidel-eifem.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+Beam with holes: Gauss–Seidel iterations accelerated by EIFEM (R. Rubio).
+:::
+::: {.video-card}
+```{=html}
+<video class="media-fixed" src="images/sims/multiscale/lab/multiscale-dirichlet-neumann.mp4" poster="images/sims/multiscale/lab/multiscale-dirichlet-neumann.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+Dirichlet–Neumann domain decomposition: two subdomains iterate until they match at the interface (R. Rubio).
+:::
+:::
+
+## Fracture and damage {#fracture}
+
+Where and how does a material break, and can the microstructure be designed to decide it? Phase-field models describe cracks as smooth damage fields, but their degradation functions are usually postulated. We derive them instead from the homogenized response of a cracked cell, which links damage to the microstructure and makes the models isotropic by construction. The same framework compares phase-field, continuum damage and cohesive-zone descriptions, and is a step toward designing microstructures for toughness as well as stiffness (PhD thesis of G. Villalta, with F. Otero).
+
+**Key papers.** [Phase-field modeling of fracture via homogenization](https://link.springer.com/article/10.1007/s10704-025-00861-3) · [Isotropic phase-field models](https://www.sciencedirect.com/science/article/pii/S0013794426006594) · [Damage-tolerant self-deployable hinge](https://www.sciencedirect.com/science/article/pii/S0263822322002045).
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+![Phase-field damage pattern computed with a homogenization-based degradation model (G. Villalta).](images/multiscale/phasefield-damage.png){group="fracture" loading="lazy"}
+:::
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<video class="media-fixed" src="images/sims/materials/lab/2024-03-26_lshape.mp4" poster="images/sims/materials/lab/2024-03-26_lshape.jpg" autoplay muted loop playsinline preload="metadata"></video>
+<p class="figure-caption">Phase-field crack growing in an L-shaped domain (G. Villalta).</p>
+```
+:::
+:::
+
 ## Shape and topology optimization {#topopt}
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-7}
 Topology optimization lets the layout of material emerge from the physics, but raw optimal designs can be irregular, disconnected or impossible to manufacture. We develop the underlying tools: the topological derivative and the SIMP-ALL interpolation, consistent coupling of shape and topological derivatives, perimeter and anisotropic perimeter regularization for length scale and overhang control, connectivity constraints, null-space algorithms for many constraints, and optimal transport formulations. Applications include compliant mechanisms, aerospace components and the buckling of columns.
 
-**Key papers.** [SIMP-ALL](https://doi.org/10.1002/nme.6140) · [Coupling shape and topological derivatives](https://doi.org/10.1007/s00211-018-0964-4) · [Total perimeter approximation](https://doi.org/10.1051/cocv/2022005) · [Length and overhang control](https://doi.org/10.1002/nme.7662) · [Buckling of columns](https://www.sciencedirect.com/science/article/pii/S0020768326002775).
+**Key papers.** [SIMP-ALL](https://doi.org/10.1002/nme.6140) · [Coupling shape and topological derivatives](https://doi.org/10.1007/s00211-018-0964-4) · [Total perimeter approximation](https://doi.org/10.1051/cocv/2022005) · [Length and overhang control](https://doi.org/10.1002/nme.7662) · [Buckling of columns](https://doi.org/10.1016/j.ijsolstr.2026.114105).
 :::
 ::: {.g-col-12 .g-col-md-5}
 ::: {.grid}
@@ -344,9 +383,20 @@ Maximizing the first eigenvalue in 3D with a connectivity constraint: a tree-lik
 :::
 :::
 
-### Topology optimization as optimal transport
+::: {.sims-label}
+Simulations and prototypes (click to enlarge)
+:::
 
-What if material were a cloud of particles that moves to where it is needed? In the PhD thesis of A. A. Méndez-Hernández (with I. Romero), the density is the filtered image of thousands of particles driven by a Wasserstein gradient flow, with a Modica–Mortola perimeter and a penalty that keeps the density below one. The optimal design emerges from where the particles go.
+{{< include _sims_topopt.md >}}
+
+{{< include _sims_topopt_lab.md >}}
+
+
+## Optimal transport and gradient flows {#optimal-transport}
+
+What if material were a cloud of particles that moves to where it is needed? In the PhD thesis of A. A. Méndez-Hernández (with I. Romero), the density is the filtered image of thousands of particles driven by a Wasserstein gradient flow, with a Modica–Mortola perimeter and a penalty that keeps the density below one. The optimal design emerges from where the particles go. Behind it is a precise structure: a mollified Modica–Mortola compliance functional whose minimization is a Wasserstein gradient flow, which brings the tools of optimal transport (convexity along geodesics, JKO schemes) into topology optimization.
+
+**Key paper.** A mollified Modica–Mortola compliance formulation with Wasserstein gradient-flow structure (with A. A. Méndez-Hernández and I. Romero, in preparation).
 
 ::: {.video-grid}
 ::: {.video-card}
@@ -371,15 +421,6 @@ The density induced by the same particles: material separates into a hierarchica
 ![With a heat-kernel filter the designs become crisp, with particles lining the member boundaries.](images/ot/mendez_ot_heat_kernel_particles_density.jpg){group="ot" loading="lazy"}
 :::
 :::
-
-::: {.sims-label}
-Simulations and prototypes (click to enlarge)
-:::
-
-{{< include _sims_topopt.md >}}
-
-{{< include _sims_topopt_lab.md >}}
-
 
 ## Optimal control of flight trajectories {#trajectories}
 
