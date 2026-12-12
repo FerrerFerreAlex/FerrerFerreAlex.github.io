@@ -101,6 +101,8 @@ Simulations and prototypes (click to enlarge)
 
 {{< include _sims_multistable.md >}}
 
+{{< include _sims_multistable_lab.md >}}
+
 
 ## Architected materials {#materials}
 
@@ -127,6 +129,8 @@ Simulations and prototypes (click to enlarge)
 :::
 
 {{< include _sims_materials.md >}}
+
+{{< include _sims_materials_lab.md >}}
 
 
 ## Multiscale design and fast solvers {#multiscale}
@@ -200,6 +204,8 @@ Simulations and prototypes (click to enlarge)
 :::
 
 {{< include _sims_multiscale.md >}}
+
+{{< include _sims_multiscale_lab.md >}}
 
 
 ## Shape and topology optimization {#topopt}
@@ -301,6 +307,8 @@ Simulations and prototypes (click to enlarge)
 :::
 
 {{< include _sims_topopt.md >}}
+
+{{< include _sims_topopt_lab.md >}}
 
 
 ## Explore in 3D {#explore-3d}
