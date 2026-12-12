@@ -2,34 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ferrerferrealex.github.io/teaching.html</loc>
-    <lastmod>2026-12-12T19:02:44.888Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ferrerferrealex.github.io/research.html</loc>
-    <lastmod>2026-12-12T19:02:44.888Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ferrerferrealex.github.io/news.html</loc>
-    <lastmod>2026-12-12T19:02:44.888Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ferrerferrealex.github.io/group.html</loc>
-    <lastmod>2026-12-12T19:02:44.304Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ferrerferrealex.github.io/cv.html</loc>
-    <lastmod>2026-12-12T19:02:44.247Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ferrerferrealex.github.io/index.html</loc>
-    <lastmod>2026-12-12T19:02:44.888Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ferrerferrealex.github.io/publications.html</loc>
-    <lastmod>2026-12-12T19:02:44.888Z</lastmod>
+    <lastmod>2026-12-12T19:39:27.212Z</lastmod>
   </url>
   <url>
     <loc>https://ferrerferrealex.github.io/software.html</loc>
-    <lastmod>2026-12-12T19:02:44.888Z</lastmod>
+    <lastmod>2026-12-12T19:39:27.212Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ferrerferrealex.github.io/publications.html</loc>
+    <lastmod>2026-12-12T19:39:27.212Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ferrerferrealex.github.io/index.html</loc>
+    <lastmod>2026-12-12T19:39:27.212Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ferrerferrealex.github.io/cv.html</loc>
+    <lastmod>2026-12-12T19:39:26.575Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ferrerferrealex.github.io/group.html</loc>
+    <lastmod>2026-12-12T19:39:26.630Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ferrerferrealex.github.io/news.html</loc>
+    <lastmod>2026-12-12T19:39:27.212Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ferrerferrealex.github.io/research.html</loc>
+    <lastmod>2026-12-12T19:39:27.212Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ferrerferrealex.github.io/talks.html</loc>
+    <lastmod>2026-12-12T19:39:27.212Z</lastmod>
   </url>
 </urlset>
