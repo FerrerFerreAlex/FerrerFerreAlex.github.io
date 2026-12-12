@@ -17,9 +17,9 @@ Postdoctoral researcher, since 2026<br>
 :::
 
 ::: {.person-card}
-[FR]{.initials}
+![](images/people/francisco-ramirez.jpg){fig-alt="Francisco Ramírez"}
 
-**Francisco Ramírez**<br>
+**Francisco J. Ramírez Gil**<br>
 MSCA Postdoctoral Fellow (SALVE), from 2027<br>
 [Thermo-structural topology optimization of battery enclosures]{.meta}
 :::
