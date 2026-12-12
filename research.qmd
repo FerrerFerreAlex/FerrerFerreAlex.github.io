@@ -295,10 +295,10 @@ Overhangs need support material, so we penalize them directly in the optimizatio
 :::
 
 ::: {.grid .tile-43}
-::: {.g-col-12 .g-col-md-4}
+::: {.g-col-12 .g-col-md-6}
 ![Self-supporting design, rendered.](images/am/am-render-1.jpg){group="am" loading="lazy"}
 :::
-::: {.g-col-12 .g-col-md-4}
+::: {.g-col-12 .g-col-md-6}
 ![Another view.](images/am/am-render-2.jpg){group="am" loading="lazy"}
 :::
 :::
