@@ -16,5 +16,7 @@ From the lab: recent simulations by the group
 <figure><video src="images/sims/topopt/lab/2025-11-17_shapeopt.mp4" poster="images/sims/topopt/lab/2025-11-17_shapeopt.jpg" autoplay muted loop playsinline preload="none"></video><figcaption>Shape optimization of an arch (J. A. Torres).</figcaption></figure>
 <figure><video src="images/sims/topopt/lab/2026-02-05_gif_levelset_standard_0_3d.mp4" poster="images/sims/topopt/lab/2026-02-05_gif_levelset_standard_0_3d.jpg" autoplay muted loop playsinline preload="none"></video><figcaption>3D level-set topology optimization (A. J. Bertrán).</figcaption></figure>
 <figure><video src="images/sims/topopt/lab/2026-02-04_gif_levelset_45_45_3d.mp4" poster="images/sims/topopt/lab/2026-02-04_gif_levelset_45_45_3d.jpg" autoplay muted loop playsinline preload="none"></video><figcaption>3D level set with a 45° build orientation (Swan).</figcaption></figure>
+<figure><video src="images/sims/topopt/lab/2025-04-23_bridgeshape.mp4" poster="images/sims/topopt/lab/2025-04-23_bridgeshape.jpg" autoplay muted loop playsinline preload="none"></video><figcaption>3D bridge by shape optimization.</figcaption></figure>
+<figure><video src="images/sims/topopt/lab/2024-12-02_video_e_rapid.mp4" poster="images/sims/topopt/lab/2024-12-02_video_e_rapid.jpg" autoplay muted loop playsinline preload="none"></video><figcaption>First 3D optimization of an industrial part.</figcaption></figure>
 </div>
 ```
