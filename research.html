@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-7c39680b0c5b655b188c64c8ebe5d663.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-031d09713661b23ff2f2a076d78dd29d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-7c39680b0c5b655b188c64c8ebe5d663.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-85456297d515c6702fbb4607f0b3ce16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-2233d04985a251219d076f19e2afcc3f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-85456297d515c6702fbb4607f0b3ce16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -395,6 +395,8 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#controlling-length-scale-with-the-perimeter" id="toc-controlling-length-scale-with-the-perimeter" class="nav-link" data-scroll-target="#controlling-length-scale-with-the-perimeter">Controlling length scale with the perimeter</a></li>
   <li><a href="#designing-for-3d-printing" id="toc-designing-for-3d-printing" class="nav-link" data-scroll-target="#designing-for-3d-printing">Designing for 3D printing</a></li>
+  <li><a href="#connectivity-no-enclosed-voids" id="toc-connectivity-no-enclosed-voids" class="nav-link" data-scroll-target="#connectivity-no-enclosed-voids">Connectivity: no enclosed voids</a></li>
+  <li><a href="#topology-optimization-as-optimal-transport" id="toc-topology-optimization-as-optimal-transport" class="nav-link" data-scroll-target="#topology-optimization-as-optimal-transport">Topology optimization as optimal transport</a></li>
   </ul></li>
   <li><a href="#trajectories" id="toc-trajectories" class="nav-link" data-scroll-target="#trajectories">Optimal control of flight trajectories</a></li>
   <li><a href="#explore-3d" id="toc-explore-3d" class="nav-link" data-scroll-target="#explore-3d">Explore in 3D</a></li>
@@ -1079,6 +1081,60 @@ window.Quarto = {
 <figure class="figure">
 <p><a href="images/am/am-render-2.jpg" class="lightbox" data-gallery="am" title="Another view."><img src="images/am/am-render-2.jpg" class="img-fluid figure-img" loading="lazy" alt="Another view."></a></p>
 <figcaption>Another view.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="connectivity-no-enclosed-voids" class="level3">
+<h3 class="anchored" data-anchor-id="connectivity-no-enclosed-voids">Connectivity: no enclosed voids</h3>
+<p>A design that traps closed cavities cannot be cleaned of powder or resin after printing. We impose connectivity of the void phase with a level-set and topological-derivative strategy, so that every hole reaches the boundary (<a href="https://link.springer.com/article/10.1007/s00158-026-04327-5">SMO 2026</a>, with G. C. Andrade, A. Donoso and D. Ruiz).</p>
+<div class="video-grid">
+<div class="video-card">
+<video class="media-fixed" src="images/connectivity/connectivity_eigen_1e-3.mp4" poster="images/connectivity/connectivity_eigen_1e-3.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>Maximizing the first eigenvalue in 3D with a connectivity constraint: a tree-like design without enclosed voids.</p>
+</div>
+<div class="video-card">
+<video class="media-fixed" src="images/connectivity/connectivity_benchmarkIII_zcut.mp4" poster="images/connectivity/connectivity_benchmarkIII_zcut.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>3D benchmark, cut along z to show that the interior stays open.</p>
+</div>
+<div class="video-card">
+<video class="media-fixed" src="images/connectivity/connectivity_bridge_case5_p01.mp4" poster="images/connectivity/connectivity_bridge_case5_p01.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>2D bridge with the connectivity constraint.</p>
+</div>
+<div class="video-card">
+<video class="media-fixed" src="images/connectivity/connectivity_cantilever_case5_p02.mp4" poster="images/connectivity/connectivity_cantilever_case5_p02.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>2D cantilever with the connectivity constraint.</p>
+</div>
+</div>
+</section>
+<section id="topology-optimization-as-optimal-transport" class="level3">
+<h3 class="anchored" data-anchor-id="topology-optimization-as-optimal-transport">Topology optimization as optimal transport</h3>
+<p>What if material were a cloud of particles that moves to where it is needed? In the PhD thesis of A. A. Méndez-Hernández (with I. Romero), the density is the filtered image of thousands of particles driven by a Wasserstein gradient flow, with a Modica–Mortola perimeter and a penalty that keeps the density below one. The optimal design emerges from where the particles go.</p>
+<div class="video-grid">
+<div class="video-card">
+<video class="media-fixed" src="images/ot/mendez_ot_particles_compliance.mp4" poster="images/ot/mendez_ot_particles_compliance.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>Compliance minimization as an optimal transport of material particles: a uniform cloud condenses into a truss of thin bars.</p>
+</div>
+<div class="video-card">
+<video class="media-fixed" src="images/ot/mendez_ot_density_total_perimeter.mp4" poster="images/ot/mendez_ot_density_total_perimeter.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>The filtered density with a total-perimeter term: material separates into a hierarchical cantilever.</p>
+</div>
+</div>
+<div class="grid">
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/ot/mendez_ot_cantilever_particles_density.jpg" class="lightbox" data-gallery="ot" title="Final particles (left) and the density they induce (right)."><img src="images/ot/mendez_ot_cantilever_particles_density.jpg" class="img-fluid figure-img" loading="lazy" alt="Final particles (left) and the density they induce (right)."></a></p>
+<figcaption>Final particles (left) and the density they induce (right).</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/ot/mendez_ot_heat_kernel_particles_density.jpg" class="lightbox" data-gallery="ot" title="With a heat-kernel filter the designs become crisp, with particles lining the member boundaries."><img src="images/ot/mendez_ot_heat_kernel_particles_density.jpg" class="img-fluid figure-img" loading="lazy" alt="With a heat-kernel filter the designs become crisp, with particles lining the member boundaries."></a></p>
+<figcaption>With a heat-kernel filter the designs become crisp, with particles lining the member boundaries.</figcaption>
 </figure>
 </div>
 </div>
