@@ -800,6 +800,20 @@ window.Quarto = {
 <figcaption>Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).</figcaption>
 </figure>
 </div>
+<section id="fracture-via-homogenization" class="level3">
+<h3 class="anchored" data-anchor-id="fracture-via-homogenization">Fracture via homogenization</h3>
+<p>Homogenization also links damage and fracture to the microstructure: the degradation function of a phase-field model can be derived from the homogenized response of a cracked cell, instead of being postulated (with G. Villalta and F. Otero; <a href="https://link.springer.com/article/10.1007/s10704-025-00861-3">Int. J. Fracture 2025</a>, <a href="https://www.sciencedirect.com/science/article/pii/S0013794426006594">Eng. Fract. Mech. 2026</a>).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/multiscale/phasefield-damage.png" class="lightbox" data-gallery="multiscale" title="Phase-field damage pattern computed with a homogenization-based degradation model (G. Villalta)."><img src="images/multiscale/phasefield-damage.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:45.0%" alt="Phase-field damage pattern computed with a homogenization-based degradation model (G. Villalta)."></a></p>
+</figure>
+</div>
+<figcaption>Phase-field damage pattern computed with a homogenization-based degradation model (G. Villalta).</figcaption>
+</figure>
+</div>
+</section>
 <section id="stress-minimizing-lattices" class="level3">
 <h3 class="anchored" data-anchor-id="stress-minimizing-lattices">Stress-minimizing lattices</h3>
 <p>Minimizing the maximum stress, rather than compliance, asks the microstructure to avoid stress concentrations. Super-ellipse holes with optimized shape and orientation do this far better than circles, and dehomogenization turns the optimal fields into printable lattices (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).</p>
@@ -902,7 +916,7 @@ window.Quarto = {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/perimeter.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-57" title="Perimeter in 3D."><img src="images/research/perimeter.gif" class="img-fluid figure-img" loading="lazy" alt="Perimeter in 3D."></a></p>
+<p><a href="images/research/perimeter.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-58" title="Perimeter in 3D."><img src="images/research/perimeter.gif" class="img-fluid figure-img" loading="lazy" alt="Perimeter in 3D."></a></p>
 <figcaption>Perimeter in 3D.</figcaption>
 </figure>
 </div>
@@ -910,7 +924,7 @@ window.Quarto = {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/compliant.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-58" title="3D-printed gripper."><img src="images/research/compliant.gif" class="img-fluid figure-img" loading="lazy" alt="3D-printed gripper."></a></p>
+<p><a href="images/research/compliant.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-59" title="3D-printed gripper."><img src="images/research/compliant.gif" class="img-fluid figure-img" loading="lazy" alt="3D-printed gripper."></a></p>
 <figcaption>3D-printed gripper.</figcaption>
 </figure>
 </div>
@@ -918,7 +932,7 @@ window.Quarto = {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/buckling.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-59" title="Optimal column."><img src="images/research/buckling.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal column."></a></p>
+<p><a href="images/research/buckling.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-60" title="Optimal column."><img src="images/research/buckling.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal column."></a></p>
 <figcaption>Optimal column.</figcaption>
 </figure>
 </div>
@@ -926,7 +940,7 @@ window.Quarto = {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/stool.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-60" title="Optimal stool."><img src="images/research/stool.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal stool."></a></p>
+<p><a href="images/research/stool.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-61" title="Optimal stool."><img src="images/research/stool.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal stool."></a></p>
 <figcaption>Optimal stool.</figcaption>
 </figure>
 </div>
@@ -1169,40 +1183,7 @@ window.Quarto = {
 { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
 </script>
-<script type="module">
-import * as THREE from 'three';
-import { STLLoader } from 'three/addons/loaders/STLLoader.js';
-import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-function view(card) {
-  const url = card.dataset.stl;
-  const box = document.createElement('div'); box.className = 'stl-canvas';
-  box.innerHTML = '<span class="stl-loading">Loading 3D model…</span>';
-  card.querySelector('img').replaceWith(box); card.querySelector('button').remove();
-  const w = box.clientWidth, h = box.clientHeight;
-  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2)); renderer.setSize(w, h);
-  const scene = new THREE.Scene();
-  const camera = new THREE.PerspectiveCamera(35, w / h, 0.01, 1000);
-  scene.add(new THREE.HemisphereLight(0xffffff, 0x666666, 1.6));
-  const dl = new THREE.DirectionalLight(0xffffff, 1.4); dl.position.set(2, 3, 4); scene.add(dl);
-  new STLLoader().load(url, (geo) => {
-    geo.computeVertexNormals(); geo.center(); geo.computeBoundingSphere();
-    const r = geo.boundingSphere.radius;
-    const mesh = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: 0x009acd, metalness: 0.1, roughness: 0.55 }));
-    scene.add(mesh);
-    camera.position.set(r * 2.0, r * 1.5, r * 3.0); camera.near = r / 100; camera.far = r * 100; camera.updateProjectionMatrix();
-    box.innerHTML = ''; box.appendChild(renderer.domElement);
-    const controls = new OrbitControls(camera, renderer.domElement);
-    controls.enableDamping = true; controls.autoRotate = true; controls.autoRotateSpeed = 1.2;
-    renderer.domElement.addEventListener('pointerdown', () => controls.autoRotate = false);
-    (function loop() { controls.update(); renderer.render(scene, camera); requestAnimationFrame(loop); })();
-  }, undefined, () => { box.innerHTML = '<span class="stl-loading">Could not load the model.</span>'; });
-}
-document.querySelectorAll('.stl-card').forEach(c => {
-  c.querySelector('button').addEventListener('click', () => view(c));
-  c.querySelector('img').addEventListener('click', () => view(c));
-});
-</script>
+<script type="module" src="stl-viewer.js"></script>
 </section>
 <section id="current-projects" class="level2">
 <h2 class="anchored" data-anchor-id="current-projects">Current projects</h2>
