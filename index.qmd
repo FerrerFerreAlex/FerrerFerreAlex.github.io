@@ -1,40 +1,97 @@
 ---
-title: "Alex Ferrer"
+pagetitle: "Alex Ferrer"
 page-layout: article
 ---
 
+::: {.hero .grid}
+
+::: {.g-col-12 .g-col-md-8}
+# Alex Ferrer {.hero-name}
+
+[Associate Professor, Universitat Politècnica de Catalunya · Researcher, CIMNE]{.hero-role}
+
+I use mathematics to design structures and materials that do things ordinary ones cannot: soft lattices that snap between stable shapes, microstructures with negative Poisson's ratio, lightweight parts whose geometry is computed rather than drawn. My tools are shape and topology optimization, homogenization and fast solvers, and most of them live in the open-source code [Swan](software.qmd).
+
+::: {.hero-links}
+[Research](research.qmd){.btn .btn-primary}
+[Publications](publications.qmd){.btn .btn-outline-primary}
+[Join the group](group.qmd#join-us){.btn .btn-outline-primary}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+![](images/profile.jpg){.hero-photo fig-alt="Alex Ferrer"}
+:::
+
+:::
+
+## Research themes
+
 ::: {.grid}
 
-::: {.g-col-12 .g-col-md-3}
-![](images/profile.jpg){.bio-photo fig-alt="Alex Ferrer"}
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+[![](images/research/bistable.gif){fig-alt="3D-printed bistable metamaterial switching between states"}](research.qmd#multistable)
 
-::: {.affil}
-**Associate Professor**<br>
-Universitat Politècnica de Catalunya (UPC)<br>
-Escola de Camins, Dept. of Civil and Environmental Engineering (DECA)<br><br>
-**Researcher**<br>
-CIMNE, CAMMS group<br><br>
-[alex.ferrer@upc.edu](mailto:alex.ferrer@upc.edu)
-:::
+#### Multistable metamaterials
+How do we design a soft material so that it has several stable shapes, and control the energy needed to switch between them?
 :::
 
-::: {.g-col-12 .g-col-md-9}
-I am an Associate Professor at the [Universitat Politècnica de Catalunya](https://www.upc.edu/) in Barcelona, in the Applied Mathematics and Statistics section of the Department of Civil and Environmental Engineering (Escola de Camins), and a researcher at [CIMNE](https://www.cimne.com/) in the [CAMMS group](https://www.cimne.com/3612/composites-and-advanced-materials-for-multifunctio/research), where I also work with the Deep Learning Team on AI for industrial inspection.
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+[![](images/research/material-design.jpg){fig-alt="Optimized auxetic microstructure"}](research.qmd#materials)
 
-My research is in computational mechanics: **shape and topology optimization**, **architected materials and metamaterials** (including bistable and hyperelastic designs), **homogenization and dehomogenization**, **reduced-order models** and **domain decomposition** preconditioners.
-
-I obtained my PhD in Computational Mechanics at UPC in 2017 on multiscale topology optimization ([thesis](https://futur.upc.edu/21128683)). I then held a Marie Skłodowska-Curie fellowship at the [CMAP, École Polytechnique](https://portail.polytechnique.edu/cmap/) with Grégoire Allaire ([more about that experience](marie-curie.qmd)), was a postdoc in the FEMPAR group working on HPC for topology optimization, and spent a year as a sponsored researcher at the [Mathematical Institute, University of Oxford](https://www.maths.ox.ac.uk/).
-
-I lead the development of [**Swan**](https://swanlab.github.io/Swan/), an open-source MATLAB laboratory for topology optimization and one of the most starred topology optimization codes on GitHub.
-
-Curiosity is my driving force as a researcher, and I believe in collaborative rather than competitive research. Do not hesitate to [contact me](mailto:alex.ferrer@upc.edu).
-
-::: {.links-row}
-[Google Scholar](https://scholar.google.com/citations?user=E717XtMAAAAJ)
-[ORCID](https://orcid.org/0000-0003-1011-0230)
-[Swan](https://github.com/SwanLab/Swan)
-[Thesis offers](group.qmd#thesis-offers)
+#### Architected materials
+Which microstructure delivers a prescribed effective response, and what are the limits of what a single material can achieve?
 :::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+[![](images/research/dehomogenization.jpg){fig-alt="Dehomogenized lattice with spatially varying holes"}](research.qmd#multiscale)
+
+#### Multiscale design and fast solvers
+How can we optimize at the scale of the microstructure without paying its full computational cost?
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+[![](images/research/structural3d.jpg){fig-alt="3D topology-optimized structure"}](research.qmd#topopt)
+
+#### Shape and topology optimization
+How do we let topology change freely, while keeping designs regular, connected and manufacturable?
 :::
 
 :::
+
+## News
+
+::: {.news}
+- **Dec 2026** · From January 2027 I co-organize the [LaCàN](https://www.lacan.upc.edu/) seminar series at UPC, first Wednesday of every month at 12:00.
+- **Sep 2026** · We hosted **HyperTop 2026**, a workshop on hyperelastic shape and topology optimization at CIMNE, Barcelona.
+- **Sep 2026** · Two new preprints: [energy-jump control in multistable structures](https://arxiv.org/abs/2609.12816) with P. Farrell and A. Paganini, and [EIFEM preconditioners for structural optimization](https://arxiv.org/abs/2609.20053).
+- **2026** · New papers in [IJSS](https://www.sciencedirect.com/science/article/pii/S0020768326002775) (buckling of columns), [Eng. Fract. Mech.](https://www.sciencedirect.com/science/article/pii/S0013794426006594) (phase-field via homogenization), [CMAME](https://www.sciencedirect.com/science/article/pii/S0045782526000046) (shell ROM element) and two in [SMO](https://link.springer.com/article/10.1007/s00158-026-04338-2).
+:::
+
+## Selected publications
+
+::: {.pub}
+[Controlling the energy jump of multistable structures using shape optimization.]{.title} A. Hadj Slimane, P. E. Farrell, A. Paganini, **A. Ferrer**. Submitted, 2026. [arXiv](https://arxiv.org/abs/2609.12816)
+:::
+
+::: {.pub}
+[Maximization of buckling load in varying cross-section columns.]{.title} **A. Ferrer**, B. Descalzi, A. Mañeru, J. C. Bellido. [Int. J. Solids Struct.]{.venue}, 2026. [Link](https://www.sciencedirect.com/science/article/pii/S0020768326002775)
+:::
+
+::: {.pub}
+[Stress minimization for lattice structures. Part I: Micro-structure design.]{.title} **A. Ferrer**, P. Geoffroy-Donders, G. Allaire. [Phil. Trans. R. Soc. A]{.venue}, 2021. [DOI](https://doi.org/10.1098/rsta.2020.0109)
+:::
+
+::: {.pub}
+[SIMP-ALL: a generalized SIMP method based on the topological derivative concept.]{.title} **A. Ferrer**. [Int. J. Numer. Methods Eng.]{.venue}, 2019. [DOI](https://doi.org/10.1002/nme.6140)
+:::
+
+::: {.pub}
+[A consistent relaxation of optimal design problems for coupling shape and topological derivatives.]{.title} S. Amstutz, C. Dapogny, **A. Ferrer**. [Numer. Math.]{.venue}, 2018. [DOI](https://doi.org/10.1007/s00211-018-0964-4)
+:::
+
+[All publications →](publications.qmd)
+
+## Collaborators
+
+Grégoire Allaire (École Polytechnique) · Samuel Amstutz (Avignon) · José Carlos Bellido (UCLM) · Ester Comellas (UPC) · Patrick Farrell (Oxford) · Joaquín A. Hernández (UPC) · Antoine Laurain (Duisburg–Essen) · Fermín Otero (CIMNE) · Javier Príncipe (UPC) · Ignacio Romero (UPM, IMDEA)

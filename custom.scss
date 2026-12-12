@@ -44,3 +44,39 @@ h2 { border-bottom: 2px solid $skyblue; padding-bottom: .2rem; margin-top: 2.2re
 .entry { margin-bottom: .8rem; }
 .entry .who { font-weight: 600; }
 .entry .meta { color: #666; font-size: .93rem; font-family: $font-family-sans-serif; }
+
+/* hero */
+.hero { margin-top: 1rem; margin-bottom: 1rem; align-items: center; }
+.hero-name { font-size: 2.6rem; margin-bottom: .2rem; border: none; }
+.hero-role { display: block; font-family: $font-family-sans-serif; color: #555; font-size: 1.05rem; margin-bottom: 1.2rem; }
+.hero-photo { width: 100%; max-width: 300px; border-radius: 6px; box-shadow: 0 4px 18px rgba(0,0,0,.12); }
+.hero-links { margin-top: 1.2rem; }
+.hero-links .btn { font-family: $font-family-sans-serif; font-weight: 600; margin: 0 .4rem .4rem 0; border-radius: 4px; }
+
+/* theme cards */
+.theme-card img { width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 6px; background: #f3f6f8; transition: transform .2s; }
+.theme-card img:hover { transform: scale(1.02); }
+.theme-card h4 { font-family: $font-family-sans-serif; font-size: 1.05rem; margin: .6rem 0 .3rem; }
+.theme-card p { font-size: .95rem; color: #444; }
+.theme-card figure, .gallery-card figure { margin-bottom: 0; }
+
+/* news */
+.news ul { list-style: none; padding-left: 0; }
+.news li { padding: .45rem 0; border-bottom: 1px solid #eee; }
+
+/* publication filter */
+.pub-filter { margin: 1rem 0 1.5rem; display: flex; flex-wrap: wrap; gap: .4rem; }
+.pub-filter button { font-family: $font-family-sans-serif; font-size: .9rem; border: 1px solid $skyblue;
+  background: #fff; color: darken($skyblue, 12%); border-radius: 999px; padding: .2rem .8rem; cursor: pointer; }
+.pub-filter button.active, .pub-filter button:hover { background: $skyblue; color: #fff; }
+
+/* people and join */
+.person { border-left: 3px solid $skyblue; padding: .3rem 0 .3rem .8rem; margin-bottom: .8rem; }
+.person .meta { color: #666; font-size: .92rem; font-family: $font-family-sans-serif; }
+.join-card { background: #f4fafd; border-radius: 6px; padding: 1rem 1.1rem; }
+.join-card h4 { font-family: $font-family-sans-serif; margin-top: 0; }
+
+/* figure captions */
+figcaption { font-size: .88rem; color: #666; font-family: $font-family-sans-serif; }
+.hero p { font-size: 1.12rem; line-height: 1.65; }
+.hero-photo { aspect-ratio: 1/1; object-fit: cover; object-position: 75% 30%; }

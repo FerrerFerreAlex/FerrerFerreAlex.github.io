@@ -1,0 +1,33 @@
+---
+title: "Software"
+---
+
+## Swan: Topology Optimization Laboratory
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-7}
+[Swan](https://github.com/SwanLab/Swan) is an open-source MATLAB laboratory for topology optimization that I created and lead at CIMNE. It is one of the most starred topology optimization codes on GitHub and the platform behind most of the results on this site, as well as the theses of the group.
+
+It solves 2D and 3D problems with density or level-set design variables, for structural optimization, material design and multiscale problems. It includes finite elements for elasticity, thermal, hyperelastic, Stokes and damage problems, unfitted meshes, filters and perimeter regularization, topological and shape derivatives, homogenization, reduced-order models, algebraic multigrid and neural-network tools.
+
+::: {.hero-links}
+[GitHub repository](https://github.com/SwanLab/Swan){.btn .btn-primary}
+[Swan website](https://swanlab.github.io/Swan/){.btn .btn-outline-primary}
+:::
+:::
+::: {.g-col-12 .g-col-md-5}
+![Compliant gripper designed and 3D-printed with Swan.](images/research/compliant.gif){loading="lazy"}
+:::
+:::
+
+### Getting started
+
+```bash
+git clone https://github.com/SwanLab/Swan.git
+```
+
+Open MATLAB in the `Swan` folder, add `src/` to the path and run any script in `Tutorials/`: meshes, FEM for elasticity and heat, level sets and unfitted meshes, filters, and around sixty topology optimization examples (density and level-set, compliance, compliant mechanisms, flexures, connectivity, non-designable domains, 3D).
+
+### A code written to be read
+
+Swan follows explicit [clean-code rules](https://github.com/SwanLab/Swan/wiki/Clean-code-rules): small classes, descriptive names, settings structures and factories. New contributors, usually students, start with [The Student's Guide to Clean Code Development](https://github.com/SwanLab/Swan/wiki/The-student%27s-guide-to-clean-code-development). Contributions and issues are welcome on GitHub.

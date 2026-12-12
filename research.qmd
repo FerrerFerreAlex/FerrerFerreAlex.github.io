@@ -2,88 +2,85 @@
 title: "Research"
 ---
 
-My work develops mathematical and computational tools to design structures and materials: optimization driven by shape and topological derivatives, multiscale formulations through homogenization and dehomogenization, and fast solvers through reduced-order models and domain decomposition. Most results below are computed with [Swan](https://github.com/SwanLab/Swan).
+I work on the mathematical and computational design of structures and materials. The common thread is a question: given a physical law and a target behaviour, what is the best geometry, and how far can geometry alone take us? Answering it requires sensitivities (shape and topological derivatives), multiscale models (homogenization and its inverse, dehomogenization) and solvers fast enough to run inside an optimization loop.
 
-## Lines of research
-
-- **Shape and topology optimization**: level-set and density methods, topological derivative, SIMP-All, perimeter and manufacturing constraints, connectivity constraints, optimal transport formulations.
-- **Architected materials and metamaterials**: inverse homogenization, auxetic and bistable cells, hyperelastic and multistable structures, energy-barrier control.
-- **Multiscale design**: homogenization, dehomogenization of lattice structures, stress minimization.
-- **Reduced-order models and solvers**: beam and shell ROM elements, EIFEM preconditioners, domain decomposition.
-- **Fracture**: phase-field models of fracture via homogenization.
-
-## Gallery
+## Multistable metamaterials {#multistable}
 
 ::: {.grid}
+::: {.g-col-12 .g-col-md-7}
+Soft architected materials can hold several stable configurations and switch between them under load, which makes them candidates for deployable, reconfigurable and energy-absorbing devices. The open questions are how to place the stable states where we want them, how to control the energy barrier and the energy jump between them, and how to design the transition path itself. We combine hyperelastic models with shape and topology optimization, then 3D-print and test the designs.
 
-::: {.g-col-12 .g-col-md-4 .gallery-card}
-![](images/research/bistable.gif){fig-alt="" loading="lazy"}
-
-#### Bistable metamaterials
-Flexible metamaterials with bistable behaviour, using hyperelastic models to capture large deformations and transitions between stable configurations, then 3D-printed and tested.
+**Key papers.** [Energy jump of multistable structures](https://arxiv.org/abs/2609.12816) (with Farrell and Paganini) · [Shape optimization for polyconvex hyperelastic materials](publications.qmd) (with Díaz-Avalos and Laurain).<br>
+**Projects.** FLEXION, TOMAT.
+:::
+::: {.g-col-12 .g-col-md-5}
+![3D-printed bistable lattice switching between stable states.](images/research/bistable.gif){loading="lazy"}
+:::
 :::
 
-::: {.g-col-12 .g-col-md-4 .gallery-card}
-![](images/research/structural3d.jpg){fig-alt="" loading="lazy"}
+## Architected materials {#materials}
 
-#### 3D structural optimization
-Stiffness maximization in 3D, applied to functional objects (a punch, a stool) exported directly as STL files for additive manufacturing.
+::: {.grid}
+::: {.g-col-12 .g-col-md-7}
+Inverse homogenization asks which microstructure produces a prescribed effective elasticity tensor: maximum bulk or shear stiffness, negative Poisson's ratio, extreme anisotropy. We solve it with level-set methods driven by the topological derivative, in 2D and 3D, accounting for additive manufacturing length scales, and we study the limits of attainable material properties.
+
+**Key papers.** [Inverse homogenization using the topological derivative](https://doi.org/10.1108/EC-08-2021-0435) · [Two-scale topology optimization](https://doi.org/10.1002/nme.5742) · [Vademecum-based multiscale material design](https://amses-journal.springeropen.com/articles/10.1186/s40323-016-0078-4).
+:::
+::: {.g-col-12 .g-col-md-5}
+::: {.grid}
+::: {.g-col-6}
+![Auxetic cell.](images/research/material-design.jpg){loading="lazy"}
+:::
+::: {.g-col-6}
+![3D maximum-shear lattice.](images/research/lattices3d.jpg){loading="lazy"}
+:::
+:::
+:::
 :::
 
-::: {.g-col-12 .g-col-md-4 .gallery-card}
-![](images/research/material-design.jpg){fig-alt="" loading="lazy"}
+## Multiscale design and fast solvers {#multiscale}
 
-#### Material design
-Architected materials with a prescribed effective response, obtained by inverse homogenization with adjoint and level-set methods; 2D and 3D, auxetic designs and 3D printing.
+::: {.grid}
+::: {.g-col-12 .g-col-md-7}
+Optimizing a structure at the scale of its microstructure is computationally out of reach. Homogenization lets us optimize on a coarse scale; dehomogenization then reconstructs a high-resolution lattice with spatially varying cells, by composing level sets with conformal maps. The same tension between resolution and cost drives our reduced-order models (beam and shell ROM elements, EIFEM) and their use as preconditioners for iterative solvers, linked to domain decomposition methods. Homogenization also gives a route to phase-field fracture models.
+
+**Key papers.** [Stress minimization for lattice structures](https://doi.org/10.1098/rsta.2020.0109) (with Allaire and Geoffroy-Donders) · [EIFEM preconditioners](https://www.sciencedirect.com/science/article/abs/pii/S0045782525005298) · [Phase-field fracture via homogenization](https://link.springer.com/article/10.1007/s10704-025-00861-3).
+:::
+::: {.g-col-12 .g-col-md-5}
+![Dehomogenized structure with spatially varying inclusions.](images/research/dehomogenization.jpg){loading="lazy"}
+:::
 :::
 
-::: {.g-col-12 .g-col-md-4 .gallery-card}
-![](images/research/dehomogenization.jpg){fig-alt="" loading="lazy"}
+## Shape and topology optimization {#topopt}
 
-#### Dehomogenization
-Lattice structures optimized at the homogenized scale and dehomogenized by composing level sets with conformal maps, giving fast, high-resolution designs with spatially varying holes.
+::: {.grid}
+::: {.g-col-12 .g-col-md-7}
+Topology optimization lets the layout of material emerge from the physics, but raw optimal designs can be irregular, disconnected or impossible to manufacture. We develop the underlying tools: the topological derivative and the SIMP-ALL interpolation, consistent coupling of shape and topological derivatives, perimeter and anisotropic perimeter regularization for length scale and overhang control, connectivity constraints, null-space algorithms for many constraints, and optimal transport formulations. Applications include compliant mechanisms, aerospace components and the buckling of columns.
+
+**Key papers.** [SIMP-ALL](https://doi.org/10.1002/nme.6140) · [Coupling shape and topological derivatives](https://doi.org/10.1007/s00211-018-0964-4) · [Total perimeter approximation](https://doi.org/10.1051/cocv/2022005) · [Length and overhang control](https://doi.org/10.1002/nme.7662) · [Buckling of columns](https://www.sciencedirect.com/science/article/pii/S0020768326002775).
+:::
+::: {.g-col-12 .g-col-md-5}
+::: {.grid}
+::: {.g-col-6}
+![Perimeter in 3D.](images/research/perimeter.gif){loading="lazy"}
+:::
+::: {.g-col-6}
+![3D-printed gripper.](images/research/compliant.gif){loading="lazy"}
+:::
+::: {.g-col-6}
+![Optimal column.](images/research/buckling.gif){loading="lazy"}
+:::
+::: {.g-col-6}
+![Optimal stool.](images/research/stool.gif){loading="lazy"}
+:::
+:::
+:::
 :::
 
-::: {.g-col-12 .g-col-md-4 .gallery-card}
-![](images/research/lattices3d.jpg){fig-alt="" loading="lazy"}
+## Current projects
 
-#### 3D lattices and metamaterials
-Maximum-bulk and maximum-shear lattices at very low volume fractions, and 3D metamaterials with non-intuitive responses, obtained with level-set methods.
-:::
+- **FLEXION** (2024–2027, MCIU–DFG/AEI bilateral, with A. Laurain): shape and topology optimization of flexible, hyperelastic materials and structures. PI.
+- **TOMAT** (2024–2027, MCIU): topology optimization with composite and flexible materials. PI.
+- **Mission Management System** (2025–2027, Singular Aircraft): trajectory optimization and autopilot co-development for UAVs. PI.
 
-::: {.g-col-12 .g-col-md-4 .gallery-card}
-![](images/research/compliant.gif){fig-alt="" loading="lazy"}
-
-#### Compliant mechanisms
-Grippers and inverters obtained by maximizing tip displacements with density and level-set methods, manufactured with 3D printing.
-:::
-
-::: {.g-col-12 .g-col-md-4 .gallery-card}
-![](images/research/perimeter.gif){fig-alt="" loading="lazy"}
-
-#### Perimeter and anisotropic perimeter
-Total, relative and anisotropic perimeter penalization to control length scale and overhang in additive manufacturing, in 2D and 3D.
-:::
-
-::: {.g-col-12 .g-col-md-4 .gallery-card}
-![](images/research/shape.gif){fig-alt="" loading="lazy"}
-
-#### Shape optimization
-Shape derivatives to optimize the boundary of a domain, from benchmark shapes to hyperelastic and multistable structures.
-:::
-
-::: {.g-col-12 .g-col-md-4 .gallery-card}
-![](images/research/buckling.gif){fig-alt="" loading="lazy"}
-
-#### Buckling of columns
-Optimal cross-section along the length of a column to maximize the first buckling load.
-:::
-
-::: {.g-col-12 .g-col-md-4 .gallery-card}
-![](images/research/benchmarks.gif){fig-alt="" loading="lazy"}
-
-#### Classical benchmarks
-Cantilever, bridge and stool examples in 2D and 3D, the reference problems of topology optimization.
-:::
-
-:::
+Past projects (MSCA MADAM, ESA TopSat, ERC COMP-DES-MAT, H2020 ExaQUte, FIBREGY, ANR SHAPO, among others) are listed in the [CV](cv.qmd#grants).
