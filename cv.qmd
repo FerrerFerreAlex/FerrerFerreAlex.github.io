@@ -2,6 +2,8 @@
 title: "Curriculum vitae"
 ---
 
+[Download PDF](files/AlexFerrer_CV.pdf){.btn .btn-outline-primary .btn-sm}
+
 ## Positions
 
 - **Associate Professor** (Professor Agregat, permanent), Universitat Politècnica de Catalunya, since Sep 2023. Department of Civil and Environmental Engineering (DECA), Applied Mathematics and Statistics section, Escola de Camins, since Sep 2026; previously Department of Physics, Aeronautics section (ESEIAAT).

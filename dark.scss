@@ -1,0 +1,32 @@
+/*-- scss:defaults --*/
+$body-bg: #14181c;
+$body-color: #dde3e8;
+$link-color: #5fc6ea;
+$navbar-bg: #14181c;
+$navbar-fg: #cfd6dc;
+$footer-bg: #14181c;
+$headings-color: #eef2f5;
+
+/*-- scss:rules --*/
+h1, h2, h3, h4 { color: #eef2f5; }
+.navbar { border-bottom: 1px solid #2a3138; }
+.navbar-brand, .navbar-title { color: #eef2f5 !important; }
+.affil, .hero-role, .meta, .person .meta, .entry .meta, figcaption, .compare > p { color: #9aa6b0 !important; }
+.theme-card p, .gallery-card p { color: #c2cad1; }
+.feature, .join-card { background: #1b2329; }
+.news li { border-bottom-color: #2a3138; }
+.pub .tag { background: #16303b; }
+.pub-filter button { background: transparent; }
+details { border-color: #2a3138; }
+.initials { background: #16303b; color: #7fd3f0; }
+.theme-card img, .gallery-card img, .sim-grid img, .compare img { background: #1f262c; }
+.compare img { border-color: #2a3138; background: #fff; }
+.sim-grid img { background: #fff; }
+.contact { color: #c2cad1; }
+body { color: #dde3e8 !important; background-color: #14181c !important; }
+#quarto-content, main, .page-columns, #quarto-document-content, .content { background-color: transparent !important; }
+.navbar, .navbar.navbar-expand-lg { background-color: #14181c !important; }
+.navbar .nav-link, .navbar .navbar-brand, .navbar .bi { color: #cfd6dc !important; }
+.navbar .nav-link.active { color: #5fc6ea !important; }
+p, li, td, .pub, .entry, .thesis { color: #dde3e8; }
+.page-footer, .nav-footer { background-color: #14181c !important; color: #9aa6b0; }

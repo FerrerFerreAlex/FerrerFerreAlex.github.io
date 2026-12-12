@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: _site
+  render:
+    - "*.qmd"
+    - "!tools/"
 
 website:
   title: "Alex Ferrer"
@@ -45,6 +48,7 @@ format:
   html:
     theme:
       light: [cosmo, custom.scss]
+      dark: [darkly, custom.scss, dark.scss]
     toc: false
     smooth-scroll: true
     lightbox: true
