@@ -197,7 +197,7 @@ Summer internship: Swan<br>
 :::
 
 ::: {.person-card}
-[OS]{.initials}
+![](images/people/oliver-schwahofer.jpg){fig-alt="Oliver Schwahofer"}
 
 **Oliver Schwahofer**<br>
 Internship: lattice microstructures in Swan, with R. Rubio and J. A. Torres<br>
