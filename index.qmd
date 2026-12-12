@@ -58,7 +58,7 @@ I use mathematics to design structures and materials that do things ordinary one
 [Printed]{.compare-tag .printed}
 
 ```{=html}
-<video src="images/bistable/printed-rotating-lattice-stretch.mp4" autoplay muted loop playsinline preload="metadata"></video>
+<video src="images/bistable/printed-rotating-lattice-compress.mp4" autoplay muted loop playsinline preload="metadata"></video>
 ```
 :::
 ::: {.compare}

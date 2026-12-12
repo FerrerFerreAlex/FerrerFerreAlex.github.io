@@ -78,9 +78,9 @@ The same 3D-printed lattice rests in either configuration with no external force
 [Printed]{.compare-tag .printed}
 
 ```{=html}
-<video src="images/bistable/printed-rotating-lattice-stretch.mp4" autoplay muted loop playsinline preload="metadata"></video>
+<video src="images/bistable/printed-rotating-lattice-compress.mp4" autoplay muted loop playsinline preload="metadata"></video>
 ```
-The same rotating cells printed in flexible TPU and stretched by hand.
+A printed lattice of rotating cells, compressed by hand.
 :::
 :::
 
@@ -282,15 +282,6 @@ Overhangs need support material, so we penalize them directly in the optimizatio
 :::
 ::: {.g-col-6 .g-col-md-4}
 ![Overhang-free bridge.](images/am/am-bridge-overhang.gif){group="am" loading="lazy"}
-:::
-::: {.g-col-6 .g-col-md-4}
-![Table under overhang control.](images/am/am-table.gif){group="am" loading="lazy"}
-:::
-::: {.g-col-6 .g-col-md-4}
-![Plate, top view.](images/am/am-plate-top.gif){group="am" loading="lazy"}
-:::
-::: {.g-col-6 .g-col-md-4}
-![Cantilever with build direction.](images/am/am-cantilever.gif){group="am" loading="lazy"}
 :::
 :::
 
