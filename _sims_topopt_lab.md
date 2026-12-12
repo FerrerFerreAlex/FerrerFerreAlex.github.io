@@ -4,6 +4,8 @@ From the lab: recent simulations by the group
 
 ```{=html}
 <div class="sim-grid">
+<figure><video src="images/sims/topopt/lab/topopt-cantilever-levelset-holes.mp4" poster="images/sims/topopt/lab/topopt-cantilever-levelset-holes.jpg" autoplay muted loop playsinline preload="none"></video><figcaption>Level-set cantilever from a perforated plate: holes grow, merge and settle into a truss (J. A. Torres).</figcaption></figure>
+<figure><video src="images/sims/topopt/lab/topopt-arch-bridge-sharp.mp4" poster="images/sims/topopt/lab/topopt-arch-bridge-sharp.jpg" autoplay muted loop playsinline preload="none"></video><figcaption>Arch bridge with a sharp interface, converging to a clean truss (J. A. Torres).</figcaption></figure>
 <figure><video src="images/sims/topopt/lab/2025-10-28_isodensity.mp4" poster="images/sims/topopt/lab/2025-10-28_isodensity.jpg" autoplay muted loop playsinline preload="none"></video><figcaption>Cantilever, isotropic, density method (J. A. Torres).</figcaption></figure>
 <figure><video src="images/sims/topopt/lab/2025-10-28_anidensity.mp4" poster="images/sims/topopt/lab/2025-10-28_anidensity.jpg" autoplay muted loop playsinline preload="none"></video><figcaption>Same cantilever with anisotropic perimeter, density (J. A. Torres).</figcaption></figure>
 <figure><video src="images/sims/topopt/lab/2025-10-28_isolevelset.mp4" poster="images/sims/topopt/lab/2025-10-28_isolevelset.jpg" autoplay muted loop playsinline preload="none"></video><figcaption>Cantilever, isotropic, level set (J. A. Torres).</figcaption></figure>

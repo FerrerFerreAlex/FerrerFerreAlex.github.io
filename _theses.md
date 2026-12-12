@@ -29,7 +29,7 @@
 
 <details><summary>2024/25 · 9 bachelor, 3 master</summary>
 <div class="thesis-grid">
-<div class="thesis"><span class="initials">ME</span><div><strong>Mohamed Esmail</strong><br>Nonlinear filters for topology optimization<br><span class="meta">Master · TU Munich, visiting · with Fabian Duddeck (TUM), Jose Antonio Torres Lerma</span></div></div>
+<div class="thesis"><img src="images/people/mohamed-esmail.jpg" alt="Mohamed Esmail" loading="lazy"><div><strong>Mohamed Esmail</strong><br>Nonlinear filters for topology optimization<br><span class="meta">Master · TU Munich, visiting · with Fabian Duddeck (TUM), Jose Antonio Torres Lerma</span></div></div>
 <div class="thesis"><img src="images/people/pau-tarres.jpg" alt="Pau Tarrés Jané" loading="lazy"><div><strong>Pau Tarrés Jané</strong><br>Solving the Navier–Stokes Problem Using Large-Scale Optimization Techniques<br><span class="meta">Master</span></div></div>
 <div class="thesis"><span class="initials">XP</span><div><strong>Xavier Pozo Diaz</strong><br>Study of optimal control and trajectory optimization with direct methods<br><span class="meta">Master · with Francesc Betorz Martinez</span></div></div>
 <div class="thesis"><span class="initials">AF</span><div><strong>Albert Font Guixé</strong><br>Iterative solvers for metamaterials modelling via machine learning<br><span class="meta">Bachelor · with Raul Rubio Serrano</span></div></div>

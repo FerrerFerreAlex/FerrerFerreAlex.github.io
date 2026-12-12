@@ -351,15 +351,15 @@ What if material were a cloud of particles that moves to where it is needed? In 
 ::: {.video-grid}
 ::: {.video-card}
 ```{=html}
-<video class="media-fixed" src="images/ot/mendez_ot_particles_compliance.mp4" poster="images/ot/mendez_ot_particles_compliance.jpg" autoplay muted loop playsinline preload="metadata"></video>
+<video class="media-fixed" src="images/ot/mendez_ot_particles_perimeter.mp4" poster="images/ot/mendez_ot_particles_perimeter.jpg" autoplay muted loop playsinline preload="metadata"></video>
 ```
-Compliance minimization as an optimal transport of material particles: a uniform cloud condenses into a truss of thin bars.
+Compliance minimization as an optimal transport of material particles, with a perimeter term: a uniform cloud condenses into a cantilever truss.
 :::
 ::: {.video-card}
 ```{=html}
 <video class="media-fixed" src="images/ot/mendez_ot_density_total_perimeter.mp4" poster="images/ot/mendez_ot_density_total_perimeter.jpg" autoplay muted loop playsinline preload="metadata"></video>
 ```
-The filtered density with a total-perimeter term: material separates into a hierarchical cantilever.
+The density induced by the same particles: material separates into a hierarchical cantilever.
 :::
 :::
 
