@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-1d0b947a9aa6376ab507de799724cab6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-05d6be05fdc2010783525af73d97258a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-1d0b947a9aa6376ab507de799724cab6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4d4a9d717296cb385aeabd63514888d2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-8c800287de606e1c8c23214917a30547.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-4d4a9d717296cb385aeabd63514888d2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -396,6 +396,7 @@ window.Quarto = {
   <li><a href="#controlling-length-scale-with-the-perimeter" id="toc-controlling-length-scale-with-the-perimeter" class="nav-link" data-scroll-target="#controlling-length-scale-with-the-perimeter">Controlling length scale with the perimeter</a></li>
   <li><a href="#designing-for-3d-printing" id="toc-designing-for-3d-printing" class="nav-link" data-scroll-target="#designing-for-3d-printing">Designing for 3D printing</a></li>
   </ul></li>
+  <li><a href="#trajectories" id="toc-trajectories" class="nav-link" data-scroll-target="#trajectories">Optimal control of flight trajectories</a></li>
   <li><a href="#explore-3d" id="toc-explore-3d" class="nav-link" data-scroll-target="#explore-3d">Explore in 3D</a></li>
   <li><a href="#current-projects" id="toc-current-projects" class="nav-link" data-scroll-target="#current-projects">Current projects</a></li>
   </ul>
@@ -1317,6 +1318,83 @@ window.Quarto = {
 <figure class="figure"><video src="images/sims/topopt/lab/2024-12-02_video_e_rapid.mp4" poster="images/sims/topopt/lab/2024-12-02_video_e_rapid.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>First 3D optimization of an industrial part.</figcaption></figure>
 </div>
 </section>
+</section>
+<section id="trajectories" class="level2">
+<h2 class="anchored" data-anchor-id="trajectories">Optimal control of flight trajectories</h2>
+<p>How should an aircraft fly from A to B when every second, every kilogram of fuel and every metre of clearance counts, and the answer is needed within seconds? Optimal control asks for the best trajectory the vehicle can actually fly, but the resulting problems are large, nonconvex and fragile, and their solvers are slow and depend heavily on the first guess. The questions that drive our structural solvers return here: how to precondition, how to warm start, and how far real time can be pushed.</p>
+<p>We transcribe the equations of flight by direct collocation into sparse nonlinear programs, solved with interior-point methods and exact derivatives. Two levels of fidelity are chained, a point-mass model and a full six-degree-of-freedom rigid body, seeded by a graph-search path and an inverse-dynamics trim. Terrain, no-fly zones, geofences and waypoints enter as hard or soft constraints. The line grew from bachelor and master theses and is now developed with Singular Aircraft for a mission management system and its autopilot (G. Morales, P. Urioste, M. López).</p>
+<div class="grid">
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/trajectories/mms-three-nfz-top-3d.jpg" class="lightbox" data-gallery="traj" title="Three no-fly zones, one optimal path (top and 3D views)."><img src="images/trajectories/mms-three-nfz-top-3d.jpg" class="img-fluid figure-img" loading="lazy" alt="Three no-fly zones, one optimal path (top and 3D views)."></a></p>
+<figcaption>Three no-fly zones, one optimal path (top and 3D views).</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/trajectories/mms-terrain-ridge.jpg" class="lightbox" data-gallery="traj" title="Terrain clearance: the optimal climb over a ridge, with the elevation model as a constraint."><img src="images/trajectories/mms-terrain-ridge.jpg" class="img-fluid figure-img" loading="lazy" alt="Terrain clearance: the optimal climb over a ridge, with the elevation model as a constraint."></a></p>
+<figcaption>Terrain clearance: the optimal climb over a ridge, with the elevation model as a constraint.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/trajectories/mms-soft-hard-nfz.jpg" class="lightbox" data-gallery="traj" title="Hard and soft no-fly zones: a soft zone may be crossed, at a cost."><img src="images/trajectories/mms-soft-hard-nfz.jpg" class="img-fluid figure-img" loading="lazy" alt="Hard and soft no-fly zones: a soft zone may be crossed, at a cost."></a></p>
+<figcaption>Hard and soft no-fly zones: a soft zone may be crossed, at a cost.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/trajectories/mms-geofence.jpg" class="lightbox" data-gallery="traj" title="Soft and hard geofences."><img src="images/trajectories/mms-geofence.jpg" class="img-fluid figure-img" loading="lazy" alt="Soft and hard geofences."></a></p>
+<figcaption>Soft and hard geofences.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/trajectories/mms-nfz-waypoints-heading.jpg" class="lightbox" data-gallery="traj" title="No-fly zones and waypoints with an imposed heading."><img src="images/trajectories/mms-nfz-waypoints-heading.jpg" class="img-fluid figure-img" loading="lazy" alt="No-fly zones and waypoints with an imposed heading."></a></p>
+<figcaption>No-fly zones and waypoints with an imposed heading.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/trajectories/urioste-warmstart-hybridastar.jpg" class="lightbox" data-gallery="traj" title="A flyable first guess (Hybrid A* plus inverse dynamics) lets the interior-point solver converge where cold starts stall (TFG P. Urioste, 2026)."><img src="images/trajectories/urioste-warmstart-hybridastar.jpg" class="img-fluid figure-img" loading="lazy" alt="A flyable first guess (Hybrid A* plus inverse dynamics) lets the interior-point solver converge where cold starts stall (TFG P. Urioste, 2026)."></a></p>
+<figcaption>A flyable first guess (Hybrid A* plus inverse dynamics) lets the interior-point solver converge where cold starts stall (TFG P. Urioste, 2026).</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/trajectories/mms-hybridastar-path.jpg" class="lightbox" data-gallery="traj" title="From a graph-search path…"><img src="images/trajectories/mms-hybridastar-path.jpg" class="img-fluid figure-img" loading="lazy" alt="From a graph-search path…"></a></p>
+<figcaption>From a graph-search path…</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/trajectories/mms-fc-solution-collocation-nodes.jpg" class="lightbox" data-gallery="traj" title="…to the optimal-control solution on its collocation nodes."><img src="images/trajectories/mms-fc-solution-collocation-nodes.jpg" class="img-fluid figure-img" loading="lazy" alt="…to the optimal-control solution on its collocation nodes."></a></p>
+<figcaption>…to the optimal-control solution on its collocation nodes.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="video-grid">
+<div class="video-card">
+<video class="media-fixed" src="images/trajectories/minfuel-vs-maxspeed-3d.mp4" poster="images/trajectories/minfuel-vs-maxspeed-3d.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>Same start and end, two objectives: minimum fuel against maximum speed.</p>
+</div>
+</div>
 </section>
 <section id="explore-3d" class="level2">
 <h2 class="anchored" data-anchor-id="explore-3d">Explore in 3D</h2>
