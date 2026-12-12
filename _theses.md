@@ -25,7 +25,7 @@
 <div class="thesis"><span class="initials">MR</span><div><strong>Marc Rodríguez Donoso</strong><br>Towards Real-Time 3D Optimal Control of UAV Trajectories Using Preconditioning Techniques<br><span class="meta">Bachelor</span></div></div>
 <div class="thesis"><span class="initials">PU</span><div><strong>Pablo Urioste Alarcón</strong><br>3D Minimum-Time Trajectory Planning for Aircraft Climb, Cruise, and Descent with Accelerated Flight Profiles in a Mission Management System<br><span class="meta">Bachelor</span></div></div>
 <div class="thesis"><span class="initials">PM</span><div><strong>Pol Morató Molina</strong><br>Development of a 2D Aerodynamic Topology Optimization Framework<br><span class="meta">Bachelor · with Ricardo Javier Principe Rubio</span></div></div>
-<div class="thesis"><span class="initials">SS</span><div><strong>Sergio Sanz álvaro</strong><br>Optimization and Numerical Analysis of Composite Shell Wings under Static and Dynamic Loads<br><span class="meta">Bachelor</span></div></div>
+<div class="thesis"><span class="initials">SS</span><div><strong>Sergio Sanz Álvaro</strong><br>Optimization and Numerical Analysis of Composite Shell Wings under Static and Dynamic Loads<br><span class="meta">Bachelor</span></div></div>
 </div>
 </details>
 
@@ -58,7 +58,7 @@
 <div class="thesis"><img src="images/people/mario-fernandez.jpg" alt="Mario Fernández Varela" loading="lazy"><div><strong>Mario Fernández Varela</strong><br>Study of Iterative Solvers for Structural Analysis<br><span class="meta">Bachelor · with Raul Rubio Serrano</span></div></div>
 <div class="thesis"><img src="images/people/pau-cornudella.jpg" alt="Pau Cornudella Quer" loading="lazy"><div><strong>Pau Cornudella Quer</strong><br>Structural Design of Rotational Axis Component of the Tail Stabilizer via Topology Optimization<br><span class="meta">Bachelor</span></div></div>
 <div class="thesis"><img src="images/people/rosa-galan.jpg" alt="Rosa Galan Muñoz" loading="lazy"><div><strong>Rosa Galan Muñoz</strong><br>Study of optimal design of structures considering multiple materials<br><span class="meta">Bachelor · with Jose Antonio Torres Lerma</span></div></div>
-<div class="thesis"><img src="images/people/alvaro-casas.jpg" alt="álvaro Casas Martínez" loading="lazy"><div><strong>álvaro Casas Martínez</strong><br>Study of the design of a bicycle frame by comparing different topology optimization softwares<br><span class="meta">Bachelor · with Jose Antonio Torres Lerma</span></div></div>
+<div class="thesis"><img src="images/people/alvaro-casas.jpg" alt="Álvaro Casas Martínez" loading="lazy"><div><strong>Álvaro Casas Martínez</strong><br>Study of the design of a bicycle frame by comparing different topology optimization softwares<br><span class="meta">Bachelor · with Jose Antonio Torres Lerma</span></div></div>
 </div>
 </details>
 
@@ -76,7 +76,7 @@
 <div class="thesis"><img src="images/people/pau-gil.jpg" alt="Pau Gil Corretger" loading="lazy"><div><strong>Pau Gil Corretger</strong><br>Study of solver strategies to deal with boundary conditions in multi-physics problems<br><span class="meta">Bachelor</span></div></div>
 <div class="thesis"><img src="images/people/pau-tarres.jpg" alt="Pau Tarrés Jané" loading="lazy"><div><strong>Pau Tarrés Jané</strong><br>Study of finite element discretizations for multi-physics problems<br><span class="meta">Bachelor</span></div></div>
 <div class="thesis"><img src="images/people/pol-ruiz.jpg" alt="Pol Ruíz Celada" loading="lazy"><div><strong>Pol Ruíz Celada</strong><br>Study of Krylov methods for topology optimization<br><span class="meta">Bachelor</span></div></div>
-<div class="thesis"><span class="initials">VX</span><div><strong>Valeri Xavier Mascarilla Guiu</strong><br>Study of automatic differentiation in topology optimization<br><span class="meta">Bachelor</span></div></div>
+<div class="thesis"><img src="images/people/valeri-mascarilla.jpg" alt="Valeri Xavier Mascarilla Guiu" loading="lazy"><div><strong>Valeri Xavier Mascarilla Guiu</strong><br>Study of automatic differentiation in topology optimization<br><span class="meta">Bachelor</span></div></div>
 <div class="thesis"><img src="images/people/younes-akhazzan.jpg" alt="Younes Akhazzan El Bouazaoui" loading="lazy"><div><strong>Younes Akhazzan El Bouazaoui</strong><br>Study of dehomogenization methods in topology optimization<br><span class="meta">Bachelor</span></div></div>
 </div>
 </details>
