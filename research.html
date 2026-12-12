@@ -387,18 +387,19 @@ window.Quarto = {
   <li><a href="#rotating-units-and-kirigami" id="toc-rotating-units-and-kirigami" class="nav-link" data-scroll-target="#rotating-units-and-kirigami">Rotating units and kirigami</a></li>
   </ul></li>
   <li><a href="#materials" id="toc-materials" class="nav-link" data-scroll-target="#materials">Architected materials</a></li>
-  <li><a href="#multiscale" id="toc-multiscale" class="nav-link" data-scroll-target="#multiscale">Multiscale design and fast solvers</a>
+  <li><a href="#multiscale" id="toc-multiscale" class="nav-link" data-scroll-target="#multiscale">Multiscale design</a>
   <ul class="collapse">
-  <li><a href="#fracture-via-homogenization" id="toc-fracture-via-homogenization" class="nav-link" data-scroll-target="#fracture-via-homogenization">Fracture via homogenization</a></li>
   <li><a href="#stress-minimizing-lattices" id="toc-stress-minimizing-lattices" class="nav-link" data-scroll-target="#stress-minimizing-lattices">Stress-minimizing lattices</a></li>
   </ul></li>
+  <li><a href="#rom" id="toc-rom" class="nav-link" data-scroll-target="#rom">Reduced-order models and fast solvers</a></li>
+  <li><a href="#fracture" id="toc-fracture" class="nav-link" data-scroll-target="#fracture">Fracture and damage</a></li>
   <li><a href="#topopt" id="toc-topopt" class="nav-link" data-scroll-target="#topopt">Shape and topology optimization</a>
   <ul class="collapse">
   <li><a href="#controlling-length-scale-with-the-perimeter" id="toc-controlling-length-scale-with-the-perimeter" class="nav-link" data-scroll-target="#controlling-length-scale-with-the-perimeter">Controlling length scale with the perimeter</a></li>
   <li><a href="#designing-for-3d-printing" id="toc-designing-for-3d-printing" class="nav-link" data-scroll-target="#designing-for-3d-printing">Designing for 3D printing</a></li>
   <li><a href="#connectivity-no-enclosed-voids" id="toc-connectivity-no-enclosed-voids" class="nav-link" data-scroll-target="#connectivity-no-enclosed-voids">Connectivity: no enclosed voids</a></li>
-  <li><a href="#topology-optimization-as-optimal-transport" id="toc-topology-optimization-as-optimal-transport" class="nav-link" data-scroll-target="#topology-optimization-as-optimal-transport">Topology optimization as optimal transport</a></li>
   </ul></li>
+  <li><a href="#optimal-transport" id="toc-optimal-transport" class="nav-link" data-scroll-target="#optimal-transport">Optimal transport and gradient flows</a></li>
   <li><a href="#trajectories" id="toc-trajectories" class="nav-link" data-scroll-target="#trajectories">Optimal control of flight trajectories</a></li>
   <li><a href="#explore-3d" id="toc-explore-3d" class="nav-link" data-scroll-target="#explore-3d">Explore in 3D</a></li>
   <li><a href="#current-projects" id="toc-current-projects" class="nav-link" data-scroll-target="#current-projects">Current projects</a></li>
@@ -811,17 +812,16 @@ window.Quarto = {
 <p>From the lab: recent simulations by the group</p>
 </div>
 <div class="sim-grid">
-<figure class="figure"><video src="images/sims/materials/lab/2024-03-26_lshape.mp4" poster="images/sims/materials/lab/2024-03-26_lshape.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Phase-field crack in an L-shaped domain (G. Villalta).</figcaption></figure>
 <figure class="figure"><video src="images/sims/topopt/lab/2023-06-30_02_normal_vertical_plate_ns_0-85_grid.mp4" poster="images/sims/topopt/lab/2023-06-30_02_normal_vertical_plate_ns_0-85_grid.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>3D plate with vertical holes under load.</figcaption></figure>
 <figure class="figure"><video src="images/sims/topopt/lab/2023-06-30_04_normal_diagonal_ns_0-85_grid.mp4" poster="images/sims/topopt/lab/2023-06-30_04_normal_diagonal_ns_0-85_grid.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Same plate with diagonal holes.</figcaption></figure>
 </div>
 </section>
 <section id="multiscale" class="level2">
-<h2 class="anchored" data-anchor-id="multiscale">Multiscale design and fast solvers</h2>
+<h2 class="anchored" data-anchor-id="multiscale">Multiscale design</h2>
 <div class="grid">
 <div class="g-col-12 g-col-md-7">
-<p>Optimizing a structure at the scale of its microstructure is computationally out of reach. Homogenization lets us optimize on a coarse scale; dehomogenization then reconstructs a high-resolution lattice with spatially varying cells, by composing level sets with conformal maps. The same tension between resolution and cost drives our reduced-order models (beam and shell ROM elements, EIFEM) and their use as preconditioners for iterative solvers, linked to domain decomposition methods. Homogenization also gives a route to phase-field fracture models.</p>
-<p><strong>Key papers.</strong> <a href="https://doi.org/10.1098/rsta.2020.0109">Stress minimization for lattice structures</a> (with Allaire and Geoffroy-Donders) · <a href="https://www.sciencedirect.com/science/article/abs/pii/S0045782525005298">EIFEM preconditioners</a> · <a href="https://link.springer.com/article/10.1007/s10704-025-00861-3">Phase-field fracture via homogenization</a>.</p>
+<p>Optimizing a structure at the scale of its microstructure is computationally out of reach. Homogenization lets us optimize on a coarse scale; dehomogenization then reconstructs a high-resolution lattice with spatially varying cells, by composing level sets with conformal maps. The open questions are how much performance is lost between the homogenized optimum and a printable lattice, and how to handle stress, which homogenization averages away.</p>
+<p><strong>Key papers.</strong> <a href="https://doi.org/10.1098/rsta.2020.0109">Stress minimization for lattice structures</a> (with Allaire and Geoffroy-Donders) · <a href="https://doi.org/10.1002/nme.5742">Two-scale topology optimization in computational material design</a>.</p>
 </div>
 <div class="g-col-12 g-col-md-5">
 <div class="quarto-figure quarto-figure-center">
@@ -852,20 +852,6 @@ window.Quarto = {
 <figcaption>Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).</figcaption>
 </figure>
 </div>
-<section id="fracture-via-homogenization" class="level3">
-<h3 class="anchored" data-anchor-id="fracture-via-homogenization">Fracture via homogenization</h3>
-<p>Homogenization also links damage and fracture to the microstructure: the degradation function of a phase-field model can be derived from the homogenized response of a cracked cell, instead of being postulated (with G. Villalta and F. Otero; <a href="https://link.springer.com/article/10.1007/s10704-025-00861-3">Int. J. Fracture 2025</a>, <a href="https://www.sciencedirect.com/science/article/pii/S0013794426006594">Eng. Fract. Mech. 2026</a>).</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/multiscale/phasefield-damage.png" class="lightbox" data-gallery="multiscale" title="Phase-field damage pattern computed with a homogenization-based degradation model (G. Villalta)."><img src="images/multiscale/phasefield-damage.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:45.0%" alt="Phase-field damage pattern computed with a homogenization-based degradation model (G. Villalta)."></a></p>
-</figure>
-</div>
-<figcaption>Phase-field damage pattern computed with a homogenization-based degradation model (G. Villalta).</figcaption>
-</figure>
-</div>
-</section>
 <section id="stress-minimizing-lattices" class="level3">
 <h3 class="anchored" data-anchor-id="stress-minimizing-lattices">Stress-minimizing lattices</h3>
 <p>Minimizing the maximum stress, rather than compliance, asks the microstructure to avoid stress concentrations. Super-ellipse holes with optimized shape and orientation do this far better than circles, and dehomogenization turns the optimal fields into printable lattices (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).</p>
@@ -959,19 +945,54 @@ window.Quarto = {
 </div>
 <div class="sim-grid">
 <figure class="figure"><video src="images/sims/multiscale/lab/multiscale-graded-holes-cantilever.mp4" poster="images/sims/multiscale/lab/multiscale-graded-holes-cantilever.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Cantilever plate whose hole sizes are optimized cell by cell (J. A. Torres).</figcaption></figure>
-<figure class="figure"><video src="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.mp4" poster="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Auxetic lattice solved by conjugate gradients preconditioned with EIFEM (R. Rubio).</figcaption></figure>
-<figure class="figure"><video src="images/sims/multiscale/lab/multiscale-dirichlet-neumann.mp4" poster="images/sims/multiscale/lab/multiscale-dirichlet-neumann.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Dirichlet–Neumann domain decomposition: two subdomains iterate until they match at the interface (R. Rubio).</figcaption></figure>
-<figure class="figure"><video src="images/sims/multiscale/lab/2024-05-13_gauss-seidel-eifem.mp4" poster="images/sims/multiscale/lab/2024-05-13_gauss-seidel-eifem.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Beam with holes: Gauss–Seidel iterations accelerated by EIFEM (R. Rubio).</figcaption></figure>
 <figure class="figure"><video src="images/sims/multiscale/lab/2025-05-13_auxetic.mp4" poster="images/sims/multiscale/lab/2025-05-13_auxetic.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Auxetic lattice solved with EIFEM in Swan (R. Rubio).</figcaption></figure>
 </div>
 </section>
+</section>
+<section id="rom" class="level2">
+<h2 class="anchored" data-anchor-id="rom">Reduced-order models and fast solvers</h2>
+<p>Every optimization loop solves the same mechanical problem hundreds of times, so solver cost decides what can be designed. We build reduced-order models that keep the physics of a full 3D model at the price of a beam or shell: beam and shell ROM elements for layered and composite structures, and hyper-reduction by empirical cubature. Inside iterative solvers the same ideas become preconditioners: the Empirical Interscale Finite Element Method (EIFEM) supplies a reduced coarse space for conjugate gradients and domain decomposition, and lets lattices with thousands of cells be solved in a few iterations. Bachelor and master theses explore machine learning to accelerate these solvers further (PhD thesis of R. Rubio, with J. A. Hernández).</p>
+<p><strong>Key papers.</strong> <a href="https://www.sciencedirect.com/science/article/pii/S0045794924000555">bROM: beam theory through model order reduction</a> · <a href="https://www.sciencedirect.com/science/article/pii/S0045794924001950">Beam-like ROM element</a> · <a href="https://www.sciencedirect.com/science/article/pii/S0045782526000046">Shell-like ROM element for layered structures</a> · <a href="https://www.sciencedirect.com/science/article/pii/S004578251631355X">Empirical cubature</a> · <a href="https://www.sciencedirect.com/science/article/abs/pii/S0045782525005298">EIFEM preconditioners</a> · <a href="https://arxiv.org/abs/2609.20053">EIFEM in structural optimization</a>.</p>
+<div class="video-grid">
+<div class="video-card">
+<video class="media-fixed" src="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.mp4" poster="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>Auxetic lattice solved by conjugate gradients preconditioned with EIFEM (R. Rubio).</p>
+</div>
+<div class="video-card">
+<video class="media-fixed" src="images/sims/multiscale/lab/2024-05-13_gauss-seidel-eifem.mp4" poster="images/sims/multiscale/lab/2024-05-13_gauss-seidel-eifem.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>Beam with holes: Gauss–Seidel iterations accelerated by EIFEM (R. Rubio).</p>
+</div>
+<div class="video-card">
+<video class="media-fixed" src="images/sims/multiscale/lab/multiscale-dirichlet-neumann.mp4" poster="images/sims/multiscale/lab/multiscale-dirichlet-neumann.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>Dirichlet–Neumann domain decomposition: two subdomains iterate until they match at the interface (R. Rubio).</p>
+</div>
+</div>
+</section>
+<section id="fracture" class="level2">
+<h2 class="anchored" data-anchor-id="fracture">Fracture and damage</h2>
+<p>Where and how does a material break, and can the microstructure be designed to decide it? Phase-field models describe cracks as smooth damage fields, but their degradation functions are usually postulated. We derive them instead from the homogenized response of a cracked cell, which links damage to the microstructure and makes the models isotropic by construction. The same framework compares phase-field, continuum damage and cohesive-zone descriptions, and is a step toward designing microstructures for toughness as well as stiffness (PhD thesis of G. Villalta, with F. Otero).</p>
+<p><strong>Key papers.</strong> <a href="https://link.springer.com/article/10.1007/s10704-025-00861-3">Phase-field modeling of fracture via homogenization</a> · <a href="https://www.sciencedirect.com/science/article/pii/S0013794426006594">Isotropic phase-field models</a> · <a href="https://www.sciencedirect.com/science/article/pii/S0263822322002045">Damage-tolerant self-deployable hinge</a>.</p>
+<div class="grid">
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/multiscale/phasefield-damage.png" class="lightbox" data-gallery="fracture" title="Phase-field damage pattern computed with a homogenization-based degradation model (G. Villalta)."><img src="images/multiscale/phasefield-damage.png" class="img-fluid figure-img" loading="lazy" alt="Phase-field damage pattern computed with a homogenization-based degradation model (G. Villalta)."></a></p>
+<figcaption>Phase-field damage pattern computed with a homogenization-based degradation model (G. Villalta).</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-6">
+<video class="media-fixed" src="images/sims/materials/lab/2024-03-26_lshape.mp4" poster="images/sims/materials/lab/2024-03-26_lshape.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p class="figure-caption">Phase-field crack growing in an L-shaped domain (G. Villalta).</p>
+</div>
+</div>
 </section>
 <section id="topopt" class="level2">
 <h2 class="anchored" data-anchor-id="topopt">Shape and topology optimization</h2>
 <div class="grid">
 <div class="g-col-12 g-col-md-7">
 <p>Topology optimization lets the layout of material emerge from the physics, but raw optimal designs can be irregular, disconnected or impossible to manufacture. We develop the underlying tools: the topological derivative and the SIMP-ALL interpolation, consistent coupling of shape and topological derivatives, perimeter and anisotropic perimeter regularization for length scale and overhang control, connectivity constraints, null-space algorithms for many constraints, and optimal transport formulations. Applications include compliant mechanisms, aerospace components and the buckling of columns.</p>
-<p><strong>Key papers.</strong> <a href="https://doi.org/10.1002/nme.6140">SIMP-ALL</a> · <a href="https://doi.org/10.1007/s00211-018-0964-4">Coupling shape and topological derivatives</a> · <a href="https://doi.org/10.1051/cocv/2022005">Total perimeter approximation</a> · <a href="https://doi.org/10.1002/nme.7662">Length and overhang control</a> · <a href="https://www.sciencedirect.com/science/article/pii/S0020768326002775">Buckling of columns</a>.</p>
+<p><strong>Key papers.</strong> <a href="https://doi.org/10.1002/nme.6140">SIMP-ALL</a> · <a href="https://doi.org/10.1007/s00211-018-0964-4">Coupling shape and topological derivatives</a> · <a href="https://doi.org/10.1051/cocv/2022005">Total perimeter approximation</a> · <a href="https://doi.org/10.1002/nme.7662">Length and overhang control</a> · <a href="https://doi.org/10.1016/j.ijsolstr.2026.114105">Buckling of columns</a>.</p>
 </div>
 <div class="g-col-12 g-col-md-5">
 <div class="grid">
@@ -1099,38 +1120,6 @@ window.Quarto = {
 <div class="video-card">
 <video class="media-fixed" src="images/connectivity/connectivity_cantilever_case5_p02.mp4" poster="images/connectivity/connectivity_cantilever_case5_p02.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
 <p>2D cantilever with the connectivity constraint.</p>
-</div>
-</div>
-</section>
-<section id="topology-optimization-as-optimal-transport" class="level3">
-<h3 class="anchored" data-anchor-id="topology-optimization-as-optimal-transport">Topology optimization as optimal transport</h3>
-<p>What if material were a cloud of particles that moves to where it is needed? In the PhD thesis of A. A. Méndez-Hernández (with I. Romero), the density is the filtered image of thousands of particles driven by a Wasserstein gradient flow, with a Modica–Mortola perimeter and a penalty that keeps the density below one. The optimal design emerges from where the particles go.</p>
-<div class="video-grid">
-<div class="video-card">
-<video class="media-fixed" src="images/ot/mendez_ot_particles_perimeter.mp4" poster="images/ot/mendez_ot_particles_perimeter.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
-<p>Compliance minimization as an optimal transport of material particles, with a perimeter term: a uniform cloud condenses into a cantilever truss.</p>
-</div>
-<div class="video-card">
-<video class="media-fixed" src="images/ot/mendez_ot_density_total_perimeter.mp4" poster="images/ot/mendez_ot_density_total_perimeter.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
-<p>The density induced by the same particles: material separates into a hierarchical cantilever.</p>
-</div>
-</div>
-<div class="grid">
-<div class="g-col-12 g-col-md-6">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/ot/mendez_ot_cantilever_particles_density.jpg" class="lightbox" data-gallery="ot" title="Final particles (left) and the density they induce (right)."><img src="images/ot/mendez_ot_cantilever_particles_density.jpg" class="img-fluid figure-img" loading="lazy" alt="Final particles (left) and the density they induce (right)."></a></p>
-<figcaption>Final particles (left) and the density they induce (right).</figcaption>
-</figure>
-</div>
-</div>
-<div class="g-col-12 g-col-md-6">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/ot/mendez_ot_heat_kernel_particles_density.jpg" class="lightbox" data-gallery="ot" title="With a heat-kernel filter the designs become crisp, with particles lining the member boundaries."><img src="images/ot/mendez_ot_heat_kernel_particles_density.jpg" class="img-fluid figure-img" loading="lazy" alt="With a heat-kernel filter the designs become crisp, with particles lining the member boundaries."></a></p>
-<figcaption>With a heat-kernel filter the designs become crisp, with particles lining the member boundaries.</figcaption>
-</figure>
-</div>
 </div>
 </div>
 <div class="sims-label">
@@ -1370,6 +1359,39 @@ window.Quarto = {
 <figure class="figure"><video src="images/sims/topopt/lab/2024-12-02_video_e_rapid.mp4" poster="images/sims/topopt/lab/2024-12-02_video_e_rapid.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>First 3D optimization of an industrial part.</figcaption></figure>
 </div>
 </section>
+</section>
+<section id="optimal-transport" class="level2">
+<h2 class="anchored" data-anchor-id="optimal-transport">Optimal transport and gradient flows</h2>
+<p>What if material were a cloud of particles that moves to where it is needed? In the PhD thesis of A. A. Méndez-Hernández (with I. Romero), the density is the filtered image of thousands of particles driven by a Wasserstein gradient flow, with a Modica–Mortola perimeter and a penalty that keeps the density below one. The optimal design emerges from where the particles go. Behind it is a precise structure: a mollified Modica–Mortola compliance functional whose minimization is a Wasserstein gradient flow, which brings the tools of optimal transport (convexity along geodesics, JKO schemes) into topology optimization.</p>
+<p><strong>Key paper.</strong> A mollified Modica–Mortola compliance formulation with Wasserstein gradient-flow structure (with A. A. Méndez-Hernández and I. Romero, in preparation).</p>
+<div class="video-grid">
+<div class="video-card">
+<video class="media-fixed" src="images/ot/mendez_ot_particles_perimeter.mp4" poster="images/ot/mendez_ot_particles_perimeter.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>Compliance minimization as an optimal transport of material particles, with a perimeter term: a uniform cloud condenses into a cantilever truss.</p>
+</div>
+<div class="video-card">
+<video class="media-fixed" src="images/ot/mendez_ot_density_total_perimeter.mp4" poster="images/ot/mendez_ot_density_total_perimeter.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>The density induced by the same particles: material separates into a hierarchical cantilever.</p>
+</div>
+</div>
+<div class="grid">
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/ot/mendez_ot_cantilever_particles_density.jpg" class="lightbox" data-gallery="ot" title="Final particles (left) and the density they induce (right)."><img src="images/ot/mendez_ot_cantilever_particles_density.jpg" class="img-fluid figure-img" loading="lazy" alt="Final particles (left) and the density they induce (right)."></a></p>
+<figcaption>Final particles (left) and the density they induce (right).</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/ot/mendez_ot_heat_kernel_particles_density.jpg" class="lightbox" data-gallery="ot" title="With a heat-kernel filter the designs become crisp, with particles lining the member boundaries."><img src="images/ot/mendez_ot_heat_kernel_particles_density.jpg" class="img-fluid figure-img" loading="lazy" alt="With a heat-kernel filter the designs become crisp, with particles lining the member boundaries."></a></p>
+<figcaption>With a heat-kernel filter the designs become crisp, with particles lining the member boundaries.</figcaption>
+</figure>
+</div>
+</div>
+</div>
 </section>
 <section id="trajectories" class="level2">
 <h2 class="anchored" data-anchor-id="trajectories">Optimal control of flight trajectories</h2>
