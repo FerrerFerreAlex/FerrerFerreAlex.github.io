@@ -1,0 +1,143 @@
+---
+title: "Publications"
+---
+
+Full and up-to-date list on [Google Scholar](https://scholar.google.com/citations?user=E717XtMAAAAJ) and [ORCID](https://orcid.org/0000-0003-1011-0230).
+
+## Submitted and in preparation
+
+::: {.pub}
+[Shape optimization for polyconvex hyperelastic materials.]{.title} J. D. Díaz-Avalos, A. Ferrer, A. Laurain. In preparation, 2026.
+:::
+
+::: {.pub}
+[A mollified Modica–Mortola compliance formulation with Wasserstein gradient-flow structure.]{.title} A. A. Méndez Hernández, A. Ferrer, I. Romero. In preparation, 2026.
+:::
+
+::: {.pub}
+[Accelerating structural optimization via EIFEM: a ROM-based preconditioner.]{.title} R. Rubio, A. Ferrer, J. A. Hernández, P. Antolin. Submitted to [Computer Methods in Applied Mechanics and Engineering]{.venue}, 2026. [arXiv:2609.20053](https://arxiv.org/abs/2609.20053)
+:::
+
+::: {.pub}
+[Controlling the energy jump of multistable structures using shape optimization.]{.title} A. Hadj Slimane, P. E. Farrell, A. Paganini, A. Ferrer. Submitted to [SIAM Journal on Scientific Computing]{.venue}, 2026. [arXiv:2609.12816](https://arxiv.org/abs/2609.12816)
+:::
+
+::: {.pub}
+[Stress minimization for lattice structures. Part II: Macro-structure design.]{.title} A. Ferrer, P. Geoffroy-Donders, G. Allaire. In preparation.
+:::
+
+::: {.pub}
+[SIMP-All method: an interpolation based on the topological derivative for 3D problems.]{.title} J. Geli, A. Ferrer. In preparation.
+:::
+
+## Journal articles
+
+### 2026
+
+::: {.pub}
+[Isotropic phase-field models: linking degradation to microstructural homogenisation.]{.title} G. Villalta, F. Otero, A. Ferrer. [Engineering Fracture Mechanics]{.venue}, 2026. [Link](https://www.sciencedirect.com/science/article/pii/S0013794426006594)
+:::
+
+::: {.pub}
+[Maximization of buckling load in varying cross-section columns.]{.title} A. Ferrer, B. Descalzi, A. Mañeru, J. C. Bellido. [International Journal of Solids and Structures]{.venue}, 2026. [Link](https://www.sciencedirect.com/science/article/pii/S0020768326002775)
+:::
+
+::: {.pub}
+[On a level set and topological derivative-based strategy for connectivity constraints in topology optimization.]{.title} G. C. Andrade, A. Donoso, D. Ruiz, A. Ferrer. [Structural and Multidisciplinary Optimization]{.venue}, 2026. [doi:10.1007/s00158-026-04327-5](https://link.springer.com/article/10.1007/s00158-026-04327-5)
+:::
+
+::: {.pub}
+[A null space algorithm for solving multiple-constrained topology optimization problems with topological derivatives.]{.title} J. A. Torres, F. Otero, A. Ferrer. [Structural and Multidisciplinary Optimization]{.venue}, 2026. [doi:10.1007/s00158-026-04338-2](https://link.springer.com/article/10.1007/s00158-026-04338-2)
+:::
+
+::: {.pub}
+[Formulation of a new shell-like reduced order model finite element for layered structures.]{.title} F. Turon, F. Otero, A. Ferrer, X. Martinez. [Computer Methods in Applied Mechanics and Engineering]{.venue}, 2026. [Link](https://www.sciencedirect.com/science/article/pii/S0045782526000046)
+:::
+
+### 2025
+
+::: {.pub}
+[Preconditioning iterative solvers via the Empirical Interscale Finite Element Method (EIFEM).]{.title} R. Rubio, A. Ferrer, J. A. Hernández. [Computer Methods in Applied Mechanics and Engineering]{.venue}, 2025. [Link](https://www.sciencedirect.com/science/article/abs/pii/S0045782525005298)
+:::
+
+::: {.pub}
+[Phase-field modeling of fracture via homogenization.]{.title} G. Villalta, A. Ferrer, F. Otero. [International Journal of Fracture]{.venue}, 2025. [doi:10.1007/s10704-025-00861-3](https://link.springer.com/article/10.1007/s10704-025-00861-3)
+:::
+
+::: {.pub}
+[Global length and overhang control for level set and density approaches via perimeter minimization.]{.title} J. A. Torres, F. Otero, A. Ferrer. [International Journal for Numerical Methods in Engineering]{.venue}, 2025. [doi:10.1002/nme.7662](https://doi.org/10.1002/nme.7662)
+:::
+
+### 2022–2024
+
+::: {.pub}
+[Definition of a beam-like reduced order model element by means of a mixed dimensional coupling.]{.title} F. Turon, A. Ferrer, F. Otero, X. Martinez. [Computers & Structures]{.venue} 302, 2024. [Link](https://www.sciencedirect.com/science/article/pii/S0045794924001950)
+:::
+
+::: {.pub}
+[bROM: an extension of beam theory through model order reduction.]{.title} R. Rubio, A. Ferrer, J. A. Hernández, X. Martinez. [Computers & Structures]{.venue} 297, 107326, 2024. [Link](https://www.sciencedirect.com/science/article/pii/S0045794924000555)
+:::
+
+::: {.pub}
+[Python code for stress-constrained topology optimization in ABAQUS: theory, implementation, and case studies.]{.title} P. Fernandes, A. Ferrer, P. Gonçalves, M. Parente, R. Pinto, N. Correia. [Applied Sciences]{.venue} 13(23), 12916, 2023. [Link](https://www.mdpi.com/2076-3417/13/23/12916)
+:::
+
+::: {.pub}
+[Performance analysis of a damage-tolerant composite self-deployable elastic-hinge.]{.title} P. Fernandes, R. Pinto, A. Ferrer, N. Correia. [Composite Structures]{.venue} 288, 2022. [Link](https://www.sciencedirect.com/science/article/pii/S0263822322002045)
+:::
+
+::: {.pub}
+[A consistent approximation of the total perimeter functional for topology optimization algorithms.]{.title} S. Amstutz, C. Dapogny, A. Ferrer. [ESAIM: Control, Optimisation and Calculus of Variations]{.venue}, 2022. [doi:10.1051/cocv/2022005](https://doi.org/10.1051/cocv/2022005)
+:::
+
+### 2018–2021
+
+::: {.pub}
+[Inverse homogenization using the topological derivative.]{.title} A. Ferrer, S. Giusti. [Engineering Computations]{.venue}, 2021. [doi:10.1108/EC-08-2021-0435](https://doi.org/10.1108/EC-08-2021-0435)
+:::
+
+::: {.pub}
+[Stress minimization for lattice structures. Part I: Micro-structure design.]{.title} A. Ferrer, P. Geoffroy-Donders, G. Allaire. [Philosophical Transactions of the Royal Society A]{.venue} 379, 20200109, 2021. [doi:10.1098/rsta.2020.0109](https://doi.org/10.1098/rsta.2020.0109)
+:::
+
+::: {.pub}
+[SIMP-ALL: a generalized SIMP method based on the topological derivative concept.]{.title} A. Ferrer. [International Journal for Numerical Methods in Engineering]{.venue} 120(3), 361–381, 2019. [doi:10.1002/nme.6140](https://doi.org/10.1002/nme.6140)
+:::
+
+::: {.pub}
+[Large-scale stochastic topology optimization using adaptive mesh refinement and coarsening through a two-level parallelization scheme.]{.title} J. Baiges, J. Martínez-Frutos, D. Herrero-Pérez, F. Otero, A. Ferrer. [Computer Methods in Applied Mechanics and Engineering]{.venue} 343, 186–206, 2019. [Link](https://www.sciencedirect.com/science/article/pii/S0045782518304237)
+:::
+
+::: {.pub}
+[A consistent relaxation of optimal design problems for coupling shape and topological derivatives.]{.title} S. Amstutz, C. Dapogny, A. Ferrer. [Numerische Mathematik]{.venue} 140(1), 35–94, 2018. [doi:10.1007/s00211-018-0964-4](https://doi.org/10.1007/s00211-018-0964-4)
+:::
+
+::: {.pub}
+[Two-scale topology optimization in computational material design: an integrated approach.]{.title} A. Ferrer, J. C. Cante, J. A. Hernández, J. Oliver. [International Journal for Numerical Methods in Engineering]{.venue} 114(3), 232–254, 2018. [doi:10.1002/nme.5742](https://doi.org/10.1002/nme.5742)
+:::
+
+::: {.pub}
+[On multi-scale computational design of structural materials using the topological derivative.]{.title} J. Oliver, A. Ferrer, J. C. Cante, S. M. Giusti, O. Lloberas-Valls. [Advances in Computational Plasticity]{.venue}, 289–308, Springer, 2018. [Link](https://link.springer.com/chapter/10.1007/978-3-319-60885-3_14)
+:::
+
+::: {.pub}
+[Approximating the Basset force by optimizing the method of van Hinsberg et al.]{.title} G. Casas, A. Ferrer, E. Oñate. [Journal of Computational Physics]{.venue} 352, 142–171, 2018. [Link](https://www.sciencedirect.com/science/article/pii/S0021999117307337)
+:::
+
+### 2016–2017
+
+::: {.pub}
+[The domain interface method in non-conforming domain decomposition multifield problems.]{.title} O. Lloberas-Valls, M. Cafiero, J. Cante, A. Ferrer, J. Oliver. [Computational Mechanics]{.venue} 59(4), 579–610, 2017. [Link](https://pubmed.ncbi.nlm.nih.gov/32214576/)
+:::
+
+::: {.pub}
+[Dimensional hyper-reduction of nonlinear finite element models via empirical cubature.]{.title} J. A. Hernández, M. A. Caicedo, A. Ferrer. [Computer Methods in Applied Mechanics and Engineering]{.venue} 313, 687–722, 2017. [Link](https://www.sciencedirect.com/science/article/pii/S004578251631355X)
+:::
+
+::: {.pub}
+[Vademecum-based approach to multi-scale topological material design.]{.title} A. Ferrer, J. Oliver, J. C. Cante, O. Lloberas-Valls. [Advanced Modeling and Simulation in Engineering Sciences]{.venue} 3(1), 1–22, 2016. [Link](https://amses-journal.springeropen.com/articles/10.1186/s40323-016-0078-4)
+:::
+
+::: {.pub}
+[Topological sensitivity analysis in heterogeneous anisotropic elasticity problem. Theoretical and computational aspects.]{.title} S. M. Giusti, A. Ferrer, J. Oliver. [Computer Methods in Applied Mechanics and Engineering]{.venue} 311, 134–150, 2016. [Link](https://www.sciencedirect.com/science/article/pii/S0045782516303577)
+:::

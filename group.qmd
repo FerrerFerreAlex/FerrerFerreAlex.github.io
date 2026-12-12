@@ -1,0 +1,91 @@
+---
+title: "Group and theses"
+---
+
+## PhD students
+
+::: {.entry}
+[Andrés Alejandro Méndez Hernández]{.who}: Optimal transport for topology optimization. Co-supervisor: Ignacio Romero. UPC, expected 2029.
+:::
+
+::: {.entry}
+[Gabriel Mendonça Nunes]{.who}: Topology optimization via homogenization and dehomogenization of composite materials. Co-supervisor: Fermín Otero. UPC, expected 2028–2029.
+:::
+
+::: {.entry}
+[Gerard Villalta Quintana]{.who}: Phase-field fracture mechanics via numerical homogenization. Co-supervisor: Fermín Otero. UPC, expected 2026–2027.
+:::
+
+::: {.entry}
+[Raül Rubio Serrano]{.who}: Reduced-order models for iterative solvers. Co-supervisor: Joaquín A. Hernández. UPC, expected 2025–2026.
+:::
+
+::: {.entry}
+[José Antonio Torres Lerma]{.who}: Topology optimization with additive manufacturing constraints. Co-supervisor: Fermín Otero. UPC, expected 2025–2026.
+:::
+
+### Past PhD students
+
+::: {.entry}
+[Pedro Fernandes]{.who}: [Topology optimization of high-strain capable damage-tolerant composite structures](https://repositorio-aberto.up.pt/handle/10216/142595). Co-supervisors: Nuno Correia, Ricardo Pinto. INEGI / Universidade do Porto, defended July 2022.
+:::
+
+## Master theses
+
+::: {.entry}
+[Joel Carrasco Bañales]{.who}: [Optimal design of lattice structures using deep learning](https://upcommons.upc.edu/handle/2117/421739). UPC, 2024.
+:::
+::: {.entry}
+[Arnau Pena Sapena]{.who}: [Acceleration algorithms in large-scale topology optimization](https://upcommons.upc.edu/handle/2117/421740). UPC, 2024.
+:::
+::: {.entry}
+[Ton Creus Costa]{.who}: [Metamaterials design in the hyperelastic regime](https://upcommons.upc.edu/handle/2117/411651). UPC, 2024.
+:::
+::: {.entry}
+[Gerard Villalta Quintana]{.who}: Design of super-elements. UPC, 2023.
+:::
+::: {.entry}
+[José Antonio Torres Lerma]{.who}: Lightweight structural design considering 3D printing constraints. UPC, 2022.
+:::
+::: {.entry}
+[Marc Núñez Corbacho]{.who}: 3D topology optimization problems. UPC, 2018.
+:::
+::: {.entry}
+[Oriol Trujillo Martí]{.who}: Topology optimization subject to stress constraints. UPC, 2018.
+:::
+::: {.entry}
+[Raül Rubio Serrano]{.who}: Navier–Stokes equations around an airfoil via FEM. UPC, 2018.
+:::
+::: {.entry}
+[Albert Torres Rubio]{.who}: 3D printing in optimal design of structures and materials. UPC, 2018.
+:::
+::: {.entry}
+[Ignacio Izquierdo Pérez]{.who}: Large deformation study of a wing. UPC, 2018.
+:::
+::: {.entry}
+[Ferran de la Fuente]{.who}: 3D printing in optimal design of structures and materials. UPC, 2017. Second prize, best master thesis award (COIAE).
+:::
+
+## Bachelor theses
+
+Since 2022 I have supervised around thirty bachelor theses at UPC on topology and shape optimization, metamaterials, dehomogenization, iterative solvers, automatic differentiation, machine learning and flight trajectory optimization. Several led to publications ([J. Geli](publications.qmd), [B. Descalzi, A. Mañeru](publications.qmd)) and awards. Most are available on [UPCommons](https://upcommons.upc.edu/).
+
+## Thesis offers {#thesis-offers}
+
+Bachelor's and Master's theses are open to motivated students; selection is by interest in the topic, not by grades.
+
+- **Format.** Weekly 30-minute meetings, flexible schedule, early start possible. Co-supervision by PhD students or team members in some cases.
+- **Technical basis.** Numerical methods with a strong programming component. Students start with a short training on clean, maintainable code ([The Student's Guide to Clean Code Development](https://github.com/SwanLab/Swan/wiki/The-student%27s-guide-to-clean-code-development)) and contribute to [Swan](https://github.com/SwanLab/Swan).
+- **Context.** Some theses are embedded in ongoing research projects (FLEXION, TOMAT) or done with companies (Singular Aircraft, Reinforce 3D, Asorcad).
+
+Current topics include:
+
+- Design of mechanical metamaterials for additive manufacturing (with TU Delft).
+- Design of a motorcycle seat with flexible lattice structures (with Asorcad).
+- Design of drone structures with generative design and 3D printing (with Reinforce 3D).
+- Optimal control strategies for UAV trajectories.
+- Efficient solution of the Navier–Stokes equations with HDG.
+- CNN architectures for satellite image analysis in Earth observation.
+- Earth observation satellite planning with deep reinforcement learning and transformers.
+
+Student-initiated proposals are welcome. [Write to me](mailto:alex.ferrer@upc.edu) if you are interested.

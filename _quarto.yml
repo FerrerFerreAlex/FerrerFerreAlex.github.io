@@ -1,0 +1,51 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Alex Ferrer"
+  site-url: https://ferrerferrealex.github.io
+  description: "Computational mechanics, shape and topology optimization, metamaterials and reduced-order models. UPC and CIMNE, Barcelona."
+  favicon: images/favicon.png
+  page-navigation: false
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: projects.qmd
+        text: Projects
+      - href: publications.qmd
+        text: Publications
+      - href: talks.qmd
+        text: Talks
+      - href: teaching.qmd
+        text: Teaching
+      - href: group.qmd
+        text: Group & Theses
+      - href: service.qmd
+        text: Service & Awards
+    right:
+      - icon: github
+        href: https://github.com/SwanLab/Swan
+        aria-label: Swan on GitHub
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/citations?user=E717XtMAAAAJ
+        aria-label: Google Scholar
+      - text: ORCID
+        href: https://orcid.org/0000-0003-1011-0230
+      - icon: envelope
+        href: mailto:alex.ferrer@upc.edu
+        aria-label: Email
+  page-footer:
+    left: "© 2026 Alex Ferrer · UPC · CIMNE"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, custom.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true

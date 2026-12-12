@@ -1,0 +1,40 @@
+---
+title: "Alex Ferrer"
+page-layout: article
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-3}
+![](images/profile.jpg){.bio-photo fig-alt="Alex Ferrer"}
+
+::: {.affil}
+**Associate Professor**<br>
+Universitat Politècnica de Catalunya (UPC)<br>
+Escola de Camins, Dept. of Civil and Environmental Engineering (DECA)<br><br>
+**Researcher**<br>
+CIMNE, CAMMS group<br><br>
+[alex.ferrer@upc.edu](mailto:alex.ferrer@upc.edu)
+:::
+:::
+
+::: {.g-col-12 .g-col-md-9}
+I am an Associate Professor at the [Universitat Politècnica de Catalunya](https://www.upc.edu/) in Barcelona, in the Applied Mathematics and Statistics section of the Department of Civil and Environmental Engineering (Escola de Camins), and a researcher at [CIMNE](https://www.cimne.com/) in the [CAMMS group](https://www.cimne.com/3612/composites-and-advanced-materials-for-multifunctio/research), where I also work with the Deep Learning Team on AI for industrial inspection.
+
+My research is in computational mechanics: **shape and topology optimization**, **architected materials and metamaterials** (including bistable and hyperelastic designs), **homogenization and dehomogenization**, **reduced-order models** and **domain decomposition** preconditioners.
+
+I obtained my PhD in Computational Mechanics at UPC in 2017 on multiscale topology optimization ([thesis](https://futur.upc.edu/21128683)). I then held a Marie Skłodowska-Curie fellowship at the [CMAP, École Polytechnique](https://portail.polytechnique.edu/cmap/) with Grégoire Allaire ([more about that experience](marie-curie.qmd)), was a postdoc in the FEMPAR group working on HPC for topology optimization, and spent a year as a sponsored researcher at the [Mathematical Institute, University of Oxford](https://www.maths.ox.ac.uk/).
+
+I lead the development of [**Swan**](https://swanlab.github.io/Swan/), an open-source MATLAB laboratory for topology optimization and one of the most starred topology optimization codes on GitHub.
+
+Curiosity is my driving force as a researcher, and I believe in collaborative rather than competitive research. Do not hesitate to [contact me](mailto:alex.ferrer@upc.edu).
+
+::: {.links-row}
+[Google Scholar](https://scholar.google.com/citations?user=E717XtMAAAAJ)
+[ORCID](https://orcid.org/0000-0003-1011-0230)
+[Swan](https://github.com/SwanLab/Swan)
+[Thesis offers](group.qmd#thesis-offers)
+:::
+:::
+
+:::

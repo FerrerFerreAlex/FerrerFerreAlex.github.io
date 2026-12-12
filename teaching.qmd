@@ -1,0 +1,32 @@
+---
+title: "Teaching"
+---
+
+## Current courses (2026–27)
+
+- **Computational Engineering (Optimization)**, MSc in Civil Engineering, Escola de Camins, UPC.
+- **Numerical Modelling (Finite Element Method)**, MSc in Civil Engineering, Escola de Camins, UPC.
+- **Càlcul Vectorial i Equacions Diferencials**, Bachelor in Civil Engineering, Escola de Camins, UPC.
+
+## Previous courses
+
+- Numerical Optimization with applications in Machine Learning and Aeronautical Engineering (responsible), Bachelor, ESEIAAT-UPC, 2021–2025.
+- Hypersonic Aerodynamics (responsible), MSc in Aeronautical Engineering, ESEIAAT-UPC, 2023–2025.
+- ENIA: Airspace, Navigation and Infrastructures (responsible), Bachelor, ESEIAAT-UPC, 2024–2025.
+- Flight Mechanics (responsible), Bachelor, ESEIAAT-UPC, 2021–2025.
+- Aerospace Vehicles (responsible), MSc in Aeronautical Engineering, ESEIAAT-UPC, 2014–2018.
+
+## Short courses and lecture notes
+
+**An excursion into Machine Learning and its application to Computational Engineering.** [CIMNE Summer School](https://csums2022.cimne.com/), Barcelona, July 2022 (16 h).
+
+1. Basics in continuous optimization, Part I ([notes](https://drive.google.com/file/d/1L0KJDkWPi2UMBKwauWvRo1yIIuRDYYNK/view))
+2. Applications in Machine Learning ([notes](https://drive.google.com/file/d/1oBWZCdeCrBcYBB9Zg0q8gHewpahJSgeG/view))
+3. Basics in continuous optimization, Part II ([notes](https://drive.google.com/file/d/1KlP0PSK3v0_SsNN69vqiuifxOAhzgoNV/view))
+4. Supervised Learning, Part I ([notes](https://drive.google.com/file/d/1zJ1IxcEdhgceatM9tDYsFWrpFDqXe3q-/view))
+5. Optimization in Computational Engineering ([notes](https://drive.google.com/file/d/11Mos0r-fjKfgP5c1fdWulLokaApPvNGp/view))
+6. Supervised Learning, Part II ([notes](https://drive.google.com/file/d/1UlmTaZziwN4Sh5P5gBxklwNljSljXHw0/view))
+7. Statistical Learning ([notes](https://drive.google.com/file/d/1RG7jFC8OgCVvtyuE2ZmGxZglv9kTlJik/view))
+8. Unsupervised Learning ([notes](https://drive.google.com/file/d/1K0--58kMdVm26-qNdc6RQsccEqckZNRo/view))
+
+**Lessons in Topology Optimization.** Graduate course, UPC, 2022. Introduction to Topology Optimization, Parts 1–3 ([notes](https://drive.google.com/file/d/1lfcB022B3HezZT5AgtwABnV5ix3SIQFW/view)).

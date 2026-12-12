@@ -1,0 +1,107 @@
+---
+title: "Talks and conferences"
+---
+
+## Organization
+
+- **HyperTop 2026** workshop on hyperelastic shape and topology optimization, CIMNE, Barcelona, 23–25 September 2026.
+- Mini-symposia on shape and topology optimization at SIM-AM 2025 (Pavia), ESMC 2025 (Lyon), ADMOS 2025 (Barcelona), CMN 2024 (Aveiro), SIM-AM 2023 (Munich), M2P 2023 (Taormina), SIAM MS21 (Bilbao), PGMO Days 2020 (Palaiseau), CMN 2018 (Guimarães).
+- Scientific organizer, [MATCOMP 2025](https://matcomp2025.cimne.com/), Barcelona.
+
+## Talks
+
+::: {.entry}
+[Additive manufacturing constraints in topology optimization.]{.who} [RICAM Special Semester, Advanced techniques for design optimization in engineering applications](https://www.ricam.oeaw.ac.at/specsem/specsem2025/workshop2/), Linz, Austria, October 2025. [Slides](https://docs.google.com/presentation/d/1aS2Vme8QyTtRc63Qqm7TtbFU1cNDdRnXeBhMcz80L1Y/edit?usp=sharing)
+:::
+
+::: {.entry}
+[Dehomogenization in stress minimization problems.]{.who} [SIM-AM 2025](https://sim-am2025.cimne.com/), Pavia, Italy, September 2025.
+:::
+
+::: {.entry}
+[PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics.]{.who} [Math to Product (M2P) 2025](https://www.m2p2025.com/M2P2025), Valencia, Spain, June 2025.
+:::
+
+::: {.entry}
+[Dehomogenization in stress minimization problems.]{.who} [New frontiers in homogenization and fractional calculus](https://www.crm.cat/school-on-new-frontiers-in-homogenization-and-fractional-calculus/), CRM, Barcelona, March 2025.
+:::
+
+::: {.entry}
+[Dehomogenization of structures with spatially varying complex inclusions.]{.who} [GIMC-SEMNI Workshop](https://gimc.semni.org/), Barcelona, January 2025.
+:::
+
+::: {.entry}
+[Optimization and dehomogenization of structures with spatially varying complex inclusions.]{.who} CMN 2024, Aveiro, Portugal, September 2024.
+:::
+
+::: {.entry}
+[Dehomogenization in stress minimization.]{.who} [ECCOMAS 2024](https://eccomas2024.org/), Lisbon, Portugal, June 2024.
+:::
+
+::: {.entry}
+[Dehomogenization in stress minimization problems.]{.who} [A 3 × 60 tour of optimal design](https://membres-ljk.imag.fr/Charles.Dapogny/180.html), Autrans, France, March 2024.
+:::
+
+::: {.entry}
+[Dehomogenization in stress minimization problems.]{.who} 6th European Conference on Computational Optimization, Heidelberg, Germany, 2023. [Slides](https://drive.google.com/file/d/1YMopQeLL03l-CcYNzp3JlfblErLRTk1z/view)
+:::
+
+::: {.entry}
+[Dehomogenization in topology optimization.]{.who} [ICIAM 2023](https://iciam2023.org/), Tokyo, Japan, August 2023.
+:::
+
+::: {.entry}
+[Additive manufacturing constraints in topology optimization through anisotropic perimeter.]{.who} [SIM-AM 2023](https://sim-am2023.cimne.com/), Munich, Germany, July 2023.
+:::
+
+::: {.entry}
+[Dehomogenization in stress minimization.]{.who} WCSMO-15, Cork, Ireland, June 2023.
+:::
+
+::: {.entry}
+[Dehomogenization in topology optimization.]{.who} M2P 2023, Taormina, Italy, May 2023.
+:::
+
+::: {.entry}
+[Structural optimization: past and recent advances.]{.who} Invited seminars at TU Wien (March 2023), Johannes Kepler University Linz (March 2023) and the Oxford PDE group (March 2023).
+:::
+
+::: {.entry}
+[Dehomogenization: a new technique for multi-scale topology optimization.]{.who} Numerical Analysis Group, Mathematical Institute, University of Oxford, March 2023.
+:::
+
+::: {.entry}
+[Stress minimization for lattice structures.]{.who} CMN 2022 (Las Palmas), ECCOMAS 2022 (Oslo), WCSMO-14 2021 (Boulder, online), MECOM 2021 (online), COMPLAS 2021 (Barcelona), WCCM-ECCOMAS 2020 (Paris, online), SIM-AM 2019 (Pavia).
+:::
+
+::: {.entry}
+[SIMP-ALL: a generalized SIMP method based on the topological derivative concept.]{.who} CMN 2019, Guimarães, Portugal.
+:::
+
+::: {.entry}
+[Connecting shape and topological derivatives with the SIMP method.]{.who} ANR-SHAPO Shape Optimization days, Grenoble, France, December 2018 (invited).
+:::
+
+::: {.entry}
+[A consistent relaxation of optimal design problems for coupling shape and topological derivatives: numerical aspects.]{.who} CMAP seminar, École Polytechnique, December 2018 (invited).
+:::
+
+::: {.entry}
+[SIMP-ALL: a generalized SIMP method based on topological and shape derivatives.]{.who} Applied Mathematics seminar, Universidad de Castilla-La Mancha, November 2017; WCSMO-12, Braunschweig, June 2017.
+:::
+
+::: {.entry}
+[New perspectives in topology optimization.]{.who} Altair Engineering, Barcelona, October 2017.
+:::
+
+::: {.entry}
+[Computational design of structures and materials: from micro-scale to macro-scale.]{.who} CMN 2017, Valencia, July 2017.
+:::
+
+::: {.entry}
+[Topological derivative for two-scale topology optimization.]{.who} Analysis and Differential Equations seminar, Universidade de Lisboa, June 2017.
+:::
+
+::: {.entry}
+[An efficient tool for multi-scale material design and structural topology optimization.]{.who} Laboratoire de Mathématiques d'Avignon, June 2016; COMPLAS 2015, Barcelona.
+:::

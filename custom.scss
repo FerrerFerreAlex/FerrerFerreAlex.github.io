@@ -1,0 +1,46 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@400;600;700&display=swap');
+
+$skyblue: rgb(0, 154, 205);
+$primary: $skyblue;
+$link-color: darken($skyblue, 8%);
+$body-color: #222;
+$font-family-serif: "Source Serif 4", Georgia, serif;
+$font-family-sans-serif: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+$font-family-base: $font-family-serif;
+$headings-font-family: $font-family-sans-serif;
+$headings-font-weight: 600;
+$navbar-bg: #ffffff;
+$navbar-fg: #333;
+$navbar-hl: $skyblue;
+$footer-bg: #ffffff;
+
+/*-- scss:rules --*/
+body { font-size: 1.05rem; line-height: 1.6; }
+.navbar { border-bottom: 1px solid #e5e5e5; font-family: $font-family-sans-serif; }
+.navbar-brand, .navbar-title { font-weight: 700; color: #222 !important; }
+h1, h2, h3 { color: #222; }
+h2 { border-bottom: 2px solid $skyblue; padding-bottom: .2rem; margin-top: 2.2rem; }
+
+/* home */
+.bio-photo { width: 220px; border-radius: 4px; }
+.affil { font-family: $font-family-sans-serif; color: #555; line-height: 1.4; }
+.links-row a { margin-right: 1rem; font-family: $font-family-sans-serif; font-weight: 600; }
+
+/* publications */
+.pub { margin-bottom: .9rem; }
+.pub .title { font-weight: 600; }
+.pub .venue { font-style: italic; }
+.pub .tag { font-family: $font-family-sans-serif; font-size: .75rem; background: #eef8fc;
+  color: darken($skyblue, 15%); border-radius: 3px; padding: 1px 6px; margin-left: .3rem; }
+
+/* research gallery */
+.gallery-card { margin-bottom: 1.5rem; }
+.gallery-card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 4px; background: #f3f6f8; }
+.gallery-card h4 { font-family: $font-family-sans-serif; font-size: 1.05rem; margin: .5rem 0 .2rem; }
+.gallery-card p { font-size: .95rem; color: #444; }
+
+/* lists of people / talks */
+.entry { margin-bottom: .8rem; }
+.entry .who { font-weight: 600; }
+.entry .meta { color: #666; font-size: .93rem; font-family: $font-family-sans-serif; }
