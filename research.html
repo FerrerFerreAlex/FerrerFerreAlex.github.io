@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a020d7741295ddf46ecb9410276ade38.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-c0c5ecf46c5f21cd03addbbcf5568999.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-a020d7741295ddf46ecb9410276ade38.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-efaee1b2a9caa6b1792d8c5ada85b25c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-2d325ebc1d5a755c6648d096576a62bf.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-efaee1b2a9caa6b1792d8c5ada85b25c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -826,7 +826,7 @@ window.Quarto = {
 <p>Where and how does a material break, and can the microstructure be designed to decide it? Phase-field models describe cracks as smooth damage fields, but their degradation functions are usually postulated. We derive them instead from the homogenized response of a cracked cell, which links damage to the microstructure and makes the models isotropic by construction. The same framework compares phase-field, continuum damage and cohesive-zone descriptions, and is a step toward designing microstructures for toughness as well as stiffness (PhD thesis of G. Villalta, with F. Otero).</p>
 <p><strong>Key papers.</strong> <a href="https://link.springer.com/article/10.1007/s10704-025-00861-3">Phase-field modeling of fracture via homogenization</a> · <a href="https://www.sciencedirect.com/science/article/pii/S0013794426006594">Isotropic phase-field models</a> · <a href="https://www.sciencedirect.com/science/article/pii/S0263822322002045">Damage-tolerant self-deployable hinge</a>.</p>
 <div class="grid">
-<div class="g-col-12 g-col-md-6">
+<div class="g-col-12 g-col-md-4">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><a href="images/multiscale/phasefield-damage.png" class="lightbox" data-gallery="fracture" title="Phase-field damage pattern computed with a homogenization-based degradation model (G. Villalta)."><img src="images/multiscale/phasefield-damage.png" class="img-fluid figure-img" loading="lazy" alt="Phase-field damage pattern computed with a homogenization-based degradation model (G. Villalta)."></a></p>
@@ -834,9 +834,13 @@ window.Quarto = {
 </figure>
 </div>
 </div>
-<div class="g-col-12 g-col-md-6">
+<div class="g-col-12 g-col-md-4">
 <video class="media-fixed" src="images/sims/materials/lab/2024-03-26_lshape.mp4" poster="images/sims/materials/lab/2024-03-26_lshape.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
 <p class="figure-caption">Phase-field crack growing in an L-shaped domain (G. Villalta).</p>
+</div>
+<div class="g-col-12 g-col-md-4">
+<video class="media-fixed" src="images/sims/materials/lab/2026-12-10_crack.mp4" poster="images/sims/materials/lab/2026-12-10_crack.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p class="figure-caption">Three aligned cracks growing and coalescing into a single one (G. Villalta).</p>
 </div>
 </div>
 <div class="theme-group">
@@ -1457,6 +1461,10 @@ window.Quarto = {
 <div class="video-card">
 <video class="media-fixed" src="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.mp4" poster="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
 <p>Auxetic lattice solved by conjugate gradients preconditioned with EIFEM (R. Rubio).</p>
+</div>
+<div class="video-card">
+<video class="media-fixed" src="images/sims/multiscale/lab/2024-02-27_test_nn_dir_neu.mp4" poster="images/sims/multiscale/lab/2024-02-27_test_nn_dir_neu.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>Neumann–Neumann domain decomposition on a beam: the subdomain solutions converge to the global one (R. Rubio).</p>
 </div>
 </div>
 <div class="grid tile-43">
