@@ -28,7 +28,13 @@ I use mathematics to design structures and materials that do things ordinary one
 ::: {.feature}
 [Featured · Multistable metamaterials]{.feature-label}
 
-::: {.state-pair}
+::: {.design-row}
+::: {.state}
+![](images/bistable/sim-curved-beam-3x3.gif){fig-alt="Simulation of the curved-beam lattice snapping row by row"}
+:::
+::: {.state-arrow}
+→
+:::
 ::: {.state}
 ![](images/bistable/printed-state-open.jpg){fig-alt="3D-printed bistable lattice, open state"}
 :::
@@ -39,6 +45,7 @@ I use mathematics to design structures and materials that do things ordinary one
 ![](images/bistable/printed-state-closed.jpg){fig-alt="Same lattice in its snapped stable state"}
 :::
 :::
+
 
 ::: {.compare-grid .home-compare}
 ::: {.compare}
@@ -65,7 +72,7 @@ I use mathematics to design structures and materials that do things ordinary one
 :::
 :::
 
-One printed structure, two stable shapes, and hyperelastic simulations that predict how soft printed lattices deform at large strain. We design soft lattices whose stable states, energy barriers and transition paths are chosen by optimization, and then print them to check that they really snap. [More on multistable design →](research.qmd#multistable)
+Simulated and printed: one structure, several stable shapes, and hyperelastic simulations that predict how soft printed lattices deform at large strain. We design soft lattices whose stable states, energy barriers and transition paths are chosen by optimization, and then print them to check that they really snap. [More on multistable design →](research.qmd#multistable)
 :::
 
 ## Research themes

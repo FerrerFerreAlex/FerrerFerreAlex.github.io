@@ -22,7 +22,7 @@ Soft architected materials can hold several stable configurations and switch bet
 
 ::: {.design-row}
 ::: {.state}
-![**Design.** Curved-beam bistable lattice, ready to print.](images/bistable/design-curved-beam-3x3.png){group="states"}
+![**Simulated.** Hyperelastic finite elements in Swan: the rows snap one after another.](images/bistable/sim-curved-beam-3x3.gif){group="states"}
 :::
 ::: {.state-arrow}
 →
@@ -39,6 +39,8 @@ Soft architected materials can hold several stable configurations and switch bet
 :::
 
 The same 3D-printed lattice rests in either configuration with no external force: every curved ligament has snapped through to its second equilibrium. Which states exist, how much energy separates them and how the structure travels from one to the other are all decided by the geometry, and that geometry is what we optimize.
+
+![Energy and reaction force of the simulated 3×3 lattice under imposed compression: shaded bands have negative stiffness, filled dots are stable states with zero force (two rows and all rows snapped), hollow dots are unstable.](images/bistable/sim-curved-beam-curves.png){group="states" width="85%" fig-align="center"}
 
 ### From simulation to print
 
