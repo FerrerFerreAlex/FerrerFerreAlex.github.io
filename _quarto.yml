@@ -8,6 +8,7 @@ project:
     - "images/bistable/*.jpg"
     - "images/stress/*.jpg"
     - "images/trajectories/*.jpg"
+    - "images/tutorials/*"
     - "files/**"
     - "stl-viewer.js"
   render:
