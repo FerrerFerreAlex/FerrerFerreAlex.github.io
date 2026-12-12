@@ -263,7 +263,10 @@ Selection is by interest, not grades. Weekly 30-minute meetings, flexible schedu
 - Shape and topology optimization of civil engineering structures (bridges, shells, connections)
 - Finite element and optimization methods for civil and structural engineering (Escola de Camins)
 - Optimal control of aircraft and UAV trajectories, mission management and autopilots (with Singular Aircraft)
-- Fast solvers: preconditioning, domain decomposition and machine learning
+- Fast solvers: reduced-order models (EIFEM), preconditioning and domain decomposition
+- Machine learning to accelerate simulations and design
+- Topology optimization as optimal transport: particles, Wasserstein gradient flows
+- Buckling and stability: eigenvalue optimization of slender structures
 - Mechanical metamaterials and lattices for additive manufacturing
 
 Your own proposals are welcome. [Write to me](mailto:alex.ferrer@upc.edu?subject=Thesis%20or%20position%20enquiry) with a few lines about yourself and what interests you.
