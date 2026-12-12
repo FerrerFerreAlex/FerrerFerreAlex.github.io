@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-7c39680b0c5b655b188c64c8ebe5d663.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-031d09713661b23ff2f2a076d78dd29d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-7c39680b0c5b655b188c64c8ebe5d663.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-3ea2fa6c4be632fbbbb7b242ee5b16c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-790346fd78ab1cb5303881e8bfde8a4f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-3ea2fa6c4be632fbbbb7b242ee5b16c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -392,13 +392,16 @@ window.Quarto = {
   <li><a href="#stress-minimizing-lattices" id="toc-stress-minimizing-lattices" class="nav-link" data-scroll-target="#stress-minimizing-lattices">Stress-minimizing lattices</a></li>
   </ul></li>
   <li><a href="#rom" id="toc-rom" class="nav-link" data-scroll-target="#rom">Reduced-order models and fast solvers</a></li>
+  <li><a href="#machine-learning" id="toc-machine-learning" class="nav-link" data-scroll-target="#machine-learning">Machine learning for computational mechanics</a></li>
   <li><a href="#fracture" id="toc-fracture" class="nav-link" data-scroll-target="#fracture">Fracture and damage</a></li>
   <li><a href="#topopt" id="toc-topopt" class="nav-link" data-scroll-target="#topopt">Shape and topology optimization</a>
   <ul class="collapse">
   <li><a href="#controlling-length-scale-with-the-perimeter" id="toc-controlling-length-scale-with-the-perimeter" class="nav-link" data-scroll-target="#controlling-length-scale-with-the-perimeter">Controlling length scale with the perimeter</a></li>
   <li><a href="#designing-for-3d-printing" id="toc-designing-for-3d-printing" class="nav-link" data-scroll-target="#designing-for-3d-printing">Designing for 3D printing</a></li>
+  <li><a href="#thermo-mechanical-design-batteries-as-structure" id="toc-thermo-mechanical-design-batteries-as-structure" class="nav-link" data-scroll-target="#thermo-mechanical-design-batteries-as-structure">Thermo-mechanical design: batteries as structure</a></li>
   <li><a href="#connectivity-no-enclosed-voids" id="toc-connectivity-no-enclosed-voids" class="nav-link" data-scroll-target="#connectivity-no-enclosed-voids">Connectivity: no enclosed voids</a></li>
   </ul></li>
+  <li><a href="#buckling" id="toc-buckling" class="nav-link" data-scroll-target="#buckling">Buckling and stability</a></li>
   <li><a href="#optimal-transport" id="toc-optimal-transport" class="nav-link" data-scroll-target="#optimal-transport">Optimal transport and gradient flows</a></li>
   <li><a href="#trajectories" id="toc-trajectories" class="nav-link" data-scroll-target="#trajectories">Optimal control of flight trajectories</a></li>
   <li><a href="#explore-3d" id="toc-explore-3d" class="nav-link" data-scroll-target="#explore-3d">Explore in 3D</a></li>
@@ -968,6 +971,23 @@ window.Quarto = {
 </div>
 </div>
 </section>
+<section id="machine-learning" class="level2">
+<h2 class="anchored" data-anchor-id="machine-learning">Machine learning for computational mechanics</h2>
+<p>Can a model trained on simulations replace, or at least accelerate, the expensive solves inside a design loop? We use learning where it complements physics instead of replacing it: neural networks inside reduced-order models, learned predictors that speed up iterative solvers for lattices and metamaterials, fast surrogates for the buckling modes of aircraft skin panels and for airfoil shape optimization, and deep reinforcement learning with transformers to schedule Earth-observation satellites. Most of this line runs through bachelor and master theses, and through teaching: the course on numerical optimization with applications in machine learning and aeronautical engineering that I created at ESEIAAT (UPC, Terrassa), and the lectures on machine learning for computational engineering at the <a href="https://csums2022.cimne.com/">CIMNE Summer School</a> (<a href="./teaching.html#lectures-on-video">videos and notes</a>).</p>
+<div class="grid">
+<div class="g-col-12 g-col-md-5">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/research/machine-learning.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-54" title="From the lecture notes: forward propagation in a neural network."><img src="images/research/machine-learning.jpg" class="img-fluid figure-img" loading="lazy" alt="From the lecture notes: forward propagation in a neural network."></a></p>
+<figcaption>From the lecture notes: forward propagation in a neural network.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-7">
+<p><strong>Theses.</strong> On the use of machine learning for accelerating iterative solvers in structural analysis (A. J. Bertrán) · Iterative solvers for metamaterials modelling via machine learning · Accelerating buckling modes computation of skin panels via machine learning (N. Heinz) · Shape optimization of an airfoil via machine learning · Earth observation satellite planning with deep reinforcement learning and transformers (M. Gironès, with G. Morales) · Variational autoencoders. The full list is in <a href="./group.html#masters-and-bachelors-theses">Group</a>.</p>
+</div>
+</div>
+</section>
 <section id="fracture" class="level2">
 <h2 class="anchored" data-anchor-id="fracture">Fracture and damage</h2>
 <p>Where and how does a material break, and can the microstructure be designed to decide it? Phase-field models describe cracks as smooth damage fields, but their degradation functions are usually postulated. We derive them instead from the homogenized response of a cracked cell, which links damage to the microstructure and makes the models isotropic by construction. The same framework compares phase-field, continuum damage and cohesive-zone descriptions, and is a step toward designing microstructures for toughness as well as stiffness (PhD thesis of G. Villalta, with F. Otero).</p>
@@ -999,7 +1019,7 @@ window.Quarto = {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/perimeter.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-55" title="Perimeter in 3D."><img src="images/research/perimeter.gif" class="img-fluid figure-img" loading="lazy" alt="Perimeter in 3D."></a></p>
+<p><a href="images/research/perimeter.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-56" title="Perimeter in 3D."><img src="images/research/perimeter.gif" class="img-fluid figure-img" loading="lazy" alt="Perimeter in 3D."></a></p>
 <figcaption>Perimeter in 3D.</figcaption>
 </figure>
 </div>
@@ -1007,7 +1027,7 @@ window.Quarto = {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/compliant.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-56" title="3D-printed gripper."><img src="images/research/compliant.gif" class="img-fluid figure-img" loading="lazy" alt="3D-printed gripper."></a></p>
+<p><a href="images/research/compliant.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-57" title="3D-printed gripper."><img src="images/research/compliant.gif" class="img-fluid figure-img" loading="lazy" alt="3D-printed gripper."></a></p>
 <figcaption>3D-printed gripper.</figcaption>
 </figure>
 </div>
@@ -1015,7 +1035,7 @@ window.Quarto = {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/buckling.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-57" title="Optimal column."><img src="images/research/buckling.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal column."></a></p>
+<p><a href="images/research/buckling.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-58" title="Optimal column."><img src="images/research/buckling.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal column."></a></p>
 <figcaption>Optimal column.</figcaption>
 </figure>
 </div>
@@ -1023,7 +1043,7 @@ window.Quarto = {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/stool.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-58" title="Optimal stool."><img src="images/research/stool.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal stool."></a></p>
+<p><a href="images/research/stool.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-59" title="Optimal stool."><img src="images/research/stool.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal stool."></a></p>
 <figcaption>Optimal stool.</figcaption>
 </figure>
 </div>
@@ -1098,6 +1118,24 @@ window.Quarto = {
 <figcaption>Another view.</figcaption>
 </figure>
 </div>
+</div>
+</div>
+</section>
+<section id="thermo-mechanical-design-batteries-as-structure" class="level3">
+<h3 class="anchored" data-anchor-id="thermo-mechanical-design-batteries-as-structure">Thermo-mechanical design: batteries as structure</h3>
+<p>In electric aircraft and vehicles the battery pack is heavy enough to be part of the structure, but it must also evacuate heat. Optimizing stiffness alone or heat conduction alone gives very different layouts; coupling both shows how much load-carrying capacity must be traded for cooling. This is the starting point of the MSCA Postdoctoral Fellowship SALVE (F. Ramírez, 2027–2029), on 3D thermo-structural topology optimization of battery enclosures (Master thesis of G. Renieri, Università di Modena e Reggio Emilia, with S. Mantovani).</p>
+<div class="video-grid">
+<div class="video-card">
+<video class="media-fixed" src="images/thermo/heat-tree.mp4" poster="images/thermo/heat-tree.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>Heat conduction alone: the conductive material branches into a tree toward the heat sink (G. Renieri).</p>
+</div>
+<div class="video-card">
+<video class="media-fixed" src="images/thermo/battery-mechanical.mp4" poster="images/thermo/battery-mechanical.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>Battery insert around the cells (red), optimized for stiffness only (G. Renieri).</p>
+</div>
+<div class="video-card">
+<video class="media-fixed" src="images/thermo/battery-thermomechanical.mp4" poster="images/thermo/battery-thermomechanical.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>The same insert optimized for stiffness and heat evacuation: material moves to drain heat from the cells (G. Renieri).</p>
 </div>
 </div>
 </section>
@@ -1296,30 +1334,6 @@ window.Quarto = {
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/sims/topopt/20-buckling-design-of-a-column-0.gif" class="lightbox" data-gallery="topopt" title="Buckling of a column"><img src="images/sims/topopt/20-buckling-design-of-a-column-0.gif" class="img-fluid figure-img" loading="lazy" alt="Buckling of a column"></a></p>
-<figcaption>Buckling of a column</figcaption>
-</figure>
-</div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/sims/topopt/20-buckling-design-of-a-column-1.gif" class="lightbox" data-gallery="topopt" title="Buckling of a column"><img src="images/sims/topopt/20-buckling-design-of-a-column-1.gif" class="img-fluid figure-img" loading="lazy" alt="Buckling of a column"></a></p>
-<figcaption>Buckling of a column</figcaption>
-</figure>
-</div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/sims/topopt/20-buckling-design-of-a-column-2.gif" class="lightbox" data-gallery="topopt" title="Buckling of a column"><img src="images/sims/topopt/20-buckling-design-of-a-column-2.gif" class="img-fluid figure-img" loading="lazy" alt="Buckling of a column"></a></p>
-<figcaption>Buckling of a column</figcaption>
-</figure>
-</div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/sims/topopt/20-buckling-design-of-a-column-3.gif" class="lightbox" data-gallery="topopt" title="Buckling of a column"><img src="images/sims/topopt/20-buckling-design-of-a-column-3.gif" class="img-fluid figure-img" loading="lazy" alt="Buckling of a column"></a></p>
-<figcaption>Buckling of a column</figcaption>
-</figure>
-</div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
 <p><a href="images/sims/topopt/oriol-throne.gif" class="lightbox" data-gallery="topopt" title="3D throne, level-set optimization (O. Trujillo)"><img src="images/sims/topopt/oriol-throne.gif" class="img-fluid figure-img" loading="lazy" alt="3D throne, level-set optimization (O. Trujillo)"></a></p>
 <figcaption>3D throne, level-set optimization (O. Trujillo)</figcaption>
 </figure>
@@ -1359,6 +1373,45 @@ window.Quarto = {
 <figure class="figure"><video src="images/sims/topopt/lab/2024-12-02_video_e_rapid.mp4" poster="images/sims/topopt/lab/2024-12-02_video_e_rapid.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>First 3D optimization of an industrial part.</figcaption></figure>
 </div>
 </section>
+</section>
+<section id="buckling" class="level2">
+<h2 class="anchored" data-anchor-id="buckling">Buckling and stability</h2>
+<p>A slender structure rarely fails because the material breaks: it buckles. Maximizing the buckling load is an eigenvalue optimization problem, and a delicate one, because the optimal design tends to make several buckling modes coincide and the critical load stops being differentiable. The column is the classical case, a problem that goes back to Lagrange. We optimize columns with varying cross-section by shape and topology optimization, handling multiple eigenvalues explicitly, and extend the same tools to the first eigenvalues of lightweight structures and to learned surrogates for the buckling of aircraft skin panels.</p>
+<p><strong>Key paper.</strong> <a href="https://doi.org/10.1016/j.ijsolstr.2026.114105">Maximization of buckling load in varying cross-section columns</a> (with B. Descalzi, A. Mañeru and J. C. Bellido).</p>
+<div class="grid tile-square">
+<div class="g-col-6 g-col-md-3">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/sims/topopt/20-buckling-design-of-a-column-0.gif" class="lightbox" data-gallery="buckling" title="Optimized column, first design."><img src="images/sims/topopt/20-buckling-design-of-a-column-0.gif" class="img-fluid figure-img" loading="lazy" alt="Optimized column, first design."></a></p>
+<figcaption>Optimized column, first design.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6 g-col-md-3">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/sims/topopt/20-buckling-design-of-a-column-1.gif" class="lightbox" data-gallery="buckling" title="A second optimized column."><img src="images/sims/topopt/20-buckling-design-of-a-column-1.gif" class="img-fluid figure-img" loading="lazy" alt="A second optimized column."></a></p>
+<figcaption>A second optimized column.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6 g-col-md-3">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/sims/topopt/20-buckling-design-of-a-column-2.gif" class="lightbox" data-gallery="buckling" title="Hollow column with varying cross-section."><img src="images/sims/topopt/20-buckling-design-of-a-column-2.gif" class="img-fluid figure-img" loading="lazy" alt="Hollow column with varying cross-section."></a></p>
+<figcaption>Hollow column with varying cross-section.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6 g-col-md-3">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/sims/topopt/20-buckling-design-of-a-column-3.gif" class="lightbox" data-gallery="buckling" title="Wider design with a wavy wall."><img src="images/sims/topopt/20-buckling-design-of-a-column-3.gif" class="img-fluid figure-img" loading="lazy" alt="Wider design with a wavy wall."></a></p>
+<figcaption>Wider design with a wavy wall.</figcaption>
+</figure>
+</div>
+</div>
+</div>
 </section>
 <section id="optimal-transport" class="level2">
 <h2 class="anchored" data-anchor-id="optimal-transport">Optimal transport and gradient flows</h2>
