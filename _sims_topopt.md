@@ -63,4 +63,10 @@
 
 ![Buckling of a column](images/sims/topopt/20-buckling-design-of-a-column-3.gif){group="topopt" loading="lazy"}
 
+![3D throne, level-set optimization (O. Trujillo)](images/sims/topopt/oriol-throne.gif){group="topopt" loading="lazy"}
+
+![3D cantilever on a tetrahedral mesh (O. Trujillo)](images/sims/topopt/oriol-cantilever-tetra.gif){group="topopt" loading="lazy"}
+
+![3D deck bridge (O. Trujillo)](images/sims/topopt/oriol-bridge.gif){group="topopt" loading="lazy"}
+
 :::

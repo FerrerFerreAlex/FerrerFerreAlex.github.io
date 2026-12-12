@@ -153,3 +153,12 @@ details summary { cursor: pointer; font-family: $font-family-sans-serif; font-we
 .quarto-figure figcaption { font-size: .85rem; }
 .sim-grid { grid-template-columns: repeat(auto-fill, minmax(135px, 1fr)); }
 .contact { font-family: $font-family-sans-serif; line-height: 1.7; }
+
+/* STL viewer */
+.stl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; margin: 1rem 0 1.5rem; }
+.stl-card { border: 1px solid #e5e5e5; border-radius: 8px; padding: .6rem; position: relative; }
+.stl-card img, .stl-canvas { width: 100%; aspect-ratio: 1/1; object-fit: contain; border-radius: 6px; background: #f6f9fb; cursor: pointer; display: block; }
+.stl-canvas { display: flex; align-items: center; justify-content: center; cursor: grab; }
+.stl-card button { position: absolute; top: 1rem; right: 1rem; font-family: $font-family-sans-serif; font-size: .75rem; font-weight: 700; border: none; border-radius: 999px; padding: .2rem .7rem; background: $skyblue; color: #fff; cursor: pointer; }
+.stl-card p { font-size: .85rem; margin: .5rem 0 0; color: #444; }
+.stl-loading { font-family: $font-family-sans-serif; font-size: .85rem; color: #777; }

@@ -142,6 +142,49 @@ Optimizing a structure at the scale of its microstructure is computationally out
 
 ![Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).](images/multiscale/dehomog-cantilever.png){group="multiscale" loading="lazy" width="55%" fig-align="center"}
 
+### Stress-minimizing lattices
+
+Minimizing the maximum stress, rather than compliance, asks the microstructure to avoid stress concentrations. Super-ellipse holes with optimized shape and orientation do this far better than circles, and dehomogenization turns the optimal fields into printable lattices (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<video src="images/stress/stress-cantilever-superellipse-stressnorm.mp4" autoplay muted loop playsinline preload="metadata" style="width:100%;border-radius:6px"></video>
+```
+[Stress-norm minimization of a cantilever with super-ellipse microstructures.]{.meta}
+:::
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<video src="images/stress/stress-arch-superellipse-stressnorm.mp4" autoplay muted loop playsinline preload="metadata" style="width:100%;border-radius:6px"></video>
+```
+[The same for an arch, with G. Allaire.]{.meta}
+:::
+:::
+
+::: {.grid}
+::: {.g-col-6 .g-col-md-3}
+![Stress around a circular hole.](images/stress/hole-circle.jpg){group="stress"}
+:::
+::: {.g-col-6 .g-col-md-3}
+![Stress around an optimal super-ellipse hole.](images/stress/hole-superellipse.jpg){group="stress"}
+:::
+::: {.g-col-6 .g-col-md-3}
+![Dehomogenized L-bracket.](images/stress/dehomog-lshape.png){group="stress"}
+:::
+::: {.g-col-6 .g-col-md-3}
+![Dehomogenized cantilever lattice.](images/stress/dehomog-cantilever-lattice.png){group="stress"}
+:::
+:::
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+![The dehomogenized lattice, 3D-printed.](images/stress/printed-dehomog-lattice-bed.jpg){group="stress"}
+:::
+::: {.g-col-12 .g-col-md-6}
+![The printed lattice in hand.](images/stress/printed-dehomog-lattice-hand.jpg){group="stress"}
+:::
+:::
+
 ::: {.sims-label}
 Simulations and prototypes (click to enlarge)
 :::
@@ -179,6 +222,12 @@ Simulations and prototypes (click to enlarge)
 :::
 
 {{< include _sims_topopt.md >}}
+
+## Explore in 3D {#explore-3d}
+
+Some of the optimized designs, as 3D models you can rotate and zoom. Click on a model to load it.
+
+{{< include _stl_gallery.md >}}
 
 ## Current projects
 

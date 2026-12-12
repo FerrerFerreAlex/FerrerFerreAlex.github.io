@@ -1,6 +1,10 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - "images/**/*.mp4"
+    - "images/**/*.stl"
+    - "files/**"
   render:
     - "*.qmd"
     - "!tools/"
