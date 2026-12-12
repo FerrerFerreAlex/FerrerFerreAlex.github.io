@@ -16,5 +16,6 @@ In 3D: click a model to rotate it
   <div class="stl-card" data-stl="images/stl/cantilever-levelset-torres.stl"><img src="images/stl/cantilever-levelset-torres.png" alt="Level-set cantilever"><button>View in 3D</button><p><strong>Level-set cantilever.</strong> Printable truss from level-set topology optimization (J. A. Torres, Swan).</p></div>
   <div class="stl-card" data-stl="images/stl/cantilever-levelset-holes.stl"><img src="images/stl/cantilever-levelset-holes.png" alt="Level-set cantilever with X bracing"><button>View in 3D</button><p><strong>Braced cantilever.</strong> Level-set compliance design with an X-braced core, from the Swan tutorials.</p></div>
   <div class="stl-card" data-stl="images/stl/inverter-levelset.stl"><img src="images/stl/inverter-levelset.png" alt="Level-set inverter"><button>View in 3D</button><p><strong>Compliant inverter.</strong> Level-set mechanism with flexure hinges, from the Swan tutorial.</p></div>
+  <div class="stl-card" data-stl="images/stl/flexure-density.stl"><img src="images/stl/flexure-density.png" alt="Compliant flexure"><button>View in 3D</button><p><strong>Compliant flexure.</strong> Density-based design of a flexure that bends where it should and stays stiff elsewhere, from the Swan tutorials.</p></div>
 </div>
 ```
