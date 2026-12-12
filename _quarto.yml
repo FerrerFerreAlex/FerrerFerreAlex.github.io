@@ -15,6 +15,7 @@ project:
     - "images/research/*.jpg"
     - "images/thermo/*.jpg"
     - "images/rom/*.jpg"
+    - "images/profile-wide.jpg"
     - "files/**"
     - "stl-viewer.js"
   render:
