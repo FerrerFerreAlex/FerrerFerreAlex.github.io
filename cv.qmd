@@ -73,8 +73,7 @@ The Marie Curie years in Paris (2018–2021), with the MMOF group of Grégoire A
 - New Frontiers in Homogenization and Fractional Calculus, CRM, Barcelona, 2025.
 - *Structural optimization: past and recent advances.* TU Wien, JKU Linz and Oxford PDE group, 2023.
 - *Dehomogenization: a new technique for multiscale topology optimization.* Numerical Analysis Group, Oxford, 2023; Coffee Seminar, The Queen's College, Oxford, 2023.
-- *Dehomogenization in topology optimization.* ICIAM, Tokyo, 2023.
-- *Dehomogenization in stress minimization problems.* WCSMO-15, Cork, 2023; EUCCO, Heidelberg, 2023; ECCOMAS, Lisbon, 2024; A 3 × 60 tour of optimal design, Autrans, 2024.
+- *Dehomogenization in stress minimization problems.* ICIAM, Tokyo, 2023; WCSMO-15, Cork, 2023; EUCCO, Heidelberg, 2023; ECCOMAS, Lisbon, 2024; A 3 × 60 tour of optimal design, Autrans, 2024.
 - *PDE-constrained optimization using homogenization for topology optimization and phase-field fracture.* Math to Product, Valencia, 2025.
 - *Stress minimization for lattice structures.* SIM-AM, Pavia, 2019; WCCM-ECCOMAS 2020; COMPLAS 2021; ECCOMAS 2022.
 - MS122, WCCM-ECCOMAS 2020 (online, 2021).
@@ -89,6 +88,7 @@ Over forty conference talks since 2013 (ECCOMAS, WCCM, WCSMO, SIM-AM, COMPLAS, C
 - PhD committee, G. Boscolo, Università di Padova–UPC, 2026–27.
 - Secretary of the PhD jury of Z. Dar, UPC, 2026; PhD jury of R. Bravo, UPC, 2025; PhD committees at UPC and UPM, 2026.
 - External PhD examiner, C. N. Mallon, Monash University, 2024.
+- PhD jury of P. Fernandes, University of Porto, 2022.
 - Research-plan evaluation panels, UPC Applied Mathematics PhD programme, 2024–2026.
 - Expert evaluator for the European Commission (MSCA Postdoctoral Fellowships, since 2022) and the Spanish State Research Agency (AEI, since 2025).
 
@@ -96,7 +96,7 @@ Over forty conference talks since 2013 (ECCOMAS, WCCM, WCSMO, SIM-AM, COMPLAS, C
 
 - **HyperTop 2026**, workshop on hyperelastic shape and topology optimization, CIMNE, Barcelona, 2026.
 - **LaCàN seminar series**, UPC and CIMNE, co-organizer with M. Giacomini, M. Aguirre, A. Muixí and D. Codony, from 2027.
-- Mini-symposia on shape and topology optimization at ESMC 2027 (with F. Jouve), SIM-AM 2025, ESMC 2025 (with F. Jouve), ADMOS 2025, ECCOMAS 2024, CMN 2024, SIM-AM 2023, M2P 2023, SIAM MS 2020/21, PGMO Days 2019–2020 and CMN 2018.
+- Mini-symposia on shape and topology optimization at ESMC 2027 (with F. Jouve), SIM-AM 2025, ESMC 2025 (with F. Jouve), CMN 2026, ADMOS 2025, CMN 2024, SIM-AM 2023, M2P 2023, SIAM MS 2020/21, PGMO Days 2019 and CMN 2019.
 - Organizing committee, Math-SOMMa Junior Meeting, CRM, Barcelona, 2024.
 - Scientific committees: MATCOMP 2025, JOFA 4 (Paris, 2019), 22nd UPC final bachelor project award (2021).
 - Scientific organizer of the CIMNE Summer School on Machine Learning, 2022.

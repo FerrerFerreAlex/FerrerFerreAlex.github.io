@@ -9,6 +9,10 @@ Invited talks and seminars, conference talks, posters, the sessions I have organ
 
 ## Invited talks and seminars
 
+**2027**
+
+- **7 Apr 2027** · School lecture, UKACM 2027, Glasgow, UK. (upcoming)
+
 **2025**
 
 - **20 Nov 2025** · Seminar, EPFL, Lausanne, Switzerland. *Additive manufacturing constraints in topology optimization*. [Slides](https://docs.google.com/presentation/d/1gFIo5w3UtgUUAuMxwP1TGLxT-5K3Yp2Ukf3LVx3PHRY/edit)
@@ -56,7 +60,7 @@ Invited talks and seminars, conference talks, posters, the sessions I have organ
 **2025**
 
 - **9–11 Sep 2025** · [SIM-AM 2025, 5th International Conference on Simulation for Additive Manufacturing](https://sim-am2025.cimne.com/), Pavia, Italy. *Dehomogenization in stress minimization problems*.
-- **2–4 Jun 2025** · [Math to Product (M2P 2025)](https://www.m2p2025.com/M2P2025), Valencia, Spain. *PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics*.
+- **2–4 Jun 2025** · [Math to Product (M2P 2025)](https://www.m2p2025.com/M2P2025), Valencia, Spain. *PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics (invited session IS20)*.
 
 **2024**
 
@@ -67,7 +71,6 @@ Invited talks and seminars, conference talks, posters, the sessions I have organ
 
 - **25–28 Sep 2023** · EUCCO 2023, 6th European Conference on Computational Optimization, Heidelberg, Germany. *Dehomogenization in stress minimization problems*. [Slides](https://drive.google.com/file/d/1YMopQeLL03l-CcYNzp3JlfblErLRTk1z/view)
 - **20–25 Aug 2023** · [ICIAM 2023, 10th International Congress on Industrial and Applied Mathematics](https://iciam2023.org/), Tokyo, Japan. *Dehomogenization in stress minimization problems*.
-- **26–28 Jul 2023** · [SIM-AM 2023, 4th International Conference on Simulation for Additive Manufacturing](https://sim-am2023.cimne.com/), Munich, Germany. *Additive manufacturing constraints in topology optimization through anisotropic perimeter*.
 - **5–9 Jun 2023** · WCSMO-15, 15th World Congress of Structural and Multidisciplinary Optimization, Cork, Ireland. *Dehomogenization in stress minimization problems*. [Slides](https://drive.google.com/file/d/1VpIRr_vq6RjuC4K0wNx7w8VITxvFZNcb/view)
 - **30 May–1 Jun 2023** · M2P 2023, Emerging Technologies in Computational Science for Industry, Sustainability and Innovation, Taormina, Italy. *Dehomogenization in topology optimization*.
 
@@ -140,6 +143,7 @@ Invited talks and seminars, conference talks, posters, the sessions I have organ
 **2026**
 
 - **23–25 Sep 2026** · [HyperTop 2026 workshop](https://hypertop.cimne.com/), CIMNE, Barcelona. *Co-organizer, with A. Laurain, E. Comellas, J. Príncipe, R. Rubio and J. C. Bellido*.
+- **1–3 Jul 2026** · CMN 2026, Congress on Numerical Methods in Engineering, Gijón, Spain. *Thematic session TS-030: New trends in shape and topology optimization, with E. Nadal and J. Martínez-Frutos; thematic session TS027: Optimal control, with J. J. Muñoz*.
 
 **2025**
 
@@ -156,8 +160,8 @@ Invited talks and seminars, conference talks, posters, the sessions I have organ
 
 **2023**
 
-- **26–28 Jul 2023** · [SIM-AM 2023](https://sim-am2023.cimne.com/), Munich, Germany. *Mini-symposium co-organizer*.
-- **30 May–1 Jun 2023** · M2P 2023, Taormina, Italy. *Invited session organizer*.
+- **26–28 Jul 2023** · [SIM-AM 2023](https://sim-am2023.cimne.com/), Munich, Germany. *Mini-symposium: Advanced methods and innovative technologies for the optimal design of structures and materials, with M. Giacomini, S. Perotto and N. Ferro*.
+- **30 May–1 Jun 2023** · M2P 2023, Taormina, Italy. *Invited session: Recent advances in shape and topology optimization, joint with F. Jouve*.
 
 **2021**
 
@@ -178,6 +182,7 @@ Talks presented by PhD students and postdocs of the group on joint work.
 **2026**
 
 - **23–25 Sep 2026** · [HyperTop 2026 (poster)](https://hypertop.cimne.com/), CIMNE, Barcelona. *A mollified approach to the minimal compliance problem. Topology optimization with an optimal transport flavor*. Presented by A. A. Méndez-Hernández, with I. Romero.
+- **3 Jun 2026** · Jornada CIMNE–CEAM. Presented by J. A. Torres.
 - **28 May 2026** · EMMC 2026, European Mechanics of Materials Conference. *Isotropic phase-field models: linking degradation to microstructural homogenisation*. Presented by G. Villalta, with F. Otero.
 
 **2025**
@@ -202,6 +207,7 @@ Talks presented by PhD students and postdocs of the group on joint work.
 
 **2023**
 
+- **26–28 Jul 2023** · [SIM-AM 2023, in our mini-symposium](https://sim-am2023.cimne.com/), Munich, Germany. *Additive manufacturing constraints in topology optimization through anisotropic perimeter*. Presented by J. A. Torres.
 - **2023** · MATCOMP 2023, Gijón, Spain. *Analysis of composite beams using reduced-order modelling*. Presented by R. Rubio, with J. A. Hernández and X. Martínez.
 
 **2022**
@@ -210,17 +216,14 @@ Talks presented by PhD students and postdocs of the group on joint work.
 
 ## Industry and outreach
 
-**2026**
-
-- **Jun 2026** · Jornada CIMNE–CEAM, joint talk with J. A. Torres.
-
 **2025**
 
-- **29–30 Sep 2025** · AVIC delegation visit to UPC and CIMNE, Barcelona, Spain. *Design of lightweight structures*.
+- **Sep 2025** · AVIC delegation visit to UPC, Terrassa, Spain. *Design of lightweight structures*.
 - **11 Mar 2025** · Secpho, the Catalan photonics and deep-tech cluster. *Design of CubeSats with topology optimization*. [Video](https://www.youtube.com/watch?v=N3NHclIc6kE)
 
 **2024**
 
+- **27 Nov 2024** · Visit of the AVIC Shenyang Aerodynamics Research Institute to CIMNE, Barcelona, Spain. *Design of advanced materials and structures for aerospace and aeronautical industries*.
 - **24 Oct 2024** · Presentation to AVIC INTL, EETAC-UPC, Castelldefels, Spain. *Design of lightweight structures*.
 
 **2017**

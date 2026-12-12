@@ -1,7 +1,8 @@
+- **7 Apr 2027** · School lecture, UKACM 2027, Glasgow, UK. (upcoming)
 - **20 Nov 2025** · Seminar, EPFL, Lausanne, Switzerland. *Additive manufacturing constraints in topology optimization*. [Slides](https://docs.google.com/presentation/d/1gFIo5w3UtgUUAuMxwP1TGLxT-5K3Yp2Ukf3LVx3PHRY/edit)
 - **27–31 Oct 2025** · [RICAM Special Semester, Workshop: Advanced techniques for design optimization in engineering applications](https://www.ricam.oeaw.ac.at/specsem/specsem2025/workshop2/), Linz, Austria. *Additive manufacturing constraints in topology optimization*. [Slides](https://docs.google.com/presentation/d/1aS2Vme8QyTtRc63Qqm7TtbFU1cNDdRnXeBhMcz80L1Y/edit)
 - **9–11 Sep 2025** · [SIM-AM 2025, 5th International Conference on Simulation for Additive Manufacturing](https://sim-am2025.cimne.com/), Pavia, Italy. *Dehomogenization in stress minimization problems*.
-- **2–4 Jun 2025** · [Math to Product (M2P 2025)](https://www.m2p2025.com/M2P2025), Valencia, Spain. *PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics*.
+- **2–4 Jun 2025** · [Math to Product (M2P 2025)](https://www.m2p2025.com/M2P2025), Valencia, Spain. *PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics (invited session IS20)*.
 - **24–25 Mar 2025** · [New Frontiers in Homogenization and Fractional Calculus, CRM](https://www.crm.cat/school-on-new-frontiers-in-homogenization-and-fractional-calculus/), Barcelona, Spain. *Dehomogenization in stress minimization problems*.
 - **30–31 Jan 2025** · [1st GIMC–SEMNI joint workshop](https://gimc.semni.org/), Barcelona, Spain. *Dehomogenization of structures with spatially varying complex inclusions*.
 - **4–6 Sep 2024** · [CMN 2024, Congress on Numerical Methods in Engineering](https://www.ua.pt/en/cmn), Aveiro, Portugal. *Optimization and dehomogenization of structures with spatially varying complex inclusions*.
@@ -9,7 +10,6 @@
 - **6–8 Mar 2024** · [A 3 × 60 tour of optimal design](https://membres-ljk.imag.fr/Charles.Dapogny/180.html), Autrans, France. *Dehomogenization in stress minimization problems*.
 - **25–28 Sep 2023** · EUCCO 2023, 6th European Conference on Computational Optimization, Heidelberg, Germany. *Dehomogenization in stress minimization problems*. [Slides](https://drive.google.com/file/d/1YMopQeLL03l-CcYNzp3JlfblErLRTk1z/view)
 - **20–25 Aug 2023** · [ICIAM 2023, 10th International Congress on Industrial and Applied Mathematics](https://iciam2023.org/), Tokyo, Japan. *Dehomogenization in stress minimization problems*.
-- **26–28 Jul 2023** · [SIM-AM 2023, 4th International Conference on Simulation for Additive Manufacturing](https://sim-am2023.cimne.com/), Munich, Germany. *Additive manufacturing constraints in topology optimization through anisotropic perimeter*.
 - **5–9 Jun 2023** · WCSMO-15, 15th World Congress of Structural and Multidisciplinary Optimization, Cork, Ireland. *Dehomogenization in stress minimization problems*. [Slides](https://drive.google.com/file/d/1VpIRr_vq6RjuC4K0wNx7w8VITxvFZNcb/view)
 - **30 May–1 Jun 2023** · M2P 2023, Emerging Technologies in Computational Science for Industry, Sustainability and Innovation, Taormina, Italy. *Dehomogenization in topology optimization*.
 - **16 Mar 2023** · Research seminar, Institut für Analysis und Scientific Computing, TU Wien, Vienna, Austria. *Structural optimization: past and recent advances*. [Slides](https://drive.google.com/file/d/1eFBE2yl7hyMDLKxNZjwQ3x-Lpyu9mnkR/view)

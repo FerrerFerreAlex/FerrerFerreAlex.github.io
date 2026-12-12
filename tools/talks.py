@@ -7,6 +7,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # (date shown, sort key yyyymm, event, event url or '', place, title or '', extra markdown links)
 INVITED = [
+    ("7 Apr 2027", 202704, "School lecture, UKACM 2027", "", "Glasgow, UK", "", "(upcoming)"),
     ("20 Nov 2025", 202511, "Seminar, EPFL", "", "Lausanne, Switzerland", "Additive manufacturing constraints in topology optimization", "[Slides](https://docs.google.com/presentation/d/1gFIo5w3UtgUUAuMxwP1TGLxT-5K3Yp2Ukf3LVx3PHRY/edit)"),
     ("27–31 Oct 2025", 202510, "RICAM Special Semester, Workshop: Advanced techniques for design optimization in engineering applications", "https://www.ricam.oeaw.ac.at/specsem/specsem2025/workshop2/", "Linz, Austria", "Additive manufacturing constraints in topology optimization", "[Slides](https://docs.google.com/presentation/d/1aS2Vme8QyTtRc63Qqm7TtbFU1cNDdRnXeBhMcz80L1Y/edit)"),
     ("24–25 Mar 2025", 202503, "New Frontiers in Homogenization and Fractional Calculus, CRM", "https://www.crm.cat/school-on-new-frontiers-in-homogenization-and-fractional-calculus/", "Barcelona, Spain", "Dehomogenization in stress minimization problems", ""),
@@ -29,12 +30,11 @@ INVITED = [
 
 CONFERENCE = [
     ("9–11 Sep 2025", 202509, "SIM-AM 2025, 5th International Conference on Simulation for Additive Manufacturing", "https://sim-am2025.cimne.com/", "Pavia, Italy", "Dehomogenization in stress minimization problems", ""),
-    ("2–4 Jun 2025", 202506, "Math to Product (M2P 2025)", "https://www.m2p2025.com/M2P2025", "Valencia, Spain", "PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics", ""),
+    ("2–4 Jun 2025", 202506, "Math to Product (M2P 2025)", "https://www.m2p2025.com/M2P2025", "Valencia, Spain", "PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics (invited session IS20)", ""),
     ("4–6 Sep 2024", 202409, "CMN 2024, Congress on Numerical Methods in Engineering", "https://www.ua.pt/en/cmn", "Aveiro, Portugal", "Optimization and dehomogenization of structures with spatially varying complex inclusions", ""),
     ("3–7 Jun 2024", 202406, "ECCOMAS 2024, 9th European Congress on Computational Methods in Applied Sciences and Engineering, invited talk in MS162", "https://eccomas2024.org/", "Lisbon, Portugal", "Dehomogenization in stress minimization", ""),
     ("25–28 Sep 2023", 202309, "EUCCO 2023, 6th European Conference on Computational Optimization", "", "Heidelberg, Germany", "Dehomogenization in stress minimization problems", "[Slides](https://drive.google.com/file/d/1YMopQeLL03l-CcYNzp3JlfblErLRTk1z/view)"),
     ("20–25 Aug 2023", 202308, "ICIAM 2023, 10th International Congress on Industrial and Applied Mathematics", "https://iciam2023.org/", "Tokyo, Japan", "Dehomogenization in stress minimization problems", ""),
-    ("26–28 Jul 2023", 202307, "SIM-AM 2023, 4th International Conference on Simulation for Additive Manufacturing", "https://sim-am2023.cimne.com/", "Munich, Germany", "Additive manufacturing constraints in topology optimization through anisotropic perimeter", ""),
     ("5–9 Jun 2023", 202306, "WCSMO-15, 15th World Congress of Structural and Multidisciplinary Optimization", "", "Cork, Ireland", "Dehomogenization in stress minimization problems", "[Slides](https://drive.google.com/file/d/1VpIRr_vq6RjuC4K0wNx7w8VITxvFZNcb/view)"),
     ("30 May–1 Jun 2023", 202305, "M2P 2023, Emerging Technologies in Computational Science for Industry, Sustainability and Innovation", "", "Taormina, Italy", "Dehomogenization in topology optimization", ""),
     ("12–14 Sep 2022", 202209, "CMN 2022, Congress on Numerical Methods in Engineering", "https://congress.cimne.com/cmn2022/eng/default.asp", "Las Palmas de Gran Canaria, Spain", "Stress minimization for lattice structures", ""),
@@ -65,6 +65,7 @@ POSTERS = [
 ]
 
 ORGANIZED = [
+    ("1–3 Jul 2026", 202607, "CMN 2026, Congress on Numerical Methods in Engineering", "", "Gijón, Spain", "Thematic session TS-030: New trends in shape and topology optimization, with E. Nadal and J. Martínez-Frutos; thematic session TS027: Optimal control, with J. J. Muñoz", ""),
     ("5–9 Jul 2027", 202707, "ESMC 2027, European Solid Mechanics Conference", "", "Louvain-la-Neuve, Belgium", "Mini-symposium on shape and topology optimization, with F. Jouve (upcoming)", ""),
     ("23–25 Sep 2026", 202609, "HyperTop 2026 workshop", "https://hypertop.cimne.com/", "CIMNE, Barcelona", "Co-organizer, with A. Laurain, E. Comellas, J. Príncipe, R. Rubio and J. C. Bellido", ""),
     ("9–11 Sep 2025", 202509, "SIM-AM 2025", "https://sim-am2025.cimne.com/", "Pavia, Italy", "Invited session IS17: New applications of topology optimization in the context of additive manufacturing, with F. Auricchio and B. Bogosel", ""),
@@ -74,8 +75,8 @@ ORGANIZED = [
     ("2–4 Jun 2025", 202506, "M2P 2025", "https://www.m2p2025.com/M2P2025", "Valencia, Spain", "Session co-organizer", ""),
     ("4–6 Sep 2024", 202409, "CMN 2024", "https://www.ua.pt/en/cmn", "Aveiro, Portugal", "Session TS16: Recent advances in shape and topology optimization, with J. Martínez-Frutos", ""),
     ("2024", 202401, "Math-SOMMa Junior Meeting, CRM", "", "Barcelona, Spain", "Organizing committee", ""),
-    ("26–28 Jul 2023", 202307, "SIM-AM 2023", "https://sim-am2023.cimne.com/", "Munich, Germany", "Mini-symposium co-organizer", ""),
-    ("30 May–1 Jun 2023", 202305, "M2P 2023", "", "Taormina, Italy", "Invited session organizer", ""),
+    ("26–28 Jul 2023", 202307, "SIM-AM 2023", "https://sim-am2023.cimne.com/", "Munich, Germany", "Mini-symposium: Advanced methods and innovative technologies for the optimal design of structures and materials, with M. Giacomini, S. Perotto and N. Ferro", ""),
+    ("30 May–1 Jun 2023", 202305, "M2P 2023", "", "Taormina, Italy", "Invited session: Recent advances in shape and topology optimization, joint with F. Jouve", ""),
     ("May 2021", 202105, "SIAM MS21", "", "online", "Mini-symposium MS58: Shape, topology and material optimization, with S. Amstutz", ""),
     ("3–4 Dec 2019", 201912, "PGMO Days 2019", "", "EDF Lab Paris-Saclay, France", "Session on shape optimization", ""),
     ("1–3 Jul 2019", 201907, "CMN 2019", "", "Guimarães, Portugal", "Symposium: Recent advances in shape and topology optimization", ""),
@@ -83,6 +84,8 @@ ORGANIZED = [
 
 # (date, key, event, url, place, title, presenter)
 GROUP = [
+    ("3 Jun 2026", 202606, "Jornada CIMNE–CEAM", "", "", "", "J. A. Torres"),
+    ("26–28 Jul 2023", 202307, "SIM-AM 2023, in our mini-symposium", "https://sim-am2023.cimne.com/", "Munich, Germany", "Additive manufacturing constraints in topology optimization through anisotropic perimeter", "J. A. Torres"),
     ("18–22 Jan 2027", 202701, "VIII Congreso de Jóvenes Investigadores, RSME", "", "Zaragoza, Spain", "", "A. A. Méndez-Hernández (upcoming)"),
     ("23–25 Sep 2026", 202609, "HyperTop 2026 (poster)", "https://hypertop.cimne.com/", "CIMNE, Barcelona", "A mollified approach to the minimal compliance problem. Topology optimization with an optimal transport flavor", "A. A. Méndez-Hernández, with I. Romero"),
     ("28 May 2026", 202605, "EMMC 2026, European Mechanics of Materials Conference", "", "", "Isotropic phase-field models: linking degradation to microstructural homogenisation", "G. Villalta, with F. Otero"),
@@ -105,9 +108,9 @@ GROUP = [
 ]
 
 INDUSTRY = [
-    ("Jun 2026", 202606, "Jornada CIMNE–CEAM, joint talk with J. A. Torres", "", "", "", ""),
     ("11 Mar 2025", 202503, "Secpho, the Catalan photonics and deep-tech cluster", "", "", "Design of CubeSats with topology optimization", "[Video](https://www.youtube.com/watch?v=N3NHclIc6kE)"),
-    ("29–30 Sep 2025", 202509, "AVIC delegation visit to UPC and CIMNE", "", "Barcelona, Spain", "Design of lightweight structures", ""),
+    ("Sep 2025", 202509, "AVIC delegation visit to UPC", "", "Terrassa, Spain", "Design of lightweight structures", ""),
+    ("27 Nov 2024", 202411, "Visit of the AVIC Shenyang Aerodynamics Research Institute to CIMNE", "", "Barcelona, Spain", "Design of advanced materials and structures for aerospace and aeronautical industries", ""),
     ("24 Oct 2024", 202410, "Presentation to AVIC INTL, EETAC-UPC", "", "Castelldefels, Spain", "Design of lightweight structures", ""),
     ("27 Oct 2017", 201710, "Seminar at Altair Engineering", "https://www.altair.com.es/", "Barcelona, Spain", "New perspectives in topology optimization", ""),
 ]
