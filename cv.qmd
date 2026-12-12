@@ -5,8 +5,8 @@ title: "Curriculum vitae"
 ## Positions
 
 - **Associate Professor** (Professor Agregat, permanent), Universitat Politècnica de Catalunya, since Sep 2023. Department of Civil and Environmental Engineering (DECA), Applied Mathematics and Statistics section, Escola de Camins, since Sep 2026; previously Department of Physics, Aeronautics section (ESEIAAT).
-- **Member of [LaCàN](https://www.lacan.upc.edu/)** (Laboratori de Càlcul Numèric, UPC), since 2026.
 - **Researcher at CIMNE**, CAMMS group, since 2021; also with the CIMNE Deep Learning Team.
+- **Member of [LaCàN](https://www.lacan.upc.edu/)** (Laboratori de Càlcul Numèric, UPC), since 2026.
 - **Serra Húnter Lecturer**, UPC, Department of Physics, 2021–2023.
 - **Sponsored researcher**, Mathematical Institute, University of Oxford, with P. Farrell, 2022–2023 (Ministerio de Universidades, NextGenerationEU).
 - **Marie Skłodowska-Curie fellow**, CMAP, École Polytechnique, with G. Allaire, 2019–2021.

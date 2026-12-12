@@ -8,7 +8,7 @@ page-layout: article
 ::: {.g-col-12 .g-col-md-8}
 # Alex Ferrer {.hero-name}
 
-[Associate Professor, Universitat Politècnica de Catalunya (Escola de Camins) · [LaCàN](https://www.lacan.upc.edu/) and [CIMNE](https://www.cimne.com/) CAMMS]{.hero-role}
+[Associate Professor, Universitat Politècnica de Catalunya (Escola de Camins) · [CIMNE](https://www.cimne.com/) CAMMS and [LaCàN](https://www.lacan.upc.edu/)]{.hero-role}
 
 I use mathematics to design structures and materials that do things ordinary ones cannot: soft lattices that snap between stable shapes and change their function, microstructures with negative Poisson's ratio, lightweight parts whose geometry is computed rather than drawn. My tools are shape and topology optimization, homogenization and fast solvers, and most of them live in the open-source code [Swan](software.qmd).
 
@@ -40,7 +40,32 @@ I use mathematics to design structures and materials that do things ordinary one
 :::
 :::
 
-One printed structure, two stable shapes. We design soft lattices whose stable states, energy barriers and transition paths are chosen by optimization, and then print them to check that they really snap. [More on multistable design →](research.qmd#multistable)
+::: {.compare-grid .home-compare}
+::: {.compare}
+[Simulated]{.compare-tag}
+
+![](images/bistable/sim-hyperelastic-cell.gif){fig-alt="Hyperelastic simulation of a rotating-unit cell at large strain"}
+:::
+::: {.compare}
+[Printed]{.compare-tag .printed}
+
+```{=html}
+<video src="images/bistable/printed-rotating-lattice-stretch.mp4" autoplay muted loop playsinline preload="metadata"></video>
+```
+:::
+::: {.compare}
+[Simulated]{.compare-tag}
+
+![](images/bistable/sim-lattice-expand.gif){fig-alt="Simulated lattice of rotating units opening"}
+:::
+::: {.compare}
+[Printed]{.compare-tag .printed}
+
+![](images/bistable/printed-lattice-expand.gif){fig-alt="Printed lattice deployed by hand"}
+:::
+:::
+
+One printed structure, two stable shapes, and hyperelastic simulations that predict how soft printed lattices deform at large strain. We design soft lattices whose stable states, energy barriers and transition paths are chosen by optimization, and then print them to check that they really snap. [More on multistable design →](research.qmd#multistable)
 :::
 
 ## Research themes
