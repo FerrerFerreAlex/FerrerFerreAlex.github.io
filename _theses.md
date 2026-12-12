@@ -105,7 +105,7 @@
 
 <details><summary>2016/17 · 1 bachelor, 2 master</summary>
 <div class="thesis-grid">
-<div class="thesis"><span class="initials">DY</span><div><strong>Daniel Yago</strong><br>Application study of topological optimization techniques in the design of structural elements of the aeronautical field<br><span class="meta">Master · with Juan Carlos Cante</span></div></div>
+<div class="thesis"><img src="images/people/daniel-yago.jpg" alt="Daniel Yago" loading="lazy"><div><strong>Daniel Yago</strong><br>Application study of topological optimization techniques in the design of structural elements of the aeronautical field<br><span class="meta">Master · with Juan Carlos Cante</span></div></div>
 <div class="thesis"><img src="images/people/ferran-de.jpg" alt="Ferran de la Fuente" loading="lazy"><div><strong>Ferran de la Fuente</strong><br>Study of 3D printing in optimal design of structures and materials (second prize, best Master thesis in aeronautics)<br><span class="meta">Master · <a href="https://upcommons.upc.edu/handle/2117/188789">Thesis</a> · <a href="https://drive.google.com/file/d/1gjwJevV4ajdOmiL3wJFxNjYVk45k_Dq4/view?usp=sharing">Slides</a></span></div></div>
 <div class="thesis"><span class="initials">MP</span><div><strong>Marina Pons Daza</strong><br>Bachelor thesis<br><span class="meta">Bachelor · with Joaquín A. Hernández</span></div></div>
 </div>
