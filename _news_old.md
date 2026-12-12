@@ -96,7 +96,7 @@
 - **12 Mar 2025** · Meeting with [Antoine](https://www.antoinelaurain.com/) Laurain about [Flexion project](https://www.cimne.com/sgp/rtd/Project.aspx?id=1030) on topology for hyperelasticity.
 - **11 Mar 2025** · Giving a [talk](https://www.youtube.com/watch?v=N3NHclIc6kE) about the design of CubeSat with topology optimization at [Secpho](https://www.secpho.org/).
 - **10 Mar 2025** · Exploring CubeSat project with [Miquel Sureda](https://www.jec-world.events/) for topology optimization.
-- **3–6 Mar 2025** · At [JEC World 2025](https://www.jec-world.events/) in Paris to collect the **JEC Innovation Award** with the [FIBRE4YARDS](https://fibre4yards.eu/) consortium. What a nice recognition for the whole team!
+- **3–6 Mar 2025** · At [JEC World 2025](https://www.jec-world.events/) in Paris, where [Xavier Martínez](https://web.cimne.upc.edu/users/xmartinez/) collects the **JEC Innovation Award** for the [FIBRE4YARDS](https://fibre4yards.eu/) consortium. What a nice recognition for the whole team!
 - **1 Mar 2025** · Juan Sebastián starts his PhD in Topology Optimization for Hyperelasticity. Good luck!
 - **25 Feb 2025** · Planning meeting for [CAMMS](https://www.cimne.com/3610) workshop.
 - **17 Feb 2025** · Meeting with David Adrover from [Leitat](https://leitat.org/es/) about topology optimization and 3D printing.
