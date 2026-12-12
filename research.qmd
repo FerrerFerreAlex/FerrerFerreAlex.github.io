@@ -301,9 +301,6 @@ Overhangs need support material, so we penalize them directly in the optimizatio
 ::: {.g-col-12 .g-col-md-4}
 ![Another view.](images/am/am-render-2.jpg){group="am" loading="lazy"}
 :::
-::: {.g-col-12 .g-col-md-4}
-![Printed parts for different overhang angles.](images/am/am-printed-angles.jpg){group="am" loading="lazy"}
-:::
 :::
 
 ::: {.sims-label}
