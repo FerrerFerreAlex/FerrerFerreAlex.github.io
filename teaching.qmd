@@ -26,44 +26,44 @@ title: "Teaching"
 
 ::: {.video-card}
 {{< video https://www.youtube.com/embed/ssrCbiaKuJU title="Basics in continuous optimization, Part I" >}}
-**1.** Basics in continuous optimization, Part I · [notes](https://drive.google.com/file/d/1L0KJDkWPi2UMBKwauWvRo1yIIuRDYYNK/view)
+**1.** Basics in continuous optimization, Part I · [notes](files/notes/ML-01-continuous-optimization-I.pdf)
 :::
 
 ::: {.video-card}
 {{< video https://www.youtube.com/embed/GNkfw74mxs0 title="Basics in continuous optimization, Part II" >}}
-**3.** Basics in continuous optimization, Part II · [notes](https://drive.google.com/file/d/1KlP0PSK3v0_SsNN69vqiuifxOAhzgoNV/view)
+**3.** Basics in continuous optimization, Part II · [notes](files/notes/ML-03-continuous-optimization-II.pdf)
 :::
 
 ::: {.video-card}
 {{< video https://www.youtube.com/embed/ScazFBZ9v48 title="Supervised Learning, Part I" >}}
-**4.** Supervised Learning, Part I · [notes](https://drive.google.com/file/d/1zJ1IxcEdhgceatM9tDYsFWrpFDqXe3q-/view)
+**4.** Supervised Learning, Part I · [notes](files/notes/ML-04-supervised-learning-I.pdf)
 :::
 
 ::: {.video-card}
 {{< video https://www.youtube.com/embed/WLxJLF0PLCk title="Optimization in Computational Engineering" >}}
-**5.** Optimization in Computational Engineering · [notes](https://drive.google.com/file/d/11Mos0r-fjKfgP5c1fdWulLokaApPvNGp/view)
+**5.** Optimization in Computational Engineering · [notes](files/notes/ML-05-optimization-computational-engineering.pdf)
 :::
 
 ::: {.video-card}
 {{< video https://www.youtube.com/embed/DsSGEmHjrD0 title="Supervised Learning, Part II" >}}
-**6.** Supervised Learning, Part II · [notes](https://drive.google.com/file/d/1UlmTaZziwN4Sh5P5gBxklwNljSljXHw0/view)
+**6.** Supervised Learning, Part II · [notes](files/notes/ML-06-supervised-learning-II.pdf)
 :::
 
 ::: {.video-card}
 {{< video https://www.youtube.com/embed/Kt-72Tdfsiw title="Statistical Learning" >}}
-**7.** Statistical Learning · [notes](https://drive.google.com/file/d/1RG7jFC8OgCVvtyuE2ZmGxZglv9kTlJik/view)
+**7.** Statistical Learning · [notes](files/notes/ML-07-statistical-learning.pdf)
 :::
 
 ::: {.video-card}
 {{< video https://www.youtube.com/embed/PDAPeRW1rDg title="Unsupervised Learning" >}}
-**8.** Unsupervised Learning · [notes](https://drive.google.com/file/d/1K0--58kMdVm26-qNdc6RQsccEqckZNRo/view)
+**8.** Unsupervised Learning · [notes](files/notes/ML-08-unsupervised-learning.pdf)
 :::
 
 :::
 
-Lecture 2, *Applications in Machine Learning*: [notes](https://drive.google.com/file/d/1oBWZCdeCrBcYBB9Zg0q8gHewpahJSgeG/view).
+Lecture 2, *Applications in Machine Learning*: [notes](files/notes/ML-02-applications-machine-learning.pdf).
 
-**Lessons in Topology Optimization.** Graduate course, UPC, 2022 ([notes](https://drive.google.com/file/d/1lfcB022B3HezZT5AgtwABnV5ix3SIQFW/view)).
+**Lessons in Topology Optimization.** Graduate course, UPC, 2022 ([notes](files/notes/TO-introduction-topology-optimization.pdf)).
 
 ::: {.video-grid}
 
