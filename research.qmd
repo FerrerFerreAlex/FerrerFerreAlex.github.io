@@ -140,7 +140,7 @@ Optimizing a structure at the scale of its microstructure is computationally out
 
 ![Dehomogenization in three steps: an optimized homogenized design, the orientation field of its microstructure, and the reconstructed high-resolution lattice.](images/multiscale/dehomog-steps.png){group="multiscale" loading="lazy" width="80%" fig-align="center"}
 
-![Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).](images/multiscale/dehomog-cantilever.png){group="multiscale" loading="lazy" width="55%" fig-align="center"}
+![Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).](images/multiscale/dehomog-cantilever.png){group="multiscale" loading="lazy" width="40%" fig-align="center"}
 
 ### Stress-minimizing lattices
 
@@ -149,19 +149,19 @@ Minimizing the maximum stress, rather than compliance, asks the microstructure t
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-6}
 ```{=html}
-<video src="images/stress/stress-cantilever-superellipse-stressnorm.mp4" autoplay muted loop playsinline preload="metadata" style="width:100%;border-radius:6px"></video>
+<video src="images/stress/stress-cantilever-superellipse-stressnorm.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
 ```
 [Stress-norm minimization of a cantilever with super-ellipse microstructures.]{.meta}
 :::
 ::: {.g-col-12 .g-col-md-6}
 ```{=html}
-<video src="images/stress/stress-arch-superellipse-stressnorm.mp4" autoplay muted loop playsinline preload="metadata" style="width:100%;border-radius:6px"></video>
+<video src="images/stress/stress-arch-superellipse-stressnorm.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
 ```
 [The same for an arch, with G. Allaire.]{.meta}
 :::
 :::
 
-::: {.grid}
+::: {.grid .tile-square}
 ::: {.g-col-6 .g-col-md-3}
 ![Stress around a circular hole.](images/stress/hole-circle.jpg){group="stress"}
 :::
@@ -176,7 +176,7 @@ Minimizing the maximum stress, rather than compliance, asks the microstructure t
 :::
 :::
 
-::: {.grid}
+::: {.grid .tile-43}
 ::: {.g-col-12 .g-col-md-6}
 ![The dehomogenized lattice, 3D-printed.](images/stress/printed-dehomog-lattice-bed.jpg){group="stress"}
 :::
