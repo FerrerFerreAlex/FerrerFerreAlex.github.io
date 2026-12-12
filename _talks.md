@@ -5,7 +5,7 @@
 - **24–25 Mar 2025** · [New Frontiers in Homogenization and Fractional Calculus, CRM](https://www.crm.cat/school-on-new-frontiers-in-homogenization-and-fractional-calculus/), Barcelona, Spain. *Dehomogenization in stress minimization problems*.
 - **30–31 Jan 2025** · [1st GIMC–SEMNI joint workshop](https://gimc.semni.org/), Barcelona, Spain. *Dehomogenization of structures with spatially varying complex inclusions*.
 - **4–6 Sep 2024** · [CMN 2024, Congress on Numerical Methods in Engineering](https://www.ua.pt/en/cmn), Aveiro, Portugal. *Optimization and dehomogenization of structures with spatially varying complex inclusions*.
-- **3–7 Jun 2024** · [ECCOMAS 2024, 9th European Congress on Computational Methods in Applied Sciences and Engineering](https://eccomas2024.org/), Lisbon, Portugal. *Dehomogenization in stress minimization*.
+- **3–7 Jun 2024** · [ECCOMAS 2024, 9th European Congress on Computational Methods in Applied Sciences and Engineering, invited talk in MS162](https://eccomas2024.org/), Lisbon, Portugal. *Dehomogenization in stress minimization*.
 - **6–8 Mar 2024** · [A 3 × 60 tour of optimal design](https://membres-ljk.imag.fr/Charles.Dapogny/180.html), Autrans, France. *Dehomogenization in stress minimization problems*.
 - **25–28 Sep 2023** · EUCCO 2023, 6th European Conference on Computational Optimization, Heidelberg, Germany. *Dehomogenization in stress minimization problems*. [Slides](https://drive.google.com/file/d/1YMopQeLL03l-CcYNzp3JlfblErLRTk1z/view)
 - **20–25 Aug 2023** · [ICIAM 2023, 10th International Congress on Industrial and Applied Mathematics](https://iciam2023.org/), Tokyo, Japan. *Dehomogenization in stress minimization problems*.
@@ -33,7 +33,8 @@
 - **4 Dec 2018** · Seminar, Centre de Mathématiques Appliquées (CMAP), École Polytechnique, Palaiseau, France. *A consistent relaxation of optimal design problems for coupling shape and topological derivatives: numerical aspects*.
 - **17 Nov 2017** · Applied Mathematics seminar, ETSI, Universidad de Castilla-La Mancha, Ciudad Real, Spain. *SIMP-ALL: a generalized SIMP method based on topological and shape derivatives*.
 - **18 Oct 2017** · Seminar, UPC, Castelldefels, Spain. *Multi-scale topological design of structural materials: an integrated approach*.
-- **Jul 2017** · CMN 2017, Congress on Numerical Methods in Engineering, Valencia, Spain. *Computational design of structures and materials: from micro- to macro-scale*.
+- **3–5 Jul 2017** · CMN 2017, Congress on Numerical Methods in Engineering, Valencia, Spain. *Computational design of structures and materials: from micro-scale to macro-scale*.
+- **4 Jul 2017** · CMN 2017, Congress on Numerical Methods in Engineering, Valencia, Spain.
 - **1 Jun 2017** · Seminar, Faculdade de Ciências, Universidade de Lisboa, Lisbon, Portugal. *Topological derivative for two-scale topology optimization*.
 - **8–9 Jun 2017** · JOFA 2017, Journées Optimisation de Formes et Applications, Limoges, France. *A consistent relaxation of optimal design problems for coupling shape and topological derivatives*.
 - **5–9 Jun 2017** · WCSMO-12, 12th World Congress of Structural and Multidisciplinary Optimization, Braunschweig, Germany. *A generalized SIMP method based on topological and shape derivatives*.

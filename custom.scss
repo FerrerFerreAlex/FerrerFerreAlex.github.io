@@ -245,3 +245,8 @@ video.media-fixed { width: 100%; aspect-ratio: 16/10; object-fit: contain; backg
 /* join-us cards */
 .join-card p:last-child { margin-bottom: 0; }
 .join-card { margin-bottom: 1rem; }
+
+/* 4-item video rows: four across on desktop, two on tablets, one on phones */
+.research-page .video-grid:has(> :nth-child(4):last-child) { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 991px) { .research-page .video-grid:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 575px) { .research-page .video-grid:has(> :nth-child(4):last-child) { grid-template-columns: 1fr; } }

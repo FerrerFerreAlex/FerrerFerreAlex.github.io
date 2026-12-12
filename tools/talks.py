@@ -31,7 +31,7 @@ CONFERENCE = [
     ("9–11 Sep 2025", 202509, "SIM-AM 2025, 5th International Conference on Simulation for Additive Manufacturing", "https://sim-am2025.cimne.com/", "Pavia, Italy", "Dehomogenization in stress minimization problems", ""),
     ("2–4 Jun 2025", 202506, "Math to Product (M2P 2025)", "https://www.m2p2025.com/M2P2025", "Valencia, Spain", "PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics", ""),
     ("4–6 Sep 2024", 202409, "CMN 2024, Congress on Numerical Methods in Engineering", "https://www.ua.pt/en/cmn", "Aveiro, Portugal", "Optimization and dehomogenization of structures with spatially varying complex inclusions", ""),
-    ("3–7 Jun 2024", 202406, "ECCOMAS 2024, 9th European Congress on Computational Methods in Applied Sciences and Engineering", "https://eccomas2024.org/", "Lisbon, Portugal", "Dehomogenization in stress minimization", ""),
+    ("3–7 Jun 2024", 202406, "ECCOMAS 2024, 9th European Congress on Computational Methods in Applied Sciences and Engineering, invited talk in MS162", "https://eccomas2024.org/", "Lisbon, Portugal", "Dehomogenization in stress minimization", ""),
     ("25–28 Sep 2023", 202309, "EUCCO 2023, 6th European Conference on Computational Optimization", "", "Heidelberg, Germany", "Dehomogenization in stress minimization problems", "[Slides](https://drive.google.com/file/d/1YMopQeLL03l-CcYNzp3JlfblErLRTk1z/view)"),
     ("20–25 Aug 2023", 202308, "ICIAM 2023, 10th International Congress on Industrial and Applied Mathematics", "https://iciam2023.org/", "Tokyo, Japan", "Dehomogenization in stress minimization problems", ""),
     ("26–28 Jul 2023", 202307, "SIM-AM 2023, 4th International Conference on Simulation for Additive Manufacturing", "https://sim-am2023.cimne.com/", "Munich, Germany", "Additive manufacturing constraints in topology optimization through anisotropic perimeter", ""),
@@ -45,7 +45,7 @@ CONFERENCE = [
     ("Jan 2020", 202001, "Vercors 2020, workshop on shape and topology optimization", "", "Vercors, France", "Stress minimization for lattice structures (with P. Geoffroy-Donders and G. Allaire)", ""),
     ("1–3 Sep 2019", 201909, "SIM-AM 2019, 2nd International Conference on Simulation for Additive Manufacturing", "", "Pavia, Italy", "Stress minimization for lattice structures", ""),
     ("3 Jul 2019", 201907, "CMN 2019, Congress on Numerical Methods in Engineering", "", "Guimarães, Portugal", "SIMP-ALL: a generalized SIMP method based on the topological derivative concept", ""),
-    ("Jul 2017", 201707, "CMN 2017, Congress on Numerical Methods in Engineering", "", "Valencia, Spain", "Computational design of structures and materials: from micro- to macro-scale", ""),
+    ("3–5 Jul 2017", 201707, "CMN 2017, Congress on Numerical Methods in Engineering", "", "Valencia, Spain", "Computational design of structures and materials: from micro-scale to macro-scale", ""),
     ("8–9 Jun 2017", 201706, "JOFA 2017, Journées Optimisation de Formes et Applications", "", "Limoges, France", "A consistent relaxation of optimal design problems for coupling shape and topological derivatives", ""),
     ("5–9 Jun 2017", 201706, "WCSMO-12, 12th World Congress of Structural and Multidisciplinary Optimization", "", "Braunschweig, Germany", "A generalized SIMP method based on topological and shape derivatives", ""),
     ("5–10 Jun 2016", 201606, "ECCOMAS 2016, 7th European Congress on Computational Methods in Applied Sciences and Engineering", "", "Crete, Greece", "Numerical tools for multi-scale material design and structural topology optimization", ""),
@@ -61,6 +61,7 @@ POSTERS = [
     ("8–10 Dec 2021", 202112, "Rencontre en Calcul des Variations (GDR CALVA)", "", "Nancy, France", "Stress minimization for lattice structures", ""),
     ("Oct 2019", 201910, "New trends in PDE-constrained optimization, RICAM Special Semester", "", "Linz, Austria", "Stress minimization for lattice structures (with G. Allaire)", ""),
     ("Oct 2019", 201910, "JOFA 2019, Journées Optimisation de Formes et Applications", "", "Paris, France", "Stress minimization for lattice structures (with G. Allaire)", ""),
+    ("4 Jul 2017", 201707, "CMN 2017, Congress on Numerical Methods in Engineering", "", "Valencia, Spain", "", ""),
 ]
 
 ORGANIZED = [
