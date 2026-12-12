@@ -225,6 +225,43 @@ Topology optimization lets the layout of material emerge from the physics, but r
 :::
 :::
 
+### Controlling length scale with the perimeter
+
+The same 3D cantilever optimized for compliance alone, and with total or relative perimeter penalization: the perimeter removes thin members and controls the length scale of the design ([Total perimeter approximation](https://doi.org/10.1051/cocv/2022005), [Length and overhang control](https://doi.org/10.1002/nme.7662)).
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<video src="images/sims/topopt/perimeter-compliance.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
+```
+[Compliance only.]{.meta}
+:::
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<video src="images/sims/topopt/perimeter-total.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
+```
+[With total perimeter.]{.meta}
+:::
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<video src="images/sims/topopt/perimeter-relative.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
+```
+[With relative perimeter.]{.meta}
+:::
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<video src="images/sims/topopt/perimeter-cantileverflat.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
+```
+[Thin-plate cantilever with perimeter.]{.meta}
+:::
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<video src="images/sims/topopt/shapeopt-moving-mesh.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
+```
+[Shape optimization with a moving body-fitted mesh.]{.meta}
+:::
+:::
+
 ::: {.sims-label}
 Simulations and prototypes (click to enlarge)
 :::
