@@ -78,20 +78,20 @@ The same rotating cells printed in flexible TPU and stretched by hand.
 :::
 :::
 
-![Why the material model matters: the same cell stretched with linear elasticity (left) and with a hyperelastic model (right). From the Master thesis of Ton Creus (2024, with E. Comellas).](images/bistable/linear-vs-hyperelastic.png){group="compare" loading="lazy"}
+![Why the material model matters: the same cell stretched with linear elasticity (left) and with a hyperelastic model (right). From the Master thesis of Ton Creus (2024, with E. Comellas).](images/bistable/linear-vs-hyperelastic.png){group="compare" loading="lazy" width="75%" fig-align="center"}
 
 ### Choosing the energy barrier
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-6}
-![Before: two stable states $u_1$, $u_3$ separated by a high barrier at $u_2$.](images/bistable/landscape_before.png){group="energy"}
+![Before: two stable states $u_1$, $u_3$ separated by a high barrier at $u_2$.](images/bistable/landscape_before.png){group="energy" width="80%" fig-align="center"}
 :::
 ::: {.g-col-12 .g-col-md-6}
-![After shape optimization: the energy jump between the states is prescribed.](images/bistable/landscape_after.png){group="energy"}
+![After shape optimization: the energy jump between the states is prescribed.](images/bistable/landscape_after.png){group="energy" width="80%" fig-align="center"}
 :::
 :::
 
-![Initial and optimized 3D geometry with its three equilibrium branches (Hadj Slimane, Farrell, Paganini, Ferrer, [arXiv:2609.12816](https://arxiv.org/abs/2609.12816)).](images/bistable/energyjump-3d-initial-vs-opt.png){group="energy" loading="lazy"}
+![Initial and optimized 3D geometry with its three equilibrium branches (Hadj Slimane, Farrell, Paganini, Ferrer, [arXiv:2609.12816](https://arxiv.org/abs/2609.12816)).](images/bistable/energyjump-3d-initial-vs-opt.png){group="energy" loading="lazy" width="70%" fig-align="center"}
 
 ::: {.sims-label}
 Simulations and prototypes (click to enlarge)
@@ -138,9 +138,9 @@ Optimizing a structure at the scale of its microstructure is computationally out
 :::
 :::
 
-![Dehomogenization in three steps: an optimized homogenized design, the orientation field of its microstructure, and the reconstructed high-resolution lattice.](images/multiscale/dehomog-steps.png){group="multiscale" loading="lazy"}
+![Dehomogenization in three steps: an optimized homogenized design, the orientation field of its microstructure, and the reconstructed high-resolution lattice.](images/multiscale/dehomog-steps.png){group="multiscale" loading="lazy" width="80%" fig-align="center"}
 
-![Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).](images/multiscale/dehomog-cantilever.png){group="multiscale" loading="lazy"}
+![Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).](images/multiscale/dehomog-cantilever.png){group="multiscale" loading="lazy" width="55%" fig-align="center"}
 
 ::: {.sims-label}
 Simulations and prototypes (click to enlarge)

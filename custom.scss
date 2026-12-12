@@ -144,3 +144,11 @@ details summary { cursor: pointer; font-family: $font-family-sans-serif; font-we
 .paris-strip figcaption { font-size: .78rem; }
 @media (max-width: 640px) { .paris-strip { grid-template-columns: 1fr; } }
 .home-compare { margin-top: .8rem; }
+
+/* research layout polish */
+.compare-grid { display: flex !important; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+.compare-grid > .compare { flex: 0 0 calc(25% - .75rem); }
+@media (max-width: 900px) { .compare-grid > .compare { flex: 0 0 calc(50% - .5rem); } }
+.quarto-figure-center > figure > p { text-align: center; }
+.quarto-figure figcaption { font-size: .85rem; }
+.sim-grid { grid-template-columns: repeat(auto-fill, minmax(135px, 1fr)); }
