@@ -63,7 +63,22 @@ The same 3D-printed lattice rests in either configuration with no external force
 
 ![The printed lattice, deployed by hand into its expanded stable state.](images/bistable/printed-lattice-expand.gif){group="compare" loading="lazy"}
 :::
+::: {.compare}
+[Simulated]{.compare-tag}
+
+![Large-strain hyperelastic simulation of a single rotating cell.](images/bistable/sim-hyperelastic-cell.gif){group="compare" loading="lazy"}
 :::
+::: {.compare}
+[Printed]{.compare-tag .printed}
+
+```{=html}
+<video src="images/bistable/printed-rotating-lattice-stretch.mp4" autoplay muted loop playsinline preload="metadata"></video>
+```
+The same rotating cells printed in flexible TPU and stretched by hand.
+:::
+:::
+
+![Why the material model matters: the same cell stretched with linear elasticity (left) and with a hyperelastic model (right). From the Master thesis of Ton Creus (2024, with E. Comellas).](images/bistable/linear-vs-hyperelastic.png){group="compare" loading="lazy"}
 
 ### Choosing the energy barrier
 
@@ -122,6 +137,10 @@ Optimizing a structure at the scale of its microstructure is computationally out
 ![Dehomogenized structure with spatially varying inclusions.](images/research/dehomogenization.jpg){loading="lazy"}
 :::
 :::
+
+![Dehomogenization in three steps: an optimized homogenized design, the orientation field of its microstructure, and the reconstructed high-resolution lattice.](images/multiscale/dehomog-steps.png){group="multiscale" loading="lazy"}
+
+![Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).](images/multiscale/dehomog-cantilever.png){group="multiscale" loading="lazy"}
 
 ::: {.sims-label}
 Simulations and prototypes (click to enlarge)

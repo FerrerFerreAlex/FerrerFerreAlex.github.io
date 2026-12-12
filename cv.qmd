@@ -15,6 +15,16 @@ title: "Curriculum vitae"
 - **Adjunct lecturer** (Profesor Associat), UPC, 2015–2018.
 - **Predoctoral researcher**, CIMNE, FPI fellow, 2011–2017.
 
+::: {.paris-strip}
+![The MMOF group at CMAP, École Polytechnique.](images/paris/mmof-group-cmap.jpg){group="paris"}
+
+![Grégoire Allaire and Samuel Amstutz at the blackboard.](images/paris/allaire-amstutz-blackboard.jpg){group="paris"}
+
+![The SOFIA metal additive manufacturing consortium.](images/paris/sofia-project-group.jpg){group="paris"}
+:::
+
+The Marie Curie years in Paris (2018–2021), with the MMOF group of Grégoire Allaire at CMAP and the SOFIA consortium: homogenization, optimal transport, convex optimization and a lot of French.
+
 ## Education
 
 - **PhD in Computational Mechanics**, UPC, 2017, cum laude, European Doctorate. Multiscale topology optimization, supervised by J. Oliver and J. C. Cante ([thesis](https://futur.upc.edu/21128683)). Research stay with S. Amstutz, Université d'Avignon, 2016.
@@ -49,7 +59,8 @@ title: "Curriculum vitae"
 - Marie Skłodowska-Curie Individual Fellowship, 2019; Hadamard fellowship, 2018 (declined); TecnioSpring COFUND fellowship, 2018; FPI fellowship, 2012.
 - SIMP-ALL among the top-10 most downloaded papers of IJNME, 2018 and 2020.
 - JEC Innovation Award 2024 to the FIBRE4YARDS consortium.
-- Supervisor of the second-prize best Master's thesis in aeronautics (COIAE), 2018.
+- Supervisor of the second-prize best Master's thesis in aeronautics (COIAE), 2018 ([press](https://actualidadaeroespacial.com/25323-2/)).
+- Supervisor of a Ministry of Universities research-initiation project (MATNESS, Y. Akhazzan), 2022, and of a Terrassa City Council research fellowship (A. Sorribas), 2022.
 - Nominated by the Physics Department for the UPC teaching innovation award, 2017.
 
 ## Selected invited talks
@@ -60,7 +71,10 @@ title: "Curriculum vitae"
 - New Frontiers in Homogenization and the Fractional Laplacian, CRM, Barcelona, 2025.
 - *Structural optimization: past and recent advances.* TU Wien, JKU Linz and Oxford PDE group, 2023.
 - *Dehomogenization: a new technique for multiscale topology optimization.* Numerical Analysis Group, Oxford, 2023; Coffee Seminar, The Queen's College, Oxford, 2023.
-- ICIAM, Tokyo, 2023; A 3 × 60 tour of optimal design, Autrans, 2024; Math to Product, Valencia, 2025.
+- *Dehomogenization in topology optimization.* ICIAM, Tokyo, 2023.
+- *Dehomogenization in stress minimization problems.* WCSMO-15, Cork, 2023; EUCCO, Heidelberg, 2023; ECCOMAS, Lisbon, 2024; A 3 × 60 tour of optimal design, Autrans, 2024.
+- *PDE-constrained optimization using homogenization for topology optimization and phase-field fracture.* Math to Product, Valencia, 2025.
+- *Stress minimization for lattice structures.* SIM-AM, Pavia, 2019; WCCM-ECCOMAS 2020; COMPLAS 2021; ECCOMAS 2022.
 - MS122, WCCM-ECCOMAS 2020 (online, 2021).
 - ANR-SHAPO Shape Optimization days, Grenoble, 2018; CMAP seminar, École Polytechnique, 2018; SOFIA academic workshop, 2018.
 - Seminars at Universidad de Castilla-La Mancha (2017), Universidade de Lisboa (2017) and Université d'Avignon (2016).

@@ -136,3 +136,10 @@ details summary { cursor: pointer; font-family: $font-family-sans-serif; font-we
 .compare-grid { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 900px) { .compare-grid { grid-template-columns: repeat(2, 1fr); } }
 .compare img { object-fit: contain; background: #fff; border: 1px solid #eee; }
+.compare video { width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 6px; background: #000; display: block; margin-bottom: .3rem; }
+.compare > p { font-size: .8rem; color: #666; font-family: $font-family-sans-serif; }
+.paris-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; margin: .8rem 0 1.2rem; }
+.paris-strip img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 4px; }
+.paris-strip figure { margin: 0; }
+.paris-strip figcaption { font-size: .78rem; }
+@media (max-width: 640px) { .paris-strip { grid-template-columns: 1fr; } }
