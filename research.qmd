@@ -1,12 +1,26 @@
 ---
 title: "Research"
 toc: true
+body-classes: research-page
 toc-location: right
 toc-depth: 3
 toc-title: "On this page"
 ---
 
 I work on the mathematical and computational design of structures and materials. The common thread is a question: given a physical law and a target behaviour, what is the best geometry, and how far can geometry alone take us? Answering it requires sensitivities (shape and topological derivatives), multiscale models (homogenization and its inverse, dehomogenization) and solvers fast enough to run inside an optimization loop.
+
+```{=html}
+<nav class="theme-nav">
+<div><span>Materials that switch, adapt and break</span><a href="#multistable">Multistable metamaterials</a><a href="#materials">Architected materials</a><a href="#fracture">Fracture and damage</a></div>
+<div><span>Optimal shapes</span><a href="#topopt">Shape and topology optimization</a><a href="#buckling">Buckling and stability</a><a href="#optimal-transport">Optimal transport and gradient flows</a></div>
+<div><span>Across scales, and fast</span><a href="#multiscale">Multiscale design</a><a href="#rom">Reduced-order models and fast solvers</a><a href="#machine-learning">Machine learning for computational mechanics</a></div>
+<div><span>Beyond structures</span><a href="#trajectories">Optimal control of flight trajectories</a></div>
+</nav>
+```
+
+::: {.theme-group}
+Materials that switch, adapt and break
+:::
 
 ## Multistable metamaterials {#multistable}
 
@@ -44,7 +58,7 @@ Soft architected materials can hold several stable configurations and switch bet
 
 The same 3D-printed lattice rests in either configuration with no external force: every curved ligament has snapped through to its second equilibrium. Which states exist, how much energy separates them and how the structure travels from one to the other are all decided by the geometry, and that geometry is what we optimize.
 
-![Energy and reaction force of the simulated 3×3 lattice under imposed compression: shaded bands have negative stiffness, filled dots are stable states with zero force (two rows and all rows snapped), hollow dots are unstable.](images/bistable/sim-curved-beam-curves.png){group="states" width="85%" fig-align="center"}
+![Energy and reaction force of the simulated 3×3 lattice under imposed compression: shaded bands have negative stiffness, filled dots are stable states with zero force (two rows and all rows snapped), hollow dots are unstable.](images/bistable/sim-curved-beam-curves.png){group="states"}
 
 ### From simulation to print
 
@@ -87,26 +101,21 @@ A printed lattice of rotating cells, compressed by hand.
 :::
 :::
 
-![Why the material model matters: the same cell stretched with linear elasticity (left) and with a hyperelastic model (right). From the Master thesis of Ton Creus (2024, with E. Comellas).](images/bistable/linear-vs-hyperelastic.png){group="compare" loading="lazy" width="75%" fig-align="center"}
+![Why the material model matters: the same cell stretched with linear elasticity (left) and with a hyperelastic model (right). From the Master thesis of Ton Creus (2024, with E. Comellas).](images/bistable/linear-vs-hyperelastic.png){group="compare" loading="lazy"}
 
 ### Choosing the energy barrier
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-6}
-![Before: two stable states $u_1$, $u_3$ separated by a high barrier at $u_2$.](images/bistable/landscape_before.png){group="energy" width="80%" fig-align="center"}
+![Before: two stable states $u_1$, $u_3$ separated by a high barrier at $u_2$.](images/bistable/landscape_before.png){group="energy"}
 :::
 ::: {.g-col-12 .g-col-md-6}
-![After shape optimization: the energy jump between the states is prescribed.](images/bistable/landscape_after.png){group="energy" width="80%" fig-align="center"}
+![After shape optimization: the energy jump between the states is prescribed.](images/bistable/landscape_after.png){group="energy"}
 :::
 :::
 
-![Initial and optimized 3D geometry with its three equilibrium branches (Hadj Slimane, Farrell, Paganini, Ferrer, [arXiv:2609.12816](https://arxiv.org/abs/2609.12816)).](images/bistable/energyjump-3d-initial-vs-opt.png){group="energy" loading="lazy" width="70%" fig-align="center"}
+![Initial and optimized 3D geometry with its three equilibrium branches (Hadj Slimane, Farrell, Paganini, Ferrer, [arXiv:2609.12816](https://arxiv.org/abs/2609.12816)).](images/bistable/energyjump-3d-initial-vs-opt.png){group="energy" loading="lazy"}
 
-::: {.sims-label}
-Simulations and prototypes (click to enlarge)
-:::
-
-{{< include _sims_multistable.md >}}
 
 {{< include _sims_multistable_lab.md >}}
 
@@ -160,146 +169,6 @@ Simulations and prototypes (click to enlarge)
 
 {{< include _stl_materials.md >}}
 
-## Multiscale design {#multiscale}
-
-::: {.grid}
-::: {.g-col-12 .g-col-md-7}
-Optimizing a structure at the scale of its microstructure is computationally out of reach. Homogenization lets us optimize on a coarse scale; dehomogenization then reconstructs a high-resolution lattice with spatially varying cells, by composing level sets with conformal maps. The open questions are how much performance is lost between the homogenized optimum and a printable lattice, and how to handle stress, which homogenization averages away.
-
-**Key papers.** [Stress minimization for lattice structures](https://doi.org/10.1098/rsta.2020.0109) (with Allaire and Geoffroy-Donders) · [Two-scale topology optimization in computational material design](https://doi.org/10.1002/nme.5742).
-:::
-::: {.g-col-12 .g-col-md-5}
-![Dehomogenized structure with spatially varying inclusions.](images/research/dehomogenization.jpg){loading="lazy"}
-:::
-:::
-
-![Dehomogenization in three steps: an optimized homogenized design, the orientation field of its microstructure, and the reconstructed high-resolution lattice.](images/multiscale/dehomog-steps.png){group="multiscale" loading="lazy" width="80%" fig-align="center"}
-
-![Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).](images/multiscale/dehomog-cantilever.png){group="multiscale" loading="lazy" width="40%" fig-align="center"}
-
-### Stress-minimizing lattices
-
-Minimizing the maximum stress, rather than compliance, asks the microstructure to avoid stress concentrations. Super-ellipse holes with optimized shape and orientation do this far better than circles, and dehomogenization turns the optimal fields into printable lattices (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).
-
-::: {.grid}
-::: {.g-col-12 .g-col-md-6}
-```{=html}
-<video src="images/stress/stress-cantilever-superellipse-stressnorm.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
-```
-[Stress-norm minimization of a cantilever with super-ellipse microstructures.]{.meta}
-:::
-::: {.g-col-12 .g-col-md-6}
-```{=html}
-<video src="images/stress/stress-arch-superellipse-stressnorm.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
-```
-[The same for an arch, with G. Allaire.]{.meta}
-:::
-:::
-
-::: {.grid .tile-square}
-::: {.g-col-6 .g-col-md-3}
-![Stress around a circular hole.](images/stress/hole-circle.jpg){group="stress"}
-:::
-::: {.g-col-6 .g-col-md-3}
-![Stress around an optimal super-ellipse hole.](images/stress/hole-superellipse.jpg){group="stress"}
-:::
-::: {.g-col-6 .g-col-md-3}
-![Dehomogenized L-bracket.](images/stress/dehomog-lshape.png){group="stress"}
-:::
-::: {.g-col-6 .g-col-md-3}
-![Dehomogenized cantilever lattice.](images/stress/dehomog-cantilever-lattice.png){group="stress"}
-:::
-:::
-
-::: {.grid .tile-43}
-::: {.g-col-12 .g-col-md-6}
-![The dehomogenized lattice, 3D-printed.](images/stress/printed-dehomog-lattice-bed.jpg){group="stress"}
-:::
-::: {.g-col-12 .g-col-md-6}
-![The printed lattice in hand.](images/stress/printed-dehomog-lattice-hand.jpg){group="stress"}
-:::
-:::
-
-::: {.sims-label}
-Simulations and prototypes (click to enlarge)
-:::
-
-{{< include _sims_multiscale.md >}}
-
-{{< include _sims_multiscale_lab.md >}}
-
-
-{{< include _stl_multiscale.md >}}
-
-## Reduced-order models and fast solvers {#rom}
-
-Every design iteration solves the mechanical problem again, so solver cost decides what can be designed: lattices with thousands of cells, or structures that snap through, stay out of reach when each solve takes minutes. How much of the fine-scale physics must actually be resolved? The Empirical Interscale Finite Element Method (EIFEM) answers with a reduced coarse scale: each cell is trained once, offline, and its dominant deformation modes become a coarse element. As a model, it replaces a beam of 160,000 finite elements by 200 (bROM, extended to shells) and follows the snap-through of a hyperelastic chain in 7 seconds instead of 95 minutes. As a coarse space inside conjugate gradients, it lowers the condition number of a lattice from 2.2·10⁶ to 8.75 and keeps the iteration count between 62 and 68 as the lattice grows from 100,000 to 390,000 unknowns, where ILU-preconditioned CG needs thousands. Inside the optimizer, EIFEM operators design 340,000-unknown lattices in seconds (PhD thesis of R. Rubio, with J. A. Hernández).
-
-**Key papers.** [bROM: beam theory through model order reduction](https://www.sciencedirect.com/science/article/pii/S0045794924000555) · [Beam-like ROM element](https://www.sciencedirect.com/science/article/pii/S0045794924001950) · [Shell-like ROM element for layered structures](https://www.sciencedirect.com/science/article/pii/S0045782526000046) · [Empirical cubature](https://www.sciencedirect.com/science/article/pii/S004578251631355X) · [EIFEM preconditioners](https://www.sciencedirect.com/science/article/abs/pii/S0045782525005298) · [EIFEM in structural optimization](https://arxiv.org/abs/2609.20053).
-
-::: {.grid}
-::: {.g-col-12 .g-col-md-6}
-![Solving an auxetic lattice: plain conjugate gradients need 17,535 iterations, ILU(0) 3,748, the EIFEM coarse space 62 (R. Rubio).](images/rom/rom-eifem-convergence-lattice.jpg){group="rom" loading="lazy"}
-:::
-::: {.g-col-12 .g-col-md-6}
-![With the EIFEM coarse space the iteration count stays nearly constant as the lattice grows, while ILU(0) climbs past 7,000; algebraic multigrid is comparable (R. Rubio).](images/rom/rom-eifem-scalability.jpg){group="rom" loading="lazy"}
-:::
-:::
-
-![The same cantilever designed with standard topology optimization (19,600 unknowns, 2 minutes) and on the EIFEM coarse scale with three lattice cells (340,000 unknowns, 4.5 to 13 seconds after an offline training) (R. Rubio).](images/rom/rom-opt-cantilever-timing.jpg){group="rom" loading="lazy" width="85%" fig-align="center"}
-
-::: {.video-grid}
-::: {.video-card}
-```{=html}
-<video class="media-fixed" src="images/rom/rom-hyperelastic-chain-eifem.mp4" poster="images/rom/rom-hyperelastic-chain-eifem.jpg" autoplay muted loop playsinline preload="metadata"></video>
-```
-A hyperelastic chain snaps through cell by cell: 10 EIFEM elements match a 10,000-element FE model in 7 seconds instead of 95 minutes (R. Rubio).
-:::
-::: {.video-card}
-```{=html}
-<video class="media-fixed" src="images/rom/rom-opt-cantilever-evolution.mp4" poster="images/rom/rom-opt-cantilever-evolution.jpg" autoplay muted loop playsinline preload="metadata"></video>
-```
-Topology optimization on the EIFEM coarse scale: the optimizer tunes the density of each X-braced lattice cell (R. Rubio).
-:::
-::: {.video-card}
-```{=html}
-<video class="media-fixed" src="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.mp4" poster="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.jpg" autoplay muted loop playsinline preload="metadata"></video>
-```
-Auxetic lattice solved by conjugate gradients preconditioned with EIFEM (R. Rubio).
-:::
-:::
-
-::: {.grid .tile-43}
-::: {.g-col-6 .g-col-md-4}
-![How the coarse scale is learned: a cell is loaded node by node and an SVD of the responses gives its deformation modes (R. Rubio).](images/rom/rom-eifem-coarse-modes.jpg){group="rom" loading="lazy"}
-:::
-::: {.g-col-6 .g-col-md-4}
-![Reaction force during snap-through: EIFEM and full FE curves coincide (R. Rubio).](images/rom/rom-hyperelastic-eifem-vs-fem.jpg){group="rom" loading="lazy"}
-:::
-::: {.g-col-6 .g-col-md-4}
-![bROM: a composite beam with 200 EIFEM elements instead of 160,000 finite elements (R. Rubio).](images/rom/rom-brom-beam.jpg){group="rom" loading="lazy"}
-:::
-::: {.g-col-6 .g-col-md-4}
-![Eigenvalue spectrum before and after EIFEM preconditioning (R. Rubio).](images/rom/rom-eifem-condition-number.jpg){group="rom" loading="lazy"}
-:::
-::: {.g-col-6 .g-col-md-4}
-![3D cantilever designed on the EIFEM coarse scale with a trained lattice cell (R. Rubio).](images/rom/rom-opt-3d-lattice.jpg){group="rom" loading="lazy"}
-:::
-:::
-
-## Machine learning for computational mechanics {#machine-learning}
-
-Can a model trained on simulations replace, or at least accelerate, the expensive solves inside a design loop? We use learning where it complements physics instead of replacing it: neural networks inside reduced-order models, learned predictors that speed up iterative solvers for lattices and metamaterials, fast surrogates for the buckling modes of aircraft skin panels and for airfoil shape optimization, and deep reinforcement learning with transformers to schedule Earth-observation satellites. Most of this line runs through bachelor and master theses, and through teaching: the course on numerical optimization with applications in machine learning and aeronautical engineering that I created at ESEIAAT (UPC, Terrassa), and the lectures on machine learning for computational engineering at the [CIMNE Summer School](https://csums2022.cimne.com/) ([videos and notes](teaching.qmd#lectures-on-video)).
-
-::: {.grid}
-::: {.g-col-12 .g-col-md-5}
-![From the lecture notes: forward propagation in a neural network.](images/research/machine-learning.jpg){loading="lazy"}
-:::
-::: {.g-col-12 .g-col-md-7}
-**Theses.** On the use of machine learning for accelerating iterative solvers in structural analysis (A. J. Bertrán) · Iterative solvers for metamaterials modelling via machine learning · Accelerating buckling modes computation of skin panels via machine learning (N. Heinz) · Shape optimization of an airfoil via machine learning · Earth observation satellite planning with deep reinforcement learning and transformers (M. Gironès, with G. Morales) · Variational autoencoders. The full list is in [Group](group.qmd#masters-and-bachelors-theses).
-:::
-:::
-
 ## Fracture and damage {#fracture}
 
 Where and how does a material break, and can the microstructure be designed to decide it? Phase-field models describe cracks as smooth damage fields, but their degradation functions are usually postulated. We derive them instead from the homogenized response of a cracked cell, which links damage to the microstructure and makes the models isotropic by construction. The same framework compares phase-field, continuum damage and cohesive-zone descriptions, and is a step toward designing microstructures for toughness as well as stiffness (PhD thesis of G. Villalta, with F. Otero).
@@ -316,6 +185,10 @@ Where and how does a material break, and can the microstructure be designed to d
 <p class="figure-caption">Phase-field crack growing in an L-shaped domain (G. Villalta).</p>
 ```
 :::
+:::
+
+::: {.theme-group}
+Optimal shapes
 :::
 
 ## Shape and topology optimization {#topopt}
@@ -391,14 +264,6 @@ Overhangs need support material, so we penalize them directly in the optimizatio
 :::
 :::
 
-::: {.grid .tile-43}
-::: {.g-col-12 .g-col-md-6}
-![Self-supporting design, rendered.](images/am/am-render-1.jpg){group="am" loading="lazy"}
-:::
-::: {.g-col-12 .g-col-md-6}
-![Another view.](images/am/am-render-2.jpg){group="am" loading="lazy"}
-:::
-:::
 
 ### Thermo-mechanical design: batteries as structure
 
@@ -516,6 +381,154 @@ The density induced by the same particles: material separates into a hierarchica
 ::: {.g-col-12 .g-col-md-6}
 ![With a heat-kernel filter the designs become crisp, with particles lining the member boundaries.](images/ot/mendez_ot_heat_kernel_particles_density.jpg){group="ot" loading="lazy"}
 :::
+:::
+
+::: {.theme-group}
+Across scales, and fast
+:::
+
+## Multiscale design {#multiscale}
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-7}
+Optimizing a structure at the scale of its microstructure is computationally out of reach. Homogenization lets us optimize on a coarse scale; dehomogenization then reconstructs a high-resolution lattice with spatially varying cells, by composing level sets with conformal maps. The open questions are how much performance is lost between the homogenized optimum and a printable lattice, and how to handle stress, which homogenization averages away.
+
+**Key papers.** [Stress minimization for lattice structures](https://doi.org/10.1098/rsta.2020.0109) (with Allaire and Geoffroy-Donders) · [Two-scale topology optimization in computational material design](https://doi.org/10.1002/nme.5742).
+:::
+::: {.g-col-12 .g-col-md-5}
+![Dehomogenized structure with spatially varying inclusions.](images/research/dehomogenization.jpg){loading="lazy"}
+:::
+:::
+
+![Dehomogenization in three steps: an optimized homogenized design, the orientation field of its microstructure, and the reconstructed high-resolution lattice.](images/multiscale/dehomog-steps.png){group="multiscale" loading="lazy"}
+
+![Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).](images/multiscale/dehomog-cantilever.png){group="multiscale" loading="lazy"}
+
+### Stress-minimizing lattices
+
+Minimizing the maximum stress, rather than compliance, asks the microstructure to avoid stress concentrations. Super-ellipse holes with optimized shape and orientation do this far better than circles, and dehomogenization turns the optimal fields into printable lattices (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<video src="images/stress/stress-cantilever-superellipse-stressnorm.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
+```
+[Stress-norm minimization of a cantilever with super-ellipse microstructures.]{.meta}
+:::
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<video src="images/stress/stress-arch-superellipse-stressnorm.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
+```
+[The same for an arch, with G. Allaire.]{.meta}
+:::
+:::
+
+::: {.grid .tile-square}
+::: {.g-col-6 .g-col-md-3}
+![Stress around a circular hole.](images/stress/hole-circle.jpg){group="stress"}
+:::
+::: {.g-col-6 .g-col-md-3}
+![Stress around an optimal super-ellipse hole.](images/stress/hole-superellipse.jpg){group="stress"}
+:::
+::: {.g-col-6 .g-col-md-3}
+![Dehomogenized L-bracket.](images/stress/dehomog-lshape.png){group="stress"}
+:::
+::: {.g-col-6 .g-col-md-3}
+![Dehomogenized cantilever lattice.](images/stress/dehomog-cantilever-lattice.png){group="stress"}
+:::
+:::
+
+::: {.grid .tile-43}
+::: {.g-col-12 .g-col-md-6}
+![The dehomogenized lattice, 3D-printed.](images/stress/printed-dehomog-lattice-bed.jpg){group="stress"}
+:::
+::: {.g-col-12 .g-col-md-6}
+![The printed lattice in hand.](images/stress/printed-dehomog-lattice-hand.jpg){group="stress"}
+:::
+:::
+
+::: {.sims-label}
+Simulations and prototypes (click to enlarge)
+:::
+
+{{< include _sims_multiscale.md >}}
+
+{{< include _sims_multiscale_lab.md >}}
+
+
+{{< include _stl_multiscale.md >}}
+
+## Reduced-order models and fast solvers {#rom}
+
+Every design iteration solves the mechanical problem again, so solver cost decides what can be designed: lattices with thousands of cells, or structures that snap through, stay out of reach when each solve takes minutes. How much of the fine-scale physics must actually be resolved? The Empirical Interscale Finite Element Method (EIFEM) answers with a reduced coarse scale: each cell is trained once, offline, and its dominant deformation modes become a coarse element. As a model, it replaces a beam of 160,000 finite elements by 200 (bROM, extended to shells) and follows the snap-through of a hyperelastic chain in 7 seconds instead of 95 minutes. As a coarse space inside conjugate gradients, it lowers the condition number of a lattice from 2.2·10⁶ to 8.75 and keeps the iteration count between 62 and 68 as the lattice grows from 100,000 to 390,000 unknowns, where ILU-preconditioned CG needs thousands. Inside the optimizer, EIFEM operators design 340,000-unknown lattices in seconds (PhD thesis of R. Rubio, with J. A. Hernández).
+
+**Key papers.** [bROM: beam theory through model order reduction](https://www.sciencedirect.com/science/article/pii/S0045794924000555) · [Beam-like ROM element](https://www.sciencedirect.com/science/article/pii/S0045794924001950) · [Shell-like ROM element for layered structures](https://www.sciencedirect.com/science/article/pii/S0045782526000046) · [Empirical cubature](https://www.sciencedirect.com/science/article/pii/S004578251631355X) · [EIFEM preconditioners](https://www.sciencedirect.com/science/article/abs/pii/S0045782525005298) · [EIFEM in structural optimization](https://arxiv.org/abs/2609.20053).
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+![Solving an auxetic lattice: plain conjugate gradients need 17,535 iterations, ILU(0) 3,748, the EIFEM coarse space 62 (R. Rubio).](images/rom/rom-eifem-convergence-lattice.jpg){group="rom" loading="lazy"}
+:::
+::: {.g-col-12 .g-col-md-6}
+![With the EIFEM coarse space the iteration count stays nearly constant as the lattice grows, while ILU(0) climbs past 7,000; algebraic multigrid is comparable (R. Rubio).](images/rom/rom-eifem-scalability.jpg){group="rom" loading="lazy"}
+:::
+:::
+
+![The same cantilever designed with standard topology optimization (19,600 unknowns, 2 minutes) and on the EIFEM coarse scale with three lattice cells (340,000 unknowns, 4.5 to 13 seconds after an offline training) (R. Rubio).](images/rom/rom-opt-cantilever-timing.jpg){group="rom" loading="lazy"}
+
+::: {.video-grid}
+::: {.video-card}
+```{=html}
+<video class="media-fixed" src="images/rom/rom-hyperelastic-chain-eifem.mp4" poster="images/rom/rom-hyperelastic-chain-eifem.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+A hyperelastic chain snaps through cell by cell: 10 EIFEM elements match a 10,000-element FE model in 7 seconds instead of 95 minutes (R. Rubio).
+:::
+::: {.video-card}
+```{=html}
+<video class="media-fixed" src="images/rom/rom-opt-cantilever-evolution.mp4" poster="images/rom/rom-opt-cantilever-evolution.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+Topology optimization on the EIFEM coarse scale: the optimizer tunes the density of each X-braced lattice cell (R. Rubio).
+:::
+::: {.video-card}
+```{=html}
+<video class="media-fixed" src="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.mp4" poster="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+Auxetic lattice solved by conjugate gradients preconditioned with EIFEM (R. Rubio).
+:::
+:::
+
+::: {.grid .tile-43}
+::: {.g-col-6 .g-col-md-4}
+![How the coarse scale is learned: a cell is loaded node by node and an SVD of the responses gives its deformation modes (R. Rubio).](images/rom/rom-eifem-coarse-modes.jpg){group="rom" loading="lazy"}
+:::
+::: {.g-col-6 .g-col-md-4}
+![Reaction force during snap-through: EIFEM and full FE curves coincide (R. Rubio).](images/rom/rom-hyperelastic-eifem-vs-fem.jpg){group="rom" loading="lazy"}
+:::
+::: {.g-col-6 .g-col-md-4}
+![bROM: a composite beam with 200 EIFEM elements instead of 160,000 finite elements (R. Rubio).](images/rom/rom-brom-beam.jpg){group="rom" loading="lazy"}
+:::
+::: {.g-col-6 .g-col-md-4}
+![Eigenvalue spectrum before and after EIFEM preconditioning (R. Rubio).](images/rom/rom-eifem-condition-number.jpg){group="rom" loading="lazy"}
+:::
+::: {.g-col-6 .g-col-md-4}
+![3D cantilever designed on the EIFEM coarse scale with a trained lattice cell (R. Rubio).](images/rom/rom-opt-3d-lattice.jpg){group="rom" loading="lazy"}
+:::
+:::
+
+## Machine learning for computational mechanics {#machine-learning}
+
+Can a model trained on simulations replace, or at least accelerate, the expensive solves inside a design loop? We use learning where it complements physics instead of replacing it: neural networks inside reduced-order models, learned predictors that speed up iterative solvers for lattices and metamaterials, fast surrogates for the buckling modes of aircraft skin panels and for airfoil shape optimization, and deep reinforcement learning with transformers to schedule Earth-observation satellites. Most of this line runs through bachelor and master theses, and through teaching: the course on numerical optimization with applications in machine learning and aeronautical engineering that I created at ESEIAAT (UPC, Terrassa), and the lectures on machine learning for computational engineering at the [CIMNE Summer School](https://csums2022.cimne.com/) ([videos and notes](teaching.qmd#lectures-on-video)).
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-5}
+![From the lecture notes: forward propagation in a neural network.](images/research/machine-learning.jpg){loading="lazy"}
+:::
+::: {.g-col-12 .g-col-md-7}
+**Theses.** On the use of machine learning for accelerating iterative solvers in structural analysis (A. J. Bertrán) · Iterative solvers for metamaterials modelling via machine learning · Accelerating buckling modes computation of skin panels via machine learning (N. Heinz) · Shape optimization of an airfoil via machine learning · Earth observation satellite planning with deep reinforcement learning and transformers (M. Gironès, with G. Morales) · Variational autoencoders. The full list is in [Group](group.qmd#masters-and-bachelors-theses).
+:::
+:::
+
+::: {.theme-group}
+Beyond structures
 :::
 
 ## Optimal control of flight trajectories {#trajectories}

@@ -100,7 +100,6 @@ What if material were a cloud of particles that flows to where it is needed? Min
 ## Research themes
 
 ::: {.grid .themes-grid}
-
 ::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
 [![](images/research/bistable.gif){fig-alt="3D-printed bistable metamaterial switching between states"}](research.qmd#multistable)
 
@@ -113,27 +112,6 @@ How do we design a soft material so that it has several stable shapes, and contr
 
 #### Architected materials
 Which microstructure delivers a prescribed effective response, and what are the limits of what a single material can achieve?
-:::
-
-::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
-[![](images/research/dehomogenization.jpg){fig-alt="Dehomogenized lattice with spatially varying holes"}](research.qmd#multiscale)
-
-#### Multiscale design
-How can we optimize at the scale of the microstructure without paying its full computational cost?
-:::
-
-::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
-[![](images/research/rom.jpg){fig-alt="Auxetic lattice solved with an EIFEM-preconditioned solver"}](research.qmd#rom)
-
-#### Reduced-order models and fast solvers
-How can a lattice with thousands of cells be solved in a handful of iterations, inside an optimization loop?
-:::
-
-::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
-[![](images/research/machine-learning.jpg){fig-alt="Hand-drawn neural network from the lecture notes"}](research.qmd#machine-learning)
-
-#### Machine learning for computational mechanics
-Where can learning accelerate the physics without replacing it?
 :::
 
 ::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
@@ -165,12 +143,32 @@ What if optimal design were material flowing, as particles, to where it is neede
 :::
 
 ::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+[![](images/research/dehomogenization.jpg){fig-alt="Dehomogenized lattice with spatially varying holes"}](research.qmd#multiscale)
+
+#### Multiscale design
+How can we optimize at the scale of the microstructure without paying its full computational cost?
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+[![](images/research/rom.jpg){fig-alt="Auxetic lattice solved with an EIFEM-preconditioned solver"}](research.qmd#rom)
+
+#### Reduced-order models and fast solvers
+How can a lattice with thousands of cells be solved in a handful of iterations, inside an optimization loop?
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+[![](images/research/machine-learning.jpg){fig-alt="Hand-drawn neural network from the lecture notes"}](research.qmd#machine-learning)
+
+#### Machine learning for computational mechanics
+Where can learning accelerate the physics without replacing it?
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
 [![](images/research/trajectories.jpg){fig-alt="Optimal flight path threading three no-fly zones"}](research.qmd#trajectories)
 
 #### Optimal control of flight trajectories
 How fast can we compute the best trajectory an aircraft can actually fly, around terrain and no-fly zones?
 :::
-
 :::
 
 ## News

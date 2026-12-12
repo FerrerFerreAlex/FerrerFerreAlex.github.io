@@ -188,3 +188,34 @@ video.media-fixed { width: 100%; aspect-ratio: 16/10; object-fit: contain; backg
   .themes-grid .theme-card h4 { font-size: .98rem; }
   .themes-grid .theme-card p { font-size: .88rem; }
 }
+
+/* ===== Research page: navigation, groups and uniform media sizes ===== */
+.theme-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .9rem 1.4rem; margin: 1.4rem 0 2rem; padding: 1rem 1.2rem; background: #f4fafd; border-radius: 8px; font-family: $font-family-sans-serif; }
+.theme-nav span { display: block; font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; color: darken($skyblue, 10%); margin-bottom: .3rem; }
+.theme-nav a { display: block; font-size: .92rem; text-decoration: none; padding: .08rem 0; }
+.theme-nav a:hover { text-decoration: underline; }
+.theme-group { font-family: $font-family-sans-serif; font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; color: darken($skyblue, 10%); border-top: 3px solid $skyblue; padding-top: .5rem; margin: 3.5rem 0 -.6rem; }
+.theme-group p { margin: 0; }
+.research-page h2 { margin-top: 2.2rem; }
+
+/* every figure inside a two- or three-column grid: same framed box */
+.research-page .grid > [class*="g-col-md-6"] .quarto-figure img,
+.research-page .grid > [class*="g-col-md-4"]:not(.tile-43 *):not(.tile-square *) .quarto-figure img {
+  width: 100%; aspect-ratio: 16/10; object-fit: contain; background: #fff; border: 1px solid #eee; border-radius: 6px; }
+.research-page .tile-43 img { aspect-ratio: 16/10 !important; object-fit: contain !important; background: #fff; border: 1px solid #eee; }
+.research-page .tile-square img { aspect-ratio: 1/1; }
+/* side image next to a theme intro */
+.research-page .g-col-md-5 .quarto-figure img, .research-page .g-col-md-5 > p > img { width: 100%; aspect-ratio: 4/3; max-height: none; object-fit: contain; background: #fff; border: 1px solid #eee; border-radius: 6px; }
+/* standalone wide figures: capped height, centred */
+.research-page main > section .quarto-figure:not(.grid .quarto-figure) img,
+.research-page main section > div > .quarto-figure img { max-height: 300px; width: auto; max-width: 100%; display: block; margin: 0 auto; }
+/* videos everywhere on the page share one box */
+.research-page video.media-fixed { aspect-ratio: 16/10; }
+.research-page .video-grid { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.research-page .figure-caption, .research-page .video-card p { font-size: .85rem; }
+/* one tile size for galleries and 3D cards; no orphans in 3-item video rows */
+.research-page .sim-grid { grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); }
+.research-page .stl-grid { grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); }
+.research-page .stl-card p { font-size: .8rem; }
+.research-page .video-grid:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 760px) { .research-page .video-grid:has(> :nth-child(3):last-child) { grid-template-columns: 1fr; } }
