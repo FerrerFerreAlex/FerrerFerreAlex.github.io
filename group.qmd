@@ -126,9 +126,9 @@ Internship: Chambolle–Pock methods for perimeter<br>
 
 :::
 
-## Internships and collaboration grants
+## Internships
 
-Students who joined the group for an internship, mostly at CIMNE, or with a *beca de col·laboració* at UPC.
+Students who joined the group for an internship, mostly at CIMNE and UPC.
 
 ::: {.people-grid}
 
@@ -208,7 +208,7 @@ Internship: lattice microstructures in Swan, with R. Rubio and J. A. Torres<br>
 [PC]{.initials}
 
 **Pau Climent**<br>
-Beca de col·laboració<br>
+Internship (beca de col·laboració)<br>
 [UPC, Department of Physics · 2024–25]{.meta}
 :::
 
@@ -216,7 +216,7 @@ Beca de col·laboració<br>
 ![](images/people/pau-tarres.jpg){fig-alt="Pau Tarrés"}
 
 **Pau Tarrés**<br>
-Beca de col·laboració<br>
+Internship (beca de col·laboració)<br>
 [UPC, Department of Physics · 2023–24]{.meta}
 :::
 
@@ -224,7 +224,7 @@ Beca de col·laboració<br>
 ![](images/people/younes-akhazzan.jpg){fig-alt="Younes Akhazzan El Bouazaoui"}
 
 **Younes Akhazzan El Bouazaoui**<br>
-Beca de col·laboració<br>
+Internship (beca de col·laboració)<br>
 [UPC, Department of Physics · 2022–23]{.meta}
 :::
 
