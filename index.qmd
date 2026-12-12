@@ -27,25 +27,6 @@ I use mathematics to design structures and materials that do things ordinary one
 :::
 
 ::: {.feature}
-[New · Topology optimization as optimal transport]{.feature-label}
-
-::: {.grid}
-::: {.g-col-12 .g-col-md-6}
-```{=html}
-<video class="media-fixed" src="images/ot/mendez_ot_particles_perimeter.mp4" poster="images/ot/mendez_ot_particles_perimeter.jpg" autoplay muted loop playsinline preload="metadata"></video>
-```
-:::
-::: {.g-col-12 .g-col-md-6}
-```{=html}
-<video class="media-fixed" src="images/ot/mendez_ot_density_total_perimeter.mp4" poster="images/ot/mendez_ot_density_total_perimeter.jpg" autoplay muted loop playsinline preload="metadata"></video>
-```
-:::
-:::
-
-What if material were a cloud of particles that flows to where it is needed? Minimizing compliance becomes a Wasserstein gradient flow: thousands of particles (left) condense into the optimal cantilever, whose density emerges from where they go (right). PhD work of A. A. Méndez-Hernández, with I. Romero. [More on optimal transport →](research.qmd#optimal-transport)
-:::
-
-::: {.feature}
 [Featured · Multistable metamaterials]{.feature-label}
 
 ::: {.design-row}
@@ -95,6 +76,25 @@ What if material were a cloud of particles that flows to where it is needed? Min
 :::
 
 Simulated and printed: one structure, several stable shapes, and hyperelastic simulations that predict how soft printed lattices deform at large strain. We design soft lattices whose stable states, energy barriers and transition paths are chosen by optimization, and then print them to check that they really snap. [More on multistable design →](research.qmd#multistable)
+:::
+
+::: {.feature}
+[New · Topology optimization as optimal transport]{.feature-label}
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<video class="media-fixed" src="images/ot/mendez_ot_particles_perimeter.mp4" poster="images/ot/mendez_ot_particles_perimeter.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+:::
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<video class="media-fixed" src="images/ot/mendez_ot_density_total_perimeter.mp4" poster="images/ot/mendez_ot_density_total_perimeter.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+:::
+:::
+
+What if material were a cloud of particles that flows to where it is needed? Minimizing compliance becomes a Wasserstein gradient flow: thousands of particles (left) condense into the optimal cantilever, whose density emerges from where they go (right). PhD work of A. A. Méndez-Hernández, with I. Romero. [More on optimal transport →](research.qmd#optimal-transport)
 :::
 
 ## Research themes
