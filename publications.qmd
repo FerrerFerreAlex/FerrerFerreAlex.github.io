@@ -28,6 +28,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
 ## Submitted and in preparation
 
+::: {.pub data-themes="topopt"}
+[Eliminating enclosed voids in topology optimization using a linear PDE-constrained framework.]{.title} Z. Hu, **A. Ferrer**, J. C. Álvarez-Hostos, D. Herrero-Pérez, J. Príncipe. Under revision, [Structural and Multidisciplinary Optimization]{.venue}, 2026.
+:::
+
 ::: {.pub data-themes="multistable topopt"}
 [Shape optimization for polyconvex hyperelastic materials.]{.title} J. D. Díaz-Avalos, **A. Ferrer**, A. Laurain. In preparation, 2026.
 :::
@@ -41,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
 :::
 
 ::: {.pub data-themes="multistable topopt"}
-[Controlling the energy jump of multistable structures using shape optimization.]{.title} A. Hadj Slimane, P. E. Farrell, A. Paganini, **A. Ferrer**. Preprint, 2026. [arXiv:2609.12816](https://arxiv.org/abs/2609.12816)
+[Controlling the energy jump of multistable structures using shape optimization.]{.title} A. Hadj Slimane, P. E. Farrell, A. Paganini, **A. Ferrer**. Submitted to [SIAM Journal on Scientific Computing]{.venue}, 2026. [arXiv:2609.12816](https://arxiv.org/abs/2609.12816)
 :::
 
 ::: {.pub data-themes="multiscale"}

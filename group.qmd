@@ -9,11 +9,11 @@ I supervise PhD, Master's and Bachelor's students at UPC, within [LaCàN](https:
 ::: {.people-grid}
 
 ::: {.person-card}
-[MS]{.initials}
+![](images/people/raul-rubio.jpg){fig-alt="Raul Rubio"}
 
-**Matteo Sorrenti**<br>
-MSCA Postdoctoral Fellow (IRMA), 2025–2027<br>
-[With X. Martínez]{.meta}
+**Dr. Raul Rubio Serrano**<br>
+Postdoctoral researcher, since 2026<br>
+[Reduced-order models, preconditioning and structural optimization]{.meta}
 :::
 
 ::: {.person-card}
@@ -65,7 +65,7 @@ Phase-field fracture via numerical homogenization<br>
 
 **Dr. Raul Rubio Serrano** (2026)<br>
 Development and application of an EIFEM-based surrogate model for structural modelling, preconditioning and optimization<br>
-[With J. A. Hernández · now at UPC]{.meta}
+[With J. A. Hernández · now postdoc in the group]{.meta}
 :::
 
 ::: {.person-card}
@@ -92,7 +92,7 @@ Additive manufacturing constraints in topology optimization using a perimeter fu
 
 ## Master's and Bachelor's theses
 
-Seventy theses since 2017, mostly at ESEIAAT (Aerospace Engineering) and now also at the Escola de Camins. Several became papers (J. Geli on SIMP-ALL in 3D; B. Descalzi and A. Mañeru on [buckling of columns](https://doi.org/10.1016/j.ijsolstr.2026.114105)) or won awards (A. J. Bertrán, Melosh Medal finalist 2026; A. Sorribas, Terrassa research fellowship; F. de la Fuente, best Master thesis in aeronautics). Most are on [UPCommons](https://upcommons.upc.edu/).
+Over seventy theses since 2017, mostly at ESEIAAT (Aerospace Engineering) and now also at the Escola de Camins. Several became papers (J. Geli on SIMP-ALL in 3D; B. Descalzi and A. Mañeru on [buckling of columns](https://doi.org/10.1016/j.ijsolstr.2026.114105)) or won awards (A. J. Bertrán, Melosh Medal finalist 2026; A. Sorribas, Terrassa research fellowship; F. de la Fuente, best Master thesis in aeronautics). Most are on [UPCommons](https://upcommons.upc.edu/).
 
 {{< include _theses.md >}}
 

@@ -31,7 +31,7 @@
 
 <details><summary>2024/25 · 9 bachelor, 3 master</summary>
 <div class="thesis-grid">
-<div class="thesis"><span class="initials">ME</span><div><strong>Mohamed Esmail</strong><br>Nonlinear filters in topology optimization<br><span class="meta">Master · TU Munich, visiting · with Jose Antonio Torres Lerma</span></div></div>
+<div class="thesis"><span class="initials">ME</span><div><strong>Mohamed Esmail</strong><br>Nonlinear filters for topology optimization<br><span class="meta">Master · TU Munich, visiting · with Fabian Duddeck (TUM), Jose Antonio Torres Lerma</span></div></div>
 <div class="thesis"><img src="images/people/pau-tarres.jpg" alt="Pau Tarrés Jané" loading="lazy"><div><strong>Pau Tarrés Jané</strong><br>Solving the Navier–Stokes Problem Using Large-Scale Optimization Techniques<br><span class="meta">Master</span></div></div>
 <div class="thesis"><span class="initials">XP</span><div><strong>Xavier Pozo Diaz</strong><br>Study of optimal control and trajectory optimization with direct methods<br><span class="meta">Master · with Francesc Betorz Martinez</span></div></div>
 <div class="thesis"><span class="initials">AF</span><div><strong>Albert Font Guixé</strong><br>Iterative solvers for metamaterials modelling via machine learning<br><span class="meta">Bachelor · with Raul Rubio Serrano</span></div></div>
@@ -94,9 +94,10 @@
 </div>
 </details>
 
-<details><summary>2017/18 · 5 master</summary>
+<details><summary>2017/18 · 6 master</summary>
 <div class="thesis-grid">
 <div class="thesis"><img src="images/people/albert-torres.jpg" alt="Albert Torres Rubio" loading="lazy"><div><strong>Albert Torres Rubio</strong><br>Study of 3D printing in optimal design of structures and materials<br><span class="meta">Master</span></div></div>
+<div class="thesis"><span class="initials">DC</span><div><strong>David Cano Iranzo</strong><br>Maximisation of a flight total revenue using a Mixed Integer Linear Programming model<br><span class="meta">Master · Cranfield University</span></div></div>
 <div class="thesis"><img src="images/people/ignacio-izquierdo.jpg" alt="Ignacio Izquierdo Pérez" loading="lazy"><div><strong>Ignacio Izquierdo Pérez</strong><br>Large deformation study of a wing<br><span class="meta">Master</span></div></div>
 <div class="thesis"><img src="images/people/marc-nunez.jpg" alt="Marc Núñez Corbacho" loading="lazy"><div><strong>Marc Núñez Corbacho</strong><br>Study of 3D topology optimization problems<br><span class="meta">Master</span></div></div>
 <div class="thesis"><img src="images/people/oriol-trujillo.jpg" alt="Oriol Trujillo Martí" loading="lazy"><div><strong>Oriol Trujillo Martí</strong><br>Study of topology optimization problems subject to stress constraints<br><span class="meta">Master</span></div></div>
@@ -104,9 +105,11 @@
 </div>
 </details>
 
-<details><summary>2016/17 · 1 master</summary>
+<details><summary>2016/17 · 1 bachelor, 2 master</summary>
 <div class="thesis-grid">
+<div class="thesis"><span class="initials">DY</span><div><strong>Daniel Yago</strong><br>Application study of topological optimization techniques in the design of structural elements of the aeronautical field<br><span class="meta">Master · with Juan Carlos Cante</span></div></div>
 <div class="thesis"><img src="images/people/ferran-de.jpg" alt="Ferran de la Fuente" loading="lazy"><div><strong>Ferran de la Fuente</strong><br>Study of 3D printing in optimal design of structures and materials (second prize, best Master thesis in aeronautics)<br><span class="meta">Master</span></div></div>
+<div class="thesis"><span class="initials">MP</span><div><strong>Marina Pons Daza</strong><br>Bachelor thesis<br><span class="meta">Bachelor · with Joaquín A. Hernández</span></div></div>
 </div>
 </details>
 

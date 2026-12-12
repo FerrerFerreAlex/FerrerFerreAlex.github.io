@@ -92,7 +92,7 @@ How do we let topology change freely, while keeping designs regular, connected a
 ## Selected publications
 
 ::: {.pub}
-[Controlling the energy jump of multistable structures using shape optimization.]{.title} A. Hadj Slimane, P. E. Farrell, A. Paganini, **A. Ferrer**. Submitted, 2026. [arXiv](https://arxiv.org/abs/2609.12816)
+[Controlling the energy jump of multistable structures using shape optimization.]{.title} A. Hadj Slimane, P. E. Farrell, A. Paganini, **A. Ferrer**. Submitted to [SIAM J. Sci. Comput.]{.venue}, 2026. [arXiv](https://arxiv.org/abs/2609.12816)
 :::
 
 ::: {.pub}
