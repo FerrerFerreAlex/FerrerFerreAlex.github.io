@@ -15,7 +15,9 @@ website:
   site-url: https://ferrerferrealex.github.io
   description: "Shape and topology optimization, metamaterials and multiscale methods. Alex Ferrer, UPC and CIMNE, Barcelona."
   favicon: images/favicon.png
+  image: images/bistable/printed-state-open.jpg
   open-graph: true
+  twitter-card: true
   page-navigation: false
   navbar:
     left:

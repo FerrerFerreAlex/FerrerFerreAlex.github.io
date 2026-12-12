@@ -88,7 +88,43 @@ Additive manufacturing constraints in topology optimization using a perimeter fu
 
 **Former PhD members.** Ton Creus Costa (hyperelastic metamaterials, with E. Comellas, 2024–25) and Juan Sebastián Castaño Franco (topological derivative for flexible materials, 2025).
 
-**Visitors and interns.** Giovanna Castello de Andrade (IME-USP, PhD stay on connectivity constraints, 2024–25), Giulio Renieri (Università di Modena e Reggio Emilia, Master thesis, 2025–26), Mohamed Esmail (TU Munich, Master thesis, 2024), Jules Fossey (internship, 2026–27).
+## Visitors and interns
+
+::: {.people-grid}
+
+::: {.person-card}
+[GC]{.initials}
+
+**Giovanna Castello de Andrade**<br>
+PhD stay: connectivity constraints<br>
+[IME-USP, São Paulo · 2024–25]{.meta}
+:::
+
+::: {.person-card}
+[GR]{.initials}
+
+**Giulio Renieri**<br>
+Master thesis: thermomechanical topology optimization for batteries<br>
+[Università di Modena e Reggio Emilia · 2025–26]{.meta}
+:::
+
+::: {.person-card}
+[ME]{.initials}
+
+**Mohamed Esmail**<br>
+Master thesis: nonlinear filters for topology optimization<br>
+[TU Munich · 2024]{.meta}
+:::
+
+::: {.person-card}
+[JF]{.initials}
+
+**Jules Fossey**<br>
+Internship: Chambolle–Pock methods for perimeter<br>
+[2026–27]{.meta}
+:::
+
+:::
 
 ## Master's and Bachelor's theses
 

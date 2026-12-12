@@ -1,5 +1,9 @@
 ---
 title: "Research"
+toc: true
+toc-location: right
+toc-depth: 3
+toc-title: "On this page"
 ---
 
 I work on the mathematical and computational design of structures and materials. The common thread is a question: given a physical law and a target behaviour, what is the best geometry, and how far can geometry alone take us? Answering it requires sensitivities (shape and topological derivatives), multiscale models (homogenization and its inverse, dehomogenization) and solvers fast enough to run inside an optimization loop.
