@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-402972152746825b62031cb5f5547479.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-ea60abedeb859d3eb6a63e298da181f7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-402972152746825b62031cb5f5547479.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-1d0b947a9aa6376ab507de799724cab6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-05d6be05fdc2010783525af73d97258a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-1d0b947a9aa6376ab507de799724cab6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -981,6 +981,86 @@ window.Quarto = {
 <div class="g-col-12 g-col-md-6">
 <video src="images/sims/topopt/shapeopt-moving-mesh.mp4" autoplay="" muted="" loop="" playsinline="" preload="metadata" class="media-fixed"></video>
 <p><span class="meta">Shape optimization with a moving body-fitted mesh.</span></p>
+</div>
+</div>
+</section>
+<section id="designing-for-3d-printing" class="level3">
+<h3 class="anchored" data-anchor-id="designing-for-3d-printing">Designing for 3D printing</h3>
+<p>Overhangs need support material, so we penalize them directly in the optimization through an anisotropic perimeter and a null-space algorithm that handles many constraints at once. The designs become self-supporting without post-processing (PhD thesis of J. A. Torres, with F. Otero; <a href="https://doi.org/10.1002/nme.7662">IJNME 2025</a>, <a href="https://link.springer.com/article/10.1007/s00158-026-04338-2">SMO 2026</a>).</p>
+<div class="grid tile-square">
+<div class="g-col-6 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/am/am-dome-down.gif" class="lightbox" data-gallery="am" title="Dome, printed downwards."><img src="images/am/am-dome-down.gif" class="img-fluid figure-img" loading="lazy" alt="Dome, printed downwards."></a></p>
+<figcaption>Dome, printed downwards.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/am/am-dome-up.gif" class="lightbox" data-gallery="am" title="Same dome, printed upwards."><img src="images/am/am-dome-up.gif" class="img-fluid figure-img" loading="lazy" alt="Same dome, printed upwards."></a></p>
+<figcaption>Same dome, printed upwards.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/am/am-bridge-overhang.gif" class="lightbox" data-gallery="am" title="Overhang-free bridge."><img src="images/am/am-bridge-overhang.gif" class="img-fluid figure-img" loading="lazy" alt="Overhang-free bridge."></a></p>
+<figcaption>Overhang-free bridge.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/am/am-table.gif" class="lightbox" data-gallery="am" title="Table under overhang control."><img src="images/am/am-table.gif" class="img-fluid figure-img" loading="lazy" alt="Table under overhang control."></a></p>
+<figcaption>Table under overhang control.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/am/am-plate-top.gif" class="lightbox" data-gallery="am" title="Plate, top view."><img src="images/am/am-plate-top.gif" class="img-fluid figure-img" loading="lazy" alt="Plate, top view."></a></p>
+<figcaption>Plate, top view.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/am/am-cantilever.gif" class="lightbox" data-gallery="am" title="Cantilever with build direction."><img src="images/am/am-cantilever.gif" class="img-fluid figure-img" loading="lazy" alt="Cantilever with build direction."></a></p>
+<figcaption>Cantilever with build direction.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="grid tile-43">
+<div class="g-col-12 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/am/am-render-1.jpg" class="lightbox" data-gallery="am" title="Self-supporting design, rendered."><img src="images/am/am-render-1.jpg" class="img-fluid figure-img" loading="lazy" alt="Self-supporting design, rendered."></a></p>
+<figcaption>Self-supporting design, rendered.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/am/am-render-2.jpg" class="lightbox" data-gallery="am" title="Another view."><img src="images/am/am-render-2.jpg" class="img-fluid figure-img" loading="lazy" alt="Another view."></a></p>
+<figcaption>Another view.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/am/am-printed-angles.jpg" class="lightbox" data-gallery="am" title="Printed parts for different overhang angles."><img src="images/am/am-printed-angles.jpg" class="img-fluid figure-img" loading="lazy" alt="Printed parts for different overhang angles."></a></p>
+<figcaption>Printed parts for different overhang angles.</figcaption>
+</figure>
+</div>
 </div>
 </div>
 <div class="sims-label">
