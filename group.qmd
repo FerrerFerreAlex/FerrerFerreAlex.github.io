@@ -141,7 +141,7 @@ Internship: Nucleus-0 feasibility study (Singular Power)<br>
 :::
 
 ::: {.person-card}
-[MF]{.initials}
+![](images/people/marc-ferrero.jpg){fig-alt="Marc Ferrero Fuentes"}
 
 **Marc Ferrero Fuentes**<br>
 Internship: topology optimization for industry (Addicraft)<br>
@@ -149,7 +149,7 @@ Internship: topology optimization for industry (Addicraft)<br>
 :::
 
 ::: {.person-card}
-[MS]{.initials}
+![](images/people/madelina-scorici.jpg){fig-alt="Madelina Scorici Girleanu"}
 
 **Madelina Scorici Girleanu**<br>
 Internship and bachelor thesis: topology optimization (FLEXION)<br>
