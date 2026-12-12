@@ -127,6 +127,8 @@ Cutting a sheet into rigid units joined by thin hinges turns a simple material i
 :::
 :::
 
+{{< include _stl_multistable.md >}}
+
 ## Architected materials {#materials}
 
 ::: {.grid}
@@ -155,6 +157,8 @@ Simulations and prototypes (click to enlarge)
 
 {{< include _sims_materials_lab.md >}}
 
+
+{{< include _stl_materials.md >}}
 
 ## Multiscale design {#multiscale}
 
@@ -224,6 +228,8 @@ Simulations and prototypes (click to enlarge)
 
 {{< include _sims_multiscale_lab.md >}}
 
+
+{{< include _stl_multiscale.md >}}
 
 ## Reduced-order models and fast solvers {#rom}
 
@@ -367,7 +373,7 @@ Overhangs need support material, so we penalize them directly in the optimizatio
 
 ### Thermo-mechanical design: batteries as structure
 
-In electric aircraft and vehicles the battery pack is heavy enough to be part of the structure, but it must also evacuate heat. Optimizing stiffness alone or heat conduction alone gives very different layouts; coupling both shows how much load-carrying capacity must be traded for cooling. This is the starting point of the MSCA Postdoctoral Fellowship SALVE (F. Ramírez, 2027–2029), on 3D thermo-structural topology optimization of battery enclosures (Master thesis of G. Renieri, Università di Modena e Reggio Emilia, with S. Mantovani).
+In electric aircraft and vehicles the battery pack is heavy enough to be part of the structure, but it must also evacuate heat. Optimizing stiffness alone or heat conduction alone gives very different layouts; coupling both shows how much load-carrying capacity must be traded for cooling. This is the starting point of the MSCA Postdoctoral Fellowship SALVE (F. Ramírez, 2027–2029), on 3D thermo-structural topology optimization of battery enclosures (Master thesis of G. Renieri, visiting from Università di Modena e Reggio Emilia).
 
 ::: {.video-grid}
 ::: {.video-card}
@@ -429,6 +435,8 @@ Simulations and prototypes (click to enlarge)
 
 {{< include _sims_topopt_lab.md >}}
 
+
+{{< include _stl_topopt.md >}}
 
 ## Buckling and stability {#buckling}
 
@@ -523,12 +531,6 @@ Same start and end, two objectives: minimum fuel against maximum speed.
 :::
 :::
 
-## Explore in 3D {#explore-3d}
-
-Some of the optimized designs, as 3D models you can rotate and zoom. Click on a model to load it.
-
-{{< include _stl_gallery.md >}}
-
 ## Current projects
 
 - **FLEXION** (2024–2027, AEI–DFG bilateral PCI2024-155060-2, with A. Laurain, Duisburg–Essen): shape and topology optimization of flexible, hyperelastic materials and structures. PI.
@@ -539,3 +541,11 @@ Some of the optimized designs, as 3D models you can rotate and zoom. Click on a 
 - **Addicraft** (2026): exclusive licence of the CAMMS topology optimization know-how. Co-PI with F. Otero.
 
 Past projects (ESA TopSat, MSCA MADAM, ShapeBif, ERC COMP-DES-MAT, H2020 ExaQUte, FIBREGY, ANR SHAPO, among others) are listed in the [CV](cv.qmd#grants).
+
+```{=html}
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+               "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+<script type="module" src="stl-viewer.js"></script>
+```
