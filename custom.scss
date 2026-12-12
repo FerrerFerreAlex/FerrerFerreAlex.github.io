@@ -180,3 +180,11 @@ video.media-fixed { width: 100%; aspect-ratio: 16/10; object-fit: contain; backg
 .tutorial-card strong { font-family: $font-family-sans-serif; font-size: .98rem; color: $skyblue; }
 .tutorial-card span { font-size: .85rem; line-height: 1.35; }
 .tutorial-card code { font-size: .72rem; color: #777; background: none; padding: 0; }
+
+/* research themes: 5 per row on large screens */
+@media (min-width: 992px) {
+  .themes-grid.grid { grid-template-columns: repeat(5, 1fr); }
+  .themes-grid.grid > .theme-card { grid-column: auto / span 1; }
+  .themes-grid .theme-card h4 { font-size: .98rem; }
+  .themes-grid .theme-card p { font-size: .88rem; }
+}

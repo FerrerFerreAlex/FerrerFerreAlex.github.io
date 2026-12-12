@@ -104,7 +104,7 @@ PhD stay: connectivity constraints<br>
 [GR]{.initials}
 
 **Giulio Renieri**<br>
-Master thesis: thermomechanical topology optimization for batteries<br>
+Master thesis: thermo-mechanical topology optimization of EV battery modules as structural elements<br>
 [Università di Modena e Reggio Emilia · 2025–26]{.meta}
 :::
 

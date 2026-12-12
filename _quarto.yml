@@ -13,6 +13,7 @@ project:
     - "images/ot/*.jpg"
     - "images/kirigami/*.jpg"
     - "images/research/*.jpg"
+    - "images/thermo/*.jpg"
     - "files/**"
     - "stl-viewer.js"
   render:

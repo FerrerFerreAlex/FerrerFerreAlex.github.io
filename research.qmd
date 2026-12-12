@@ -252,6 +252,19 @@ Dirichlet–Neumann domain decomposition: two subdomains iterate until they matc
 :::
 :::
 
+## Machine learning for computational mechanics {#machine-learning}
+
+Can a model trained on simulations replace, or at least accelerate, the expensive solves inside a design loop? We use learning where it complements physics instead of replacing it: neural networks inside reduced-order models, learned predictors that speed up iterative solvers for lattices and metamaterials, fast surrogates for the buckling modes of aircraft skin panels and for airfoil shape optimization, and deep reinforcement learning with transformers to schedule Earth-observation satellites. Most of this line runs through bachelor and master theses, and through teaching: the course on numerical optimization with applications in machine learning and aeronautical engineering that I created at ESEIAAT (UPC, Terrassa), and the lectures on machine learning for computational engineering at the [CIMNE Summer School](https://csums2022.cimne.com/) ([videos and notes](teaching.qmd#lectures-on-video)).
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-5}
+![From the lecture notes: forward propagation in a neural network.](images/research/machine-learning.jpg){loading="lazy"}
+:::
+::: {.g-col-12 .g-col-md-7}
+**Theses.** On the use of machine learning for accelerating iterative solvers in structural analysis (A. J. Bertrán) · Iterative solvers for metamaterials modelling via machine learning · Accelerating buckling modes computation of skin panels via machine learning (N. Heinz) · Shape optimization of an airfoil via machine learning · Earth observation satellite planning with deep reinforcement learning and transformers (M. Gironès, with G. Morales) · Variational autoencoders. The full list is in [Group](group.qmd#masters-and-bachelors-theses).
+:::
+:::
+
 ## Fracture and damage {#fracture}
 
 Where and how does a material break, and can the microstructure be designed to decide it? Phase-field models describe cracks as smooth damage fields, but their degradation functions are usually postulated. We derive them instead from the homogenized response of a cracked cell, which links damage to the microstructure and makes the models isotropic by construction. The same framework compares phase-field, continuum damage and cohesive-zone descriptions, and is a step toward designing microstructures for toughness as well as stiffness (PhD thesis of G. Villalta, with F. Otero).
@@ -352,6 +365,31 @@ Overhangs need support material, so we penalize them directly in the optimizatio
 :::
 :::
 
+### Thermo-mechanical design: batteries as structure
+
+In electric aircraft and vehicles the battery pack is heavy enough to be part of the structure, but it must also evacuate heat. Optimizing stiffness alone or heat conduction alone gives very different layouts; coupling both shows how much load-carrying capacity must be traded for cooling. This is the starting point of the MSCA Postdoctoral Fellowship SALVE (F. Ramírez, 2027–2029), on 3D thermo-structural topology optimization of battery enclosures (Master thesis of G. Renieri, Università di Modena e Reggio Emilia, with S. Mantovani).
+
+::: {.video-grid}
+::: {.video-card}
+```{=html}
+<video class="media-fixed" src="images/thermo/heat-tree.mp4" poster="images/thermo/heat-tree.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+Heat conduction alone: the conductive material branches into a tree toward the heat sink (G. Renieri).
+:::
+::: {.video-card}
+```{=html}
+<video class="media-fixed" src="images/thermo/battery-mechanical.mp4" poster="images/thermo/battery-mechanical.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+Battery insert around the cells (red), optimized for stiffness only (G. Renieri).
+:::
+::: {.video-card}
+```{=html}
+<video class="media-fixed" src="images/thermo/battery-thermomechanical.mp4" poster="images/thermo/battery-thermomechanical.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+The same insert optimized for stiffness and heat evacuation: material moves to drain heat from the cells (G. Renieri).
+:::
+:::
+
 ### Connectivity: no enclosed voids
 
 A design that traps closed cavities cannot be cleaned of powder or resin after printing. We impose connectivity of the void phase with a level-set and topological-derivative strategy, so that every hole reaches the boundary ([SMO 2026](https://link.springer.com/article/10.1007/s00158-026-04327-5), with G. C. Andrade, A. Donoso and D. Ruiz).
@@ -391,6 +429,27 @@ Simulations and prototypes (click to enlarge)
 
 {{< include _sims_topopt_lab.md >}}
 
+
+## Buckling and stability {#buckling}
+
+A slender structure rarely fails because the material breaks: it buckles. Maximizing the buckling load is an eigenvalue optimization problem, and a delicate one, because the optimal design tends to make several buckling modes coincide and the critical load stops being differentiable. The column is the classical case, a problem that goes back to Lagrange. We optimize columns with varying cross-section by shape and topology optimization, handling multiple eigenvalues explicitly, and extend the same tools to the first eigenvalues of lightweight structures and to learned surrogates for the buckling of aircraft skin panels.
+
+**Key paper.** [Maximization of buckling load in varying cross-section columns](https://doi.org/10.1016/j.ijsolstr.2026.114105) (with B. Descalzi, A. Mañeru and J. C. Bellido).
+
+::: {.grid .tile-square}
+::: {.g-col-6 .g-col-md-3}
+![Optimized column, first design.](images/sims/topopt/20-buckling-design-of-a-column-0.gif){group="buckling" loading="lazy"}
+:::
+::: {.g-col-6 .g-col-md-3}
+![A second optimized column.](images/sims/topopt/20-buckling-design-of-a-column-1.gif){group="buckling" loading="lazy"}
+:::
+::: {.g-col-6 .g-col-md-3}
+![Hollow column with varying cross-section.](images/sims/topopt/20-buckling-design-of-a-column-2.gif){group="buckling" loading="lazy"}
+:::
+::: {.g-col-6 .g-col-md-3}
+![Wider design with a wavy wall.](images/sims/topopt/20-buckling-design-of-a-column-3.gif){group="buckling" loading="lazy"}
+:::
+:::
 
 ## Optimal transport and gradient flows {#optimal-transport}
 

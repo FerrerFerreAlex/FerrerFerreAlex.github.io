@@ -99,7 +99,7 @@ What if material were a cloud of particles that flows to where it is needed? Min
 
 ## Research themes
 
-::: {.grid}
+::: {.grid .themes-grid}
 
 ::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
 [![](images/research/bistable.gif){fig-alt="3D-printed bistable metamaterial switching between states"}](research.qmd#multistable)
@@ -130,6 +130,13 @@ How can a lattice with thousands of cells be solved in a handful of iterations, 
 :::
 
 ::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+[![](images/research/machine-learning.jpg){fig-alt="Hand-drawn neural network from the lecture notes"}](research.qmd#machine-learning)
+
+#### Machine learning for computational mechanics
+Where can learning accelerate the physics without replacing it?
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
 [![](images/research/fracture.jpg){fig-alt="Phase-field damage pattern"}](research.qmd#fracture)
 
 #### Fracture and damage
@@ -141,6 +148,13 @@ Can the microstructure decide where and how a material breaks?
 
 #### Shape and topology optimization
 How do we let topology change freely, while keeping designs regular, connected and manufacturable?
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+[![](images/research/buckling-card.jpg){fig-alt="Optimized columns against buckling"}](research.qmd#buckling)
+
+#### Buckling and stability
+How should a slender structure be shaped so that it does not buckle?
 :::
 
 ::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}

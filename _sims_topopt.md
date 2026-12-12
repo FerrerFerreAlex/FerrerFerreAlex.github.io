@@ -55,14 +55,6 @@
 
 ![Optimal stool](images/sims/topopt/18-chair-example-0.gif){group="topopt" loading="lazy"}
 
-![Buckling of a column](images/sims/topopt/20-buckling-design-of-a-column-0.gif){group="topopt" loading="lazy"}
-
-![Buckling of a column](images/sims/topopt/20-buckling-design-of-a-column-1.gif){group="topopt" loading="lazy"}
-
-![Buckling of a column](images/sims/topopt/20-buckling-design-of-a-column-2.gif){group="topopt" loading="lazy"}
-
-![Buckling of a column](images/sims/topopt/20-buckling-design-of-a-column-3.gif){group="topopt" loading="lazy"}
-
 ![3D throne, level-set optimization (O. Trujillo)](images/sims/topopt/oriol-throne.gif){group="topopt" loading="lazy"}
 
 ![3D cantilever on a tetrahedral mesh (O. Trujillo)](images/sims/topopt/oriol-cantilever-tetra.gif){group="topopt" loading="lazy"}
