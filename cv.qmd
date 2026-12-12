@@ -83,6 +83,12 @@ The Marie Curie years in Paris (2018–2021), with the MMOF group of Grégoire A
 
 Over forty conference talks since 2015 (ECCOMAS, WCCM, WCSMO, SIM-AM, COMPLAS, CMN, ESMC, EUCCO and others).
 
+::: {.callout-note collapse="true" appearance="minimal"}
+## All talks and conferences, with slides
+
+{{< include _talks.md >}}
+:::
+
 ## PhD juries and evaluation panels
 
 - PhD committee, G. Castello de Andrade, IME-USP, São Paulo, 2026.
