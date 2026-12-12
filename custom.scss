@@ -109,3 +109,15 @@ details summary { cursor: pointer; font-family: $font-family-sans-serif; font-we
 .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin: .8rem 0 1.5rem; }
 .video-card { font-size: .9rem; }
 .video-card .quarto-video { margin-bottom: .4rem; }
+
+/* bistable states */
+.state-pair { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: .8rem; margin: 1rem 0; }
+.state img { width: 100%; border-radius: 6px; box-shadow: 0 3px 14px rgba(0,0,0,.15); }
+.state figure { margin: 0; }
+.state-arrow { font-size: 2.2rem; color: $skyblue; font-family: $font-family-sans-serif; }
+@media (max-width: 640px) { .state-pair { grid-template-columns: 1fr; } .state-arrow { text-align: center; transform: rotate(90deg); } }
+
+/* featured block */
+.feature { background: #f4fafd; border-left: 4px solid $skyblue; border-radius: 6px; padding: 1rem 1.2rem; margin: 1.5rem 0 1rem; }
+.feature-label { display: block; font-family: $font-family-sans-serif; font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: darken($skyblue, 10%); font-weight: 700; }
+.feature p { margin-bottom: .3rem; }

@@ -18,6 +18,22 @@ Soft architected materials can hold several stable configurations and switch bet
 :::
 :::
 
+### One structure, two stable shapes
+
+::: {.state-pair}
+::: {.state}
+![**State A.** Open configuration.](images/bistable/printed-state-open.jpg){group="states"}
+:::
+::: {.state-arrow}
+⇄
+:::
+::: {.state}
+![**State B.** Snapped configuration.](images/bistable/printed-state-closed.jpg){group="states"}
+:::
+:::
+
+The same 3D-printed lattice rests in either configuration with no external force: every curved ligament has snapped through to its second equilibrium. Which states exist, how much energy separates them and how the structure travels from one to the other are all decided by the geometry, and that geometry is what we optimize.
+
 ::: {.sims-label}
 Simulations and prototypes (click to enlarge)
 :::
