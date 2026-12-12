@@ -18,6 +18,12 @@ Soft architected materials can hold several stable configurations and switch bet
 :::
 :::
 
+::: {.sims-label}
+Simulations and prototypes (click to enlarge)
+:::
+
+{{< include _sims_multistable.md >}}
+
 ## Architected materials {#materials}
 
 ::: {.grid}
@@ -38,6 +44,12 @@ Inverse homogenization asks which microstructure produces a prescribed effective
 :::
 :::
 
+::: {.sims-label}
+Simulations and prototypes (click to enlarge)
+:::
+
+{{< include _sims_materials.md >}}
+
 ## Multiscale design and fast solvers {#multiscale}
 
 ::: {.grid}
@@ -50,6 +62,12 @@ Optimizing a structure at the scale of its microstructure is computationally out
 ![Dehomogenized structure with spatially varying inclusions.](images/research/dehomogenization.jpg){loading="lazy"}
 :::
 :::
+
+::: {.sims-label}
+Simulations and prototypes (click to enlarge)
+:::
+
+{{< include _sims_multiscale.md >}}
 
 ## Shape and topology optimization {#topopt}
 
@@ -77,10 +95,19 @@ Topology optimization lets the layout of material emerge from the physics, but r
 :::
 :::
 
+::: {.sims-label}
+Simulations and prototypes (click to enlarge)
+:::
+
+{{< include _sims_topopt.md >}}
+
 ## Current projects
 
-- **FLEXION** (2024–2027, MCIU–DFG/AEI bilateral, with A. Laurain): shape and topology optimization of flexible, hyperelastic materials and structures. PI.
-- **TOMAT** (2024–2027, MCIU): topology optimization with composite and flexible materials. PI.
-- **Mission Management System** (2025–2027, Singular Aircraft): trajectory optimization and autopilot co-development for UAVs. PI.
+- **FLEXION** (2024–2027, AEI–DFG bilateral PCI2024-155060-2, with A. Laurain, Duisburg–Essen): shape and topology optimization of flexible, hyperelastic materials and structures. PI.
+- **TOMAT** (2024–2027, MCIU/AEI PID2023-153213NA-I00): topology optimization with composite and flexible materials. PI, with F. Otero.
+- **SALVE** (2027–2029, MSCA Postdoctoral Fellowship of F. Ramírez): 3D thermo-structural topology optimization of battery enclosures. Supervisor.
+- **Singular Aircraft** (2025–2027, MMS and its second phase): trajectory optimization, mission management and autopilot for UAVs. Co-PI with E. Comellas and F. Otero.
+- **Nucleus-0** (2026, Singular Power): feasibility study of a thorium accelerator-driven subcritical reactor. Work package coordinator.
+- **Addicraft** (2026): exclusive licence of the CAMMS topology optimization know-how. Co-PI with F. Otero.
 
-Past projects (MSCA MADAM, ESA TopSat, ERC COMP-DES-MAT, H2020 ExaQUte, FIBREGY, ANR SHAPO, among others) are listed in the [CV](cv.qmd#grants).
+Past projects (ESA TopSat, MSCA MADAM, ShapeBif, ERC COMP-DES-MAT, H2020 ExaQUte, FIBREGY, ANR SHAPO, among others) are listed in the [CV](cv.qmd#grants).

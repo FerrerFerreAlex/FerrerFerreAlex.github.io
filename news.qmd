@@ -1,0 +1,59 @@
+---
+title: "News"
+---
+
+What has been going on in the group: defenses, papers, visits, talks and a few other things. Newest first.
+
+::: {.news}
+
+### 2026
+
+- **Dec 2026** · From January I co-organize with Matteo Giacomini the [LaCàN](https://www.lacan.upc.edu/) seminar series, also part of the CIMNE seminars: first Wednesday of every month at 12:00. The first guests are already booked. Come and join us!
+- **30 Nov 2026** · Member of the research-plan panel of Enrico Savona, PhD student in Applied Mathematics at UPC. Very nice project, good luck Enrico!
+- **Oct–Nov 2026** · Organizing with François Jouve a mini-symposium on shape and topology optimization at ESMC 2027 (Louvain-la-Neuve, 5–9 July 2027). See you there!
+- **16 Oct 2026** · Happy to join the PhD committee of Gianmarco Boscolo (Padova–UPC cotutelle).
+- **9 Oct 2026** · Abril Jin Bertrán, whose bachelor thesis I supervised with Raul Rubio, was one of the finalists of the **Robert J. Melosh Medal Competition** at Duke University! Super proud of you Abril!
+- **Early Oct 2026** · Christian Linder (Stanford) visiting CIMNE and giving a seminar. Nice discussions on phase-field fracture with Fermín Otero and Gerard Villalta, thanks Christian!
+- **28 Sep 2026** · First day teaching at the Escola de Camins: Computational Engineering (optimization) and Numerical Modelling (FEM) in the MSc in Civil Engineering, and Càlcul Vectorial i Equacions Diferencials in the bachelor. New students, new notation, same enthusiasm!
+- **28 Sep 2026** · Good news: the UPC Doctoral School renews our *Write winning proposals* Marie Curie course with Ester Comellas, now as two workshops in 2027.
+- **23–25 Sep 2026** · **HyperTop 2026** at CIMNE! Three days of hyperelasticity, shape and topology optimization with Niels Aage, Grégoire Allaire, Samuel Amstutz, Charles Dapogny, Patrick Farrell, Federico Ferrari, Jean-François Ganghoffer, Philipp Junker, Jesús Martínez-Frutos, Rogelio Ortigosa, Pablo Pedregal, Anton Schiela, Paul Steinmann, Javier Bonet, Ramon Codina and Susanne Claus, talks from Synopsys, Dassault Systèmes and Airbus, and a poster-and-wine session with the LaCàN students. Thanks Antoine Laurain, Ester Comellas, Javier Príncipe, Raul Rubio and José Carlos Bellido for organizing it with me, and thanks everyone for coming!
+- **21 Sep 2026** · Member of the research-plan panel of José Ángel Vicente Porres (BSC). Good luck José Ángel!
+- **11 Sep 2026** · Member of the PhD jury of Giovanna Castello de Andrade at IME-USP (São Paulo), supervised by Antoine Laurain. Giovanna spent six months with us at CIMNE working on connectivity constraints. Parabéns, Dra. Giovanna!
+- **10 Sep 2026** · Final presentation of **TopSat** to ESA with our colleagues at INEGI: an ultralightweight CubeSat chassis designed with anisotropic topology optimization of composites. What a nice project, thanks Pedro and the whole team!
+- **Sep 2026** · Two new preprints on arXiv: [Controlling the energy jump of multistable structures using shape optimization](https://arxiv.org/abs/2609.12816) with A. Hadj Slimane, Patrick Farrell and Alberto Paganini (bistable structures where we choose how much energy is released when they snap!), and [an EIFEM-based preconditioner for structural optimization](https://arxiv.org/abs/2609.20053) with Raul Rubio, Joaquín Hernández and Pablo Antolín.
+- **Sep 2026** · Gerard Villalta starts his research stay at Sorbonne Université with Corrado Maurini, on phase-field fracture until February. Bon séjour Gerard!
+- **Sep 2026** · Second phase of our project with **Singular Aircraft** starts: trajectory optimization, mission management and autopilot, again with a great team of students.
+- **2 Sep 2026** · Kick-off of **Nucleus-0** with **Singular Power**, a feasibility study of a thorium accelerator-driven subcritical reactor together with UPC colleagues. I coordinate one of the work packages. A completely new world for me, very excited!
+- **1 Sep 2026** · New chapter! After almost 11 years in the Aeronautics section of the Physics Department, I move to the Department of Civil and Environmental Engineering (DECA) at the Escola de Camins. Thanks to all my aero colleagues for these years!
+- **20–24 Jul 2026** · Gerard Villalta presents our phase-field work at WCCM-ECCOMAS 2026.
+- **17 Jul 2026** · Bachelor thesis defenses of Pablo Urioste, Pol Morató, Marc López, David Rodrigo and Sergio Sanz. Congratulations to all of you!
+- **16 Jul 2026** · Abril Jin Bertrán and Raul Rubio present to Airbus our work on accelerating eigenpair computations with machine learning and EIFEM. Great job!
+- **14 Jul 2026** · Bachelor thesis defenses of Ivan Mateos, Carlos Monreal, Marc Freixinet, Eliot Gravellier and Marc Gironès. Congratulations!
+- **7 Jul 2026** · Andrés Méndez passes his annual PhD evaluation. Keep going Andrés!
+- **Jun–Jul 2026** · Paternity leave. The team kept everything running, thank you all!
+- **25 Jun 2026** · **José Antonio Torres defends his PhD thesis** "Additive manufacturing constraints in topology optimization using a perimeter functional and a null space algorithm", co-supervised with Fermín Otero. Thanks to Francisco Periago, Ramon Codina and Peter Gangl for being on the jury. Congratulations Dr. Torres!!
+- **18 Jun 2026** · **Raul Rubio defends his PhD thesis** "Development and application of an EIFEM-based surrogate model for structural modelling, preconditioning and optimization", co-supervised with Joaquín Hernández. Thanks to José Ángel González, Nicole Spillane and Javier Príncipe for the jury, and to Patrick Farrell and Santiago Badia for the external reports. Congratulations Dr. Rubio!!
+- **18 Jun 2026** · Meeting with Nicole Spillane and the BSC team (Adrià Quintanas, Guillaume Houzeaux, José Ángel Vicente) to explore GenEO preconditioners together. Very nice discussion!
+- **17 Jun 2026** · Gerard Morales, Pablo Urioste and Marc López present the results of our MMS project at Singular Aircraft. Great work team!
+- **Jun 2026** · The [HyperTop 2026](https://hypertop.cimne.com/) website is open, registration too!
+- **27 May 2026** · Our paper [Maximization of buckling load in varying cross-section columns](https://doi.org/10.1016/j.ijsolstr.2026.114105) with Bernat Descalzi, Aitziber Mañeru and José Carlos Bellido is out in IJSS! Bernat and Aitziber started this in their bachelor theses, so double happy!
+- **26 May 2026** · Abril Jin Bertrán defends her bachelor thesis on machine learning for accelerating iterative solvers in structural analysis. Congratulations Abril!
+- **21 May 2026** · Javier Príncipe releases MultiTopOpt.jl and we start working on connectivity constraints in Julia with Ziwen Hu and Juan Carlos Álvarez Hostos.
+- **18 May 2026** · Secretary of the PhD jury of Zulkeefal Dar (UPC) on neural-network-augmented reduced order models, supervised by Ramon Codina and Joan Baiges. Congratulations Dr. Dar!
+- **12 May 2026** · Our Open Arms project, led by Fermín Otero, is funded in the UPC CCD 2026 call! Congratulations Fermín and the whole FNB team.
+- **22 Apr 2026** · Meeting at CIMNE with Singular Aircraft, Ester Comellas and Fermín Otero to explore new R&D lines.
+- **17–22 Apr 2026** · Raul Rubio and José Antonio Torres deposit their PhD theses. Almost there!
+- **20 Apr 2026** · FLEXION meeting with Antoine Laurain.
+- **Mar 2026** · Paternity leave, see you soon!
+- **11 Mar 2026** · Kick-off with Stijn Koppen (AMOLF) of Carlos Monreal's bachelor thesis on multi-DOF compliant mechanisms, with José Antonio Torres. Thanks Stijn!
+- **11 Mar 2026** · Preparing with Corrado Maurini Gerard Villalta's research stay in Paris.
+- **5 Mar 2026** · Great news: Francisco Ramírez gets a **Marie Curie Postdoctoral Fellowship** (SALVE) to join us at CIMNE from January 2027. Congratulations Francisco, looking forward!
+- **3 Mar 2026** · I am now officially a member of [LaCàN](https://www.lacan.upc.edu/), the Laboratori de Càlcul Numèric at UPC. Very happy to join, thanks Matteo!
+- **3 Mar 2026** · Second session of our *Write winning proposals* Marie Curie course with Ester Comellas.
+- **27 Feb 2026** · Meeting with Patrick Farrell about new joint ideas.
+- **26 Feb 2026** · Online meeting with Pablo Antolín (EPFL) on preconditioning and reduced order models.
+- **25 Feb 2026** · Lunch with Addicraft and CIMNE Tecnología, with Fermín Otero, to push the transfer of our topology optimization know-how.
+- **24 Feb 2026** · Topology optimization in Julia with Jesús Martínez Frutos, without GridapTopOpt this time.
+{{< include _news_old.md >}}
+
+:::

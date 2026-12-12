@@ -37,11 +37,11 @@ document.addEventListener('DOMContentLoaded', () => {
 :::
 
 ::: {.pub data-themes="multiscale"}
-[Accelerating structural optimization via EIFEM: a ROM-based preconditioner.]{.title} R. Rubio, **A. Ferrer**, J. A. Hernández, P. Antolin. Submitted to [Computer Methods in Applied Mechanics and Engineering]{.venue}, 2026. [arXiv:2609.20053](https://arxiv.org/abs/2609.20053)
+[Accelerating structural optimization via EIFEM: a ROM-based preconditioner.]{.title} R. Rubio, **A. Ferrer**, J. A. Hernández, P. Antolin. Preprint, 2026. [arXiv:2609.20053](https://arxiv.org/abs/2609.20053)
 :::
 
 ::: {.pub data-themes="multistable topopt"}
-[Controlling the energy jump of multistable structures using shape optimization.]{.title} A. Hadj Slimane, P. E. Farrell, A. Paganini, **A. Ferrer**. Submitted to [SIAM Journal on Scientific Computing]{.venue}, 2026. [arXiv:2609.12816](https://arxiv.org/abs/2609.12816)
+[Controlling the energy jump of multistable structures using shape optimization.]{.title} A. Hadj Slimane, P. E. Farrell, A. Paganini, **A. Ferrer**. Preprint, 2026. [arXiv:2609.12816](https://arxiv.org/abs/2609.12816)
 :::
 
 ::: {.pub data-themes="multiscale"}
@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
 :::
 
 ::: {.pub data-themes="topopt"}
-[Maximization of buckling load in varying cross-section columns.]{.title} **A. Ferrer**, B. Descalzi, A. Mañeru, J. C. Bellido. [International Journal of Solids and Structures]{.venue}, 2026. [Link](https://www.sciencedirect.com/science/article/pii/S0020768326002775)
+[Maximization of buckling load in varying cross-section columns.]{.title} **A. Ferrer**, B. Descalzi, A. Mañeru, J. C. Bellido. [International Journal of Solids and Structures]{.venue} 338, 114105, 2026. [doi:10.1016/j.ijsolstr.2026.114105](https://doi.org/10.1016/j.ijsolstr.2026.114105)
 :::
 
 ::: {.pub data-themes="topopt"}
@@ -109,7 +109,7 @@ document.addEventListener('DOMContentLoaded', () => {
 :::
 
 ::: {.pub data-themes="topopt"}
-[A consistent approximation of the total perimeter functional for topology optimization algorithms.]{.title} S. Amstutz, C. Dapogny, **A. Ferrer**. [ESAIM: Control, Optimisation and Calculus of Variations]{.venue}, 2022. [doi:10.1051/cocv/2022005](https://doi.org/10.1051/cocv/2022005)
+[A consistent approximation of the total perimeter functional for topology optimization algorithms.]{.title} S. Amstutz, C. Dapogny, **A. Ferrer**. [ESAIM: Control, Optimisation and Calculus of Variations]{.venue} 28, 2022. [doi:10.1051/cocv/2022005](https://doi.org/10.1051/cocv/2022005)
 :::
 
 ### 2018–2021

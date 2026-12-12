@@ -8,9 +8,9 @@ page-layout: article
 ::: {.g-col-12 .g-col-md-8}
 # Alex Ferrer {.hero-name}
 
-[Associate Professor, Universitat Politècnica de Catalunya · Researcher, CIMNE]{.hero-role}
+[Associate Professor, Universitat Politècnica de Catalunya (Escola de Camins) · [LaCàN](https://www.lacan.upc.edu/) and [CIMNE](https://www.cimne.com/) CAMMS]{.hero-role}
 
-I use mathematics to design structures and materials that do things ordinary ones cannot: soft lattices that snap between stable shapes, microstructures with negative Poisson's ratio, lightweight parts whose geometry is computed rather than drawn. My tools are shape and topology optimization, homogenization and fast solvers, and most of them live in the open-source code [Swan](software.qmd).
+I use mathematics to design structures and materials that do things ordinary ones cannot: soft lattices that snap between stable shapes and change their function, microstructures with negative Poisson's ratio, lightweight parts whose geometry is computed rather than drawn. My tools are shape and topology optimization, homogenization and fast solvers, and most of them live in the open-source code [Swan](software.qmd).
 
 ::: {.hero-links}
 [Research](research.qmd){.btn .btn-primary}
@@ -62,11 +62,14 @@ How do we let topology change freely, while keeping designs regular, connected a
 ## News
 
 ::: {.news}
-- **Dec 2026** · From January 2027 I co-organize the [LaCàN](https://www.lacan.upc.edu/) seminar series at UPC, first Wednesday of every month at 12:00.
-- **Sep 2026** · We hosted **HyperTop 2026**, a workshop on hyperelastic shape and topology optimization at CIMNE, Barcelona.
-- **Sep 2026** · Two new preprints: [energy-jump control in multistable structures](https://arxiv.org/abs/2609.12816) with P. Farrell and A. Paganini, and [EIFEM preconditioners for structural optimization](https://arxiv.org/abs/2609.20053).
-- **2026** · New papers in [IJSS](https://www.sciencedirect.com/science/article/pii/S0020768326002775) (buckling of columns), [Eng. Fract. Mech.](https://www.sciencedirect.com/science/article/pii/S0013794426006594) (phase-field via homogenization), [CMAME](https://www.sciencedirect.com/science/article/pii/S0045782526000046) (shell ROM element) and two in [SMO](https://link.springer.com/article/10.1007/s00158-026-04338-2).
+- **Dec 2026** · From January I co-organize with Matteo Giacomini the [LaCàN](https://www.lacan.upc.edu/) seminar series: first Wednesday of every month at 12:00. Come and join us!
+- **9 Oct 2026** · Abril Jin Bertrán, whose bachelor thesis I supervised with Raul Rubio, was a finalist of the **Robert J. Melosh Medal Competition** at Duke University! Super proud of you Abril!
+- **23–25 Sep 2026** · **HyperTop 2026** at CIMNE: three days of hyperelasticity, shape and topology optimization with friends from all over Europe. Thanks everyone for coming!
+- **Sep 2026** · New preprint on arXiv: [Controlling the energy jump of multistable structures using shape optimization](https://arxiv.org/abs/2609.12816), with A. Hadj Slimane, Patrick Farrell and Alberto Paganini.
+- **Jun 2026** · Two PhD defenses in one week: **Dr. Raul Rubio** and **Dr. José Antonio Torres**. Congratulations to both!!
 :::
+
+[All news →](news.qmd)
 
 ## Selected publications
 
@@ -75,7 +78,7 @@ How do we let topology change freely, while keeping designs regular, connected a
 :::
 
 ::: {.pub}
-[Maximization of buckling load in varying cross-section columns.]{.title} **A. Ferrer**, B. Descalzi, A. Mañeru, J. C. Bellido. [Int. J. Solids Struct.]{.venue}, 2026. [Link](https://www.sciencedirect.com/science/article/pii/S0020768326002775)
+[Maximization of buckling load in varying cross-section columns.]{.title} **A. Ferrer**, B. Descalzi, A. Mañeru, J. C. Bellido. [Int. J. Solids Struct.]{.venue} 338, 114105, 2026. [DOI](https://doi.org/10.1016/j.ijsolstr.2026.114105)
 :::
 
 ::: {.pub}

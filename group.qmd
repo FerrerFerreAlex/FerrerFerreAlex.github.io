@@ -2,51 +2,99 @@
 title: "Group"
 ---
 
-I supervise PhD, Master's and Bachelor's students at UPC and CIMNE, mostly within the [CAMMS group](https://www.cimne.com/3612/composites-and-advanced-materials-for-multifunctio/research). Students work on real research questions, write clean code in [Swan](software.qmd), and several of their theses have led to journal papers and awards.
+I supervise PhD, Master's and Bachelor's students at UPC, within [LaCàN](https://www.lacan.upc.edu/) and the [CIMNE CAMMS group](https://www.cimne.com/3612/composites-and-advanced-materials-for-multifunctio/research). Students work on real research questions, write clean code in [Swan](software.qmd), and quite a few of their theses have become papers, awards and collaborations with companies. Thanks to all of them for the fun along the way!
+
+## Postdocs
+
+::: {.people-grid}
+
+::: {.person-card}
+[MS]{.initials}
+
+**Matteo Sorrenti**<br>
+MSCA Postdoctoral Fellow (IRMA), 2025–2027<br>
+[With X. Martínez]{.meta}
+:::
+
+::: {.person-card}
+[FR]{.initials}
+
+**Francisco Ramírez**<br>
+MSCA Postdoctoral Fellow (SALVE), from 2027<br>
+[Thermo-structural topology optimization of battery enclosures]{.meta}
+:::
+
+:::
 
 ## PhD students
 
-::: {.grid .people}
+::: {.people-grid}
 
-::: {.g-col-12 .g-col-md-6 .person}
+::: {.person-card}
+![](images/people/andres-alejandro.jpg){fig-alt="Andrés Méndez"}
+
 **Andrés A. Méndez Hernández**<br>
 Optimal transport for topology optimization<br>
-[With I. Romero · expected 2029]{.meta}
+[With I. Romero (UPM) · since 2025]{.meta}
 :::
 
-::: {.g-col-12 .g-col-md-6 .person}
+::: {.person-card}
+![](images/people/gabriel-mendonca.jpg){fig-alt="Gabriel Mendonça"}
+
 **Gabriel Mendonça Nunes**<br>
 Homogenization and dehomogenization of composite structures<br>
-[With F. Otero · expected 2028]{.meta}
+[With F. Otero]{.meta}
 :::
 
-::: {.g-col-12 .g-col-md-6 .person}
+::: {.person-card}
+![](images/people/gerard-villalta.jpg){fig-alt="Gerard Villalta"}
+
 **Gerard Villalta Quintana**<br>
 Phase-field fracture via numerical homogenization<br>
-[With F. Otero · expected 2027]{.meta}
-:::
-
-::: {.g-col-12 .g-col-md-6 .person}
-**Raül Rubio Serrano**<br>
-Reduced-order models as preconditioners for iterative solvers<br>
-[With J. A. Hernández · expected 2026]{.meta}
-:::
-
-::: {.g-col-12 .g-col-md-6 .person}
-**José Antonio Torres Lerma**<br>
-Topology optimization with additive manufacturing constraints<br>
-[With F. Otero · expected 2026]{.meta}
+[With F. Otero · visiting Sorbonne Université (C. Maurini), 2026–27]{.meta}
 :::
 
 :::
 
-## Alumni
+## PhD alumni
 
-**PhD.** Pedro Fernandes (Universidade do Porto / INEGI, 2022, with N. Correia and R. Pinto): [topology optimization of damage-tolerant composite structures](https://repositorio-aberto.up.pt/handle/10216/142595).
+::: {.people-grid}
 
-**Master's.** J. Carrasco (2024, [deep learning for lattices](https://upcommons.upc.edu/handle/2117/421739)), A. Pena (2024, [acceleration of large-scale topology optimization](https://upcommons.upc.edu/handle/2117/421740)), T. Creus (2024, [hyperelastic metamaterials](https://upcommons.upc.edu/handle/2117/411651)), G. Villalta (2023), J. A. Torres (2022), M. Núñez, O. Trujillo, R. Rubio, A. Torres, I. Izquierdo (2018), F. de la Fuente (2017, second prize for best Master's thesis in aeronautics).
+::: {.person-card}
+![](images/people/raul-rubio.jpg){fig-alt="Raul Rubio"}
 
-**Bachelor's.** Around thirty theses since 2022 on topology and shape optimization, metamaterials, dehomogenization, iterative solvers, automatic differentiation, machine learning and trajectory optimization. Some became papers (J. Geli on SIMP-ALL in 3D; B. Descalzi and A. Mañeru on buckling of columns, [IJSS 2026](https://www.sciencedirect.com/science/article/pii/S0020768326002775)) or won awards (A. Sorribas, Terrassa research fellowship; Y. Akhazzan, Ministry research-initiation grant). Most are on [UPCommons](https://upcommons.upc.edu/).
+**Dr. Raul Rubio Serrano** (2026)<br>
+Development and application of an EIFEM-based surrogate model for structural modelling, preconditioning and optimization<br>
+[With J. A. Hernández · now at UPC]{.meta}
+:::
+
+::: {.person-card}
+![](images/people/jose-antonio.jpg){fig-alt="José Antonio Torres"}
+
+**Dr. José Antonio Torres Lerma** (2026)<br>
+Additive manufacturing constraints in topology optimization using a perimeter functional and a null space algorithm<br>
+[With F. Otero · now postdoc at EPFL]{.meta}
+:::
+
+::: {.person-card}
+![](images/people/pedro-fernandes.jpg){fig-alt="Pedro Fernandes"}
+
+**Dr. Pedro Fernandes** (2022)<br>
+[Topology optimization of high-strain capable damage-tolerant composite structures](https://repositorio-aberto.up.pt/handle/10216/142595)<br>
+[With N. Correia and R. Pinto · INEGI, Universidade do Porto]{.meta}
+:::
+
+:::
+
+**Former PhD members.** Ton Creus Costa (hyperelastic metamaterials, with E. Comellas, 2024–25) and Juan Sebastián Castaño Franco (topological derivative for flexible materials, 2025).
+
+**Visitors and interns.** Giovanna Castello de Andrade (IME-USP, PhD stay on connectivity constraints, 2024–25), Giulio Renieri (Università di Modena e Reggio Emilia, Master thesis, 2025–26), Mohamed Esmail (TU Munich, Master thesis, 2024), Jules Fossey (internship, 2026–27).
+
+## Master's and Bachelor's theses
+
+Seventy theses since 2017, mostly at ESEIAAT (Aerospace Engineering) and now also at the Escola de Camins. Several became papers (J. Geli on SIMP-ALL in 3D; B. Descalzi and A. Mañeru on [buckling of columns](https://doi.org/10.1016/j.ijsolstr.2026.114105)) or won awards (A. J. Bertrán, Melosh Medal finalist 2026; A. Sorribas, Terrassa research fellowship; F. de la Fuente, best Master thesis in aeronautics). Most are on [UPCommons](https://upcommons.upc.edu/).
+
+{{< include _theses.md >}}
 
 ## Join us {#join-us}
 
@@ -54,7 +102,7 @@ Topology optimization with additive manufacturing constraints<br>
 
 ::: {.g-col-12 .g-col-md-4 .join-card}
 #### Postdocs
-I am happy to host and support applications to the [MSCA Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/) and similar programmes at CIMNE. I held one myself and know how much it changes a career. Write to me well before the September deadline with your CV and a research idea.
+I am happy to host and support applications to the [MSCA Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/) and similar programmes at CIMNE and UPC. I held one myself, and with Ester Comellas I teach a course on writing them. Write to me well before the September deadline with your CV and a research idea.
 :::
 
 ::: {.g-col-12 .g-col-md-4 .join-card}
@@ -69,13 +117,13 @@ Selection is by interest, not grades. Weekly 30-minute meetings, flexible schedu
 
 :::
 
-**Current thesis topics:**
+**Some current topics:**
 
-- Mechanical metamaterials for 3D printing (with TU Delft)
-- Motorcycle seat design with flexible lattices (with Asorcad)
-- Drone structures with generative design and 3D printing (with Reinforce 3D)
-- Optimal control of UAV trajectories
-- Navier–Stokes with hybridizable discontinuous Galerkin (HDG)
-- CNNs for satellite image analysis; satellite planning with deep reinforcement learning
+- Bistable and multistable metamaterials: design, simulation and 3D printing
+- Mechanical metamaterials for 3D printing
+- Design of a motorcycle seat with flexible lattices (with Asorcad)
+- Drone structures with generative design and 3D printing
+- Optimal control of UAV trajectories and autopilots (with Singular Aircraft)
+- Fast solvers: preconditioning, domain decomposition and machine learning
 
 Your own proposals are welcome. [Write to me](mailto:alex.ferrer@upc.edu?subject=Thesis%20or%20position%20enquiry) with a few lines about yourself and what interests you.

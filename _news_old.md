@@ -1,0 +1,175 @@
+
+- **19 Feb 2026** · Online meeting with Susanne Claus from Onera and Raul Rubio for possible future collaborations in optimization of lattice structures. Very nice meeting!
+- **18 Feb 2026** · Starting jointly with Gerard Morales to supervise two final undergraduate thesis on Autopilot and reinforcement learning.
+- **17 Feb 2026** · Meeting with Jesús Martinez, Rogelio Ortigosa and Javier Príncipe to explore developing new code on Gridap for Topology optimization.
+- **9 Feb 2026** · Antoine Laurain and Josue Diaz from Essen University is visiting us to continue working in the Flexion project. Nice discussion together, thanks for coming!
+- **4 Feb 2026** · Bernardo is defending his Master thesis on "Comparing different optimizers in Topology optimization". Congratulations Bernardo!
+- **4 Feb 2026** · Nil Heinz is defending his Master thesis on "Accelerating Buckling Modes Computation of Skin Panels via Machine Learning Methods". Very nice work Nil, congratulations!
+- **3 Feb 2026** · Starting our course on "Write winning proposals: A hands-on Marie Curie proposal writing course" with Ester Comellas. We are loving it!
+- **29 Jan 2026** · Abimael Campillo has defended his undergraduate final thesis on Real-Time Optimal Trajectory Generation for Fixed-Wing UAVs in Firefighting Missions via Numerical Integration and Constrained Optimization. Congratulations Abi!
+- **27 Jan 2026** · Accompanying Ester Comellas during the visit of the Aeronautical Engineering students to Singular Aircraft.
+- **21 Jan 2026** · New batteries design Horizon Europe proposal lead by IREC submitted. Thanks to all partners from your work.
+- **19 Jan 2026** · Giulio Renieri is defending his final Master thesis on Thermomechanical topology optimization for batteries. Very nice work!
+- **14 Jan 2026** · Ignacio Romero and Andres Méndez are visiting us and Samuel. Very nice to discuss about Optimal transport.
+- **13-16 Jan 2026** · Samuel Amstutz is visiting us. Discussing about Chambolle-Pock, optimal transport, plasticity and many different things. As always, Very nice to have you here!
+- **7-9 Jan 2026** · Attending to CRM workshop on Mathematical Foundations of Machine Learning: PDEs, Probability, and Dynamics. Very interesting!
+- **4 Jan 2026** · Our paper in reduced order model for Shells has been accepted. Thanks Xavi, Fermin and Francesc for your work. Starting the year with good news!
+
+### 2025
+
+- **23 Dec 2025** · Meeting at Singular Aircraft to advance the optimal trajectory project.
+- **19 Dec 2025** · Meeting with Gregoire Allaire to advance our paper on lattice structures.
+- **6 Dec 2025** · Meeting with Satlantis to explore a potential application for a space research project.
+- **5 Dec 2025** · Meeting with my friend Alberto Solis from the Universidad de Cádiz to explore new research topics.
+- **4 Dec 2025** · Interviewing Elias Cueto at the Universidad de Zaragoza to give visibility to our SEMNI community. Looking forward to posting the videos!
+- **3 Dec 2025** · Attending Xarfa2Market from CIM-UPC to learn about new trends in additive manufacturing.
+- **3 Dec 2025** · SEMNI Young Members meeting for new communication strategies.
+- **26–28 Nov 2025** · Visiting Ignacio Romero, David Portillo, and Andrés Mendez at UPM (Madrid) to discuss optimal transport and incremental variational schemes for nonlinear elasticity.
+- **20–21 Nov 2025** · Visiting Pablo Antolin and Raul Rubio, together with Joaquin Hernandez, at EPFL to advance in preconditioning and reduced order models for structural optimization.
+- **19 Nov 2025** · Attending the Diderot project meeting at BSC.
+- **18 Nov 2025** · Visit of the Singular team at CIMNE to explore future research projects.
+- **12 Nov 2025** · Meeting with Michael Kofler about latent spaces in reduced order models for lattice optimization.
+- **11 Nov 2025** · General meeting of the Executive Commission of SEMNI.
+- **7 Nov 2025** · Meeting with the Structural Analysis team of Airbus about preconditioning for large-scale structures.
+- **6–7 Nov 2025** · Visit of Luca Calatroni. Nice seminar and very interesting discussions about bi-level optimization.
+- **27-31 Oct 2025** · Attending to RICAM special semester on Shape and Topology optimization. Very nice workshop organized by Peter Gangl and Theodore Cherrière and very happy to see many friends.
+- **22 Oct 2025** · Preparing with Ester Comellas a new course for writing Marie Curie individual fellowships.
+- **17 Oct 2025** · Andres Mendez visiting UPC and CAMMS group and exchange about optimal transport algorithms.
+- **15 Oct 2025** · Meeting with Samuel Amstutz about Chambolle-Pock algorithm.
+- **14 Oct 2025** · Visiting Singular aircraft to continue advancing on optimal trajectory.
+- **8 Oct 2025** · Visiting BSC to explore new collaborations with the structural mechanics team Adrià Quintanas and Gerard Guillamet.
+- **6 Oct 2025** · Discussing connectivity constraints with Javier Principe.
+- **3 Oct 2025** · Exchanging with Jose Postigo about minimum length scale.
+- **1 Oct 2025** · Young SEMNI members meeting to discuss about new communication strategies for SEMNI.
+- **29 Sep 2025** · Exploring with CIMNE communication team ways to disseminate ESA project results.
+- **22-25 Sep 2025** · Visiting Antoine Laurain at Essen to advance in our Flexion project of Hyperelastic materials. Thanks Antoine for these wonderful days and discussions! :)
+- **22 Sep 2025** · Attending to the Xarfa AM days from CIM-UPC to discuss about new trends in AM.
+- **18 Sep 2025** · Attending to the AM Global Summit. Interesting news in the AM community.
+- **17 Sep 2025** · Restarting weekly CAMMS group meetings with Guilherme from the University of Porto, speaking on phase field and homogenization. Nice talk!
+- **16 Sep 2025** · Visiting Singular Aircraft factory.
+- **15 Sep 2025** · Kick-off of MMS project with Singular Aircraft, team formed by Gerard Morales, Pablo Urioste and Marc Lopez. Nice project!
+- **12 Sep 2025** · Meeting with S. Amstutz about potential visit.
+- **10 Sep 2025** · Andres begins his PhD supervised jointly with Ignacio Romero, looking forward to it.
+- **9 Sep 2025** · Juan Sebastian ends his PhD in Barcelona, we will miss you.
+- **8–11 Sep 2025** · Attending SIM-AM as mini-symposium organizer, spending time with collaborators G. Allaire and F. Feppon.
+- **5 Sep 2025** · Visit to Singular Aircraft for a future project on optimal UAV trajectories.
+- **4 Sep 2025** · Dinner with N. Van Goethem to discuss plasticity and fracture mechanics.
+- **2–5 Sep 2025** · Attending COMPLAS Conference.
+- **8 Aug 2025** · Our article Preconditioning iterative solvers via the Empirical Interscale Finite Element Method (EIFEM), written with R. Rubio and J.A. Hernández, appeared in Computer Methods in Applied Mechanics and Engineering. Thanks for your work!
+- **29 Jul 2025** · Meeting on restructuring the MUEA program.
+- **25 Jul 2025** · Meeting with Augusto Romero on multimaterial and perimeter.
+- **24 Jul 2025** · Meeting with Abel Pardo from Airbus on potential collaboration in ML as preconditioning.
+- **18 Jul 2025** · Meeting for SEMNIJ Young Conference on potential dissemination activities.
+- **17 Jul 2025** · Meeting with Giulio Renieri and Giovanna on topology optimization for batteries.
+- **16 Jul 2025** · PhD thesis defense of Raul Bravo, congratulations for your PhD.
+- **12 Jul 2025** · Visit of Pablo Antolín to discuss preconditioning and ROM.
+- **11 Jul 2025** · Meeting with Sebastian Giusti about perimeter implementation.
+- **10–11 Jul 2025** · MATCOM Conference, serving on the scientific committee, ending with a dinner at Fabra Observatory.
+- **7–10 Jul 2025** · ESMC Congress, organizing mini-symposium on topology optimization with F. Jouve and	exchanging interesting ideas with K. Sturm and David Portillo.
+- **27 Jun 2025** · Meeting on Machine Learning for Open Arms project with X. Martinez and Joel Sendra.
+- **24 Jun 2025** · New meeting with Antoine Laurain for Flexion project.
+- **21 Jun 2025** · Giulio Renieri from the University of Modena joins the group to start his Master’s thesis.
+- **20 Jun 2025** · New visit to Singular Aircraft.
+- **18 Jun 2025** · Published together with G. Villalta and F. Otero the work Phase-field modeling of fracture via homogenization in the International Journal of Fracture.
+- **17 Jun 2025** · Meeting with Gregoire Allaire to speak about future collaborations with Jose Antonio Torres Lerma.
+- **16 Jun 2025** · Visiting Singular Aircraft for potential collaborations in optimal trajectories.
+- **13 Jun 2025** · Visiting Javier Principe to speak about Topology optimization.
+- **10 Jun 2025** · Meeting with Miguel Ortiz on homogenization.
+- **9–11 Jun 2025** · Attending Admos Conference as organizer of a mini-symposium.
+- **5 Jun 2025** · Meeting with Sateliot about potential collaborations.
+- **4–6 Jun 2025** · Attending M2P conference and presenting on relations between topology optimization and fracture mechanics.
+- **27 May 2025** · Meeting for MSCA course planning at UPC.
+- **26 May 2025** · Meeting with Asorcad for potential future collaborations .
+- **20 May 2025** · Meeting with Miguel Ortiz on preconditioning and reduced order models.
+- **16 May 2025** · Meeting with Samuel Amstutz and Nicolas Van Goethem on plasticity.
+- **9 May 2025** · Visit to Javier Principe to exchange ideas on topology optimization and additive manufacturing.
+- **25 Apr 2025** · Meeting on restructuring the MUEA master’s program at UPC.
+- **24 Apr 2025** · EU-LAC project on topology optimization for batteries.
+- **22 Apr 2025** · Meeting with Inegi team on TopSat project progress.
+- **9 Apr 2025** · Attending Advanced Factories event on topology optimization and additive manufacturing.
+- **8 Apr 2025** · Visiting Asorcad company to explore potential collaborations.
+- **31 Mar 2025** · Patrick Farrell visiting us at CIMNE and giving a talk, happy to have you here!
+- **20 Mar 2025** · Attending and giving a talk at New Frontiers on Homogenization and Fractional laplacian conference at CRM on dehomogenization.
+- **19 Mar 2025** · Gabriel Barbat giving a talk on phase field and continuum damage at CAMMS.
+- **18 Mar 2025** · Attending to the Reading Group on Numerical Analysis at University of Oxford.
+- **12 Mar 2025** · Planning meeting for upcoming MSCA courses at UPC.
+- **12 Mar 2025** · Meeting with Antoine Laurain about Flexion project on topology for hyperelasticity.
+- **11 Mar 2025** · Giving a talk about the design of CubeSat with topology optimization at Secpho.
+- **10 Mar 2025** · Exploring CubeSat project with Miquel Sureda for topology optimization.
+- **3–6 Mar 2025** · Visiting the Composites material Congress JEC World 2025 at Paris.
+- **1 Mar 2025** · Juan Sebastián starts his PhD in Topology Optimization for Hyperelasticity. Good luck!
+- **25 Feb 2025** · Planning meeting for CAMMS workshop.
+- **17 Feb 2025** · Meeting with David Adrover from Leitat about topology optimization and 3D printing.
+- **12 Feb 2025** · Gerard Villalta presenting at Café CIMNE about Phase field.
+- **7 Feb 2025** · Jury of final undergraduate thesis at ESEIAAT UPC.
+- **7 Feb 2025** · Research days at Physics department at UPC.
+- **5 Feb 2025** · Meeting with Rogelio Ortigosa and Jesus Martinez Frutos to discuss topology optimization for hyperelasticity.
+- **30 Jan 2025** · Attending to the GIMC-SEMNI workshop at FNB to foster new collaborations between SEMNI and GIMC.
+- **27 Jan 2025** · Selected as a member of the executive commission of SEMNI, looking forward!
+- **22 Jan 2025** · Raul Rubio is giving a seminar about Preconditioning via Reduced order models at LaCàN.
+- **21 Jan 2025** · Kick-off meeting of TopSat project jointly with ESA and our colleagues from Inegi.
+- **13-17 Jan 2025** · Visiting Jesús Martinez and Rogelio Ortigosa from Multisimo team at University Politècnica of Cartagena for further collaboration in Hyperelasticity.
+- **9-10 Jan 2025** · Augusto Romero is visiting us to discuss about multimaterial topology optimization. Nice talk and thanks for coming.
+- **9 Jan 2025** · Discussing with CIM about Swan and future ideas for collaboration.
+- **8 Jan 2025** · Visit from Malena Sabaté is visiting us to discuss about recycling and preconditioning.
+- **7 Jan 2025** · Paper submitted: "Phase-field modeling of fracture via homogenization" jointly with F. Otero and G. Villalta
+
+### 2024
+
+- **22 Dec 2024** · Exchanging with Michael Gfrerer join interests in Topological derivative.
+- **21 Dec 2024** · Exploring new teaching methodologies at ESEIAAT for Flight mechanics and other lectures in the Aeronautical department.
+- **18 Dec 2024** · Visiting CIM, an advanced 3D printing lab at UPC with a lot of research interests in common.
+- **17 Dec 2024** · Visiting Asorcad to explore new Topology optimization tools for their designs.
+- **9 Dec 2024** · Our paper on "Global length and overhang control for level set and density approaches via perimeter minimization" has been accepted and will be published at IJNME. Thanks J. A. Torres and F. Otero for your work!
+- **6 Dec 2024** · Travelling to Avignon for one week to visit my mentor Samuel Amstutz! Really nice to be back to Avignon and to exchange new research ideas with Samuel!
+- **27 Nov 2024** · Meeting with Singular Aircraft for potential collaboration in composite material design, topology optimization, flight trajectory optimization and hydrofoil design. Thanks Ester for making it possible!
+- **26 Nov 2024** · Meeting with Peter Gangl in Barcelona to discuss about Topology optimization and many other topics. Very interesting!
+- **15 Nov 2024** · Starting teaching ENIA at ESEIAAT (UPC).
+- **15 Nov 2024** · First experimental campaign at FNB for gathering useful data to train our ML model in the context of our OPEN ARMS project.
+- **12 Nov 2024** · Exchanging with M. Giacomini and P. Diez ideas about optimal transport techniques.
+- **6 Nov 2024** · Exploring jointly with J. Mancipar and J. Jimenez from Transfer of Technology department at CIMNE possible industrial paths of our CAMMS group.
+- **5 Nov 2024** · Attending to the eight sessions course of Gamma convergence at CRM by Alberto Maione.  Let's see if I finally understand the topic! :)
+- **30 Oct 2024** · Attending to the interesting seminar of Prof. Michael Ortiz about quantum computational mechanics.
+- **29 Oct 2024** · Our OSIP project for ESA, entitled "TopSat: "Ultralightweight CubeSat chassis enabled by anisotropic topology optimization of composite materials" has been approved. Starting 1st of January, looking forward!
+- **24 Oct 2024** · Presenting our research lines to AVIC INTL for potential research collaboration.
+- **18 Oct 2024** · Pau Climent has been awarded a one-year research project by the Spanish Ministry of Education with us on the design of materials via neuronal networks. Congratulations!
+- **16 Oct 2024** · Prof. Javier Principe is visiting us to discuss about preconditioning through model order reduction jointly with Raul Rubio and J. Hernandez.
+- **15 Oct 2024** · Our project Flexion: Design of FLEXible materials and structures via shape and topology optimizatION  has been approved! This is a joint project between the Spanish and German research agency AEI-DFG. Starting on 1st of January with Antoine Laurain.  Looking forward!
+- **14 Oct 2024** · Member of the Jury responsible for choosing external faculty members for our Physics Department.
+- **10 Oct 2024** · Visiting Prof A. Rodriguez for discussing about Phase field models in fracture mechanics.
+- **1 Oct 2024** · Organising the Math-SOMMA junior meeting at CRM. Very enjoyable experience with young mathematicians.
+- **1 Oct 2024** · Giovanna Castello is doing with us her PhD stage in the topic of connectivity constraints for Topology optimization until 31st of March. Welcome Giovanna!
+- **25 Sep 2024** · Visiting Prof. Javier Principe to discuss about Topology optimization and connectivity constraints.
+- **24 Sep 2024** · Examiner of the PhD thesis (Connor Nicholas Mallon)of the University of Monash in Topology Optimization
+- **20 Sep 2024** · Our TopSat project selected for the second round of OSIP project for ESA with our colleagues at Inegi.
+- **13 Sep 2024** · Starting our CAMMS meetings at FNB.
+- **9 Sep 2024** · Starting our weekly Swan meetings.
+- **9 Sep 2024** · Mohamed Esmail is visiting our group to develop his final Master thesis related with new nonlinear filters jointly with J. Torres. Welcome!
+- **25 Jul 2024** · Good news! TOMAT project (Spanish national project) has been awarded. The idea is to develop new topology optimization tools for hyperelastic and composite materials.
+- **23 Jul 2024** · Visiting David Ruiz Garcia at Universidad Castilla la Mancha (Toledo) to discuss about Topology optimization and connectivity constraints.
+- **17-19 Jul 2024** · Visiting Israel Garcia at Universidad de Sevilla to discuss about coupled criteria, phase field, fracture mechanics and others. Very nice days, always happy to be back to Sevilla!
+- **16 Jul 2024** · Starting our exciting research project for Open Arms, developed at FNB (UPC) and leaded by X. Martinez.
+- **15 Jul 2024** · Arnau Pena is defending his final Master thesis. Congratulations!
+- **15 Jul 2024** · Joel Carrasco is defending his final Master thesis. Congratulations!
+- **12 Jul 2024** · Attending to Physics department annual meeting.
+- **11 Jul 2024** · Attending with all CAMMS group to the Amade days.
+- **9 Jul 2024** · Attending to the Physics department teaching days.
+- **8 Jul 2024** · Mario Fernández presents his final undergraduate project.
+- **8 Jul 2024** · Pau Cornudella presents his final undergraduate project
+- **8 Jul 2024** · Joan Vives presents his final undergraduate project
+- **8 Jul 2024** · Rosa Galán presents her final undergraduate project.
+- **8 Jul 2024** · Gerard Martí presents his final undergraduate project.
+- **8 Jul 2024** · Daniel Colas presents his final undergraduate project.
+- **8 Jul 2024** · Gerard Fortuny presents his final undergraduate project.
+- **5 Jul 2024** · R. Rubio is defending his mid-term PhD thesis.
+- **5 Jul 2024** · J. Torres is defending his mid-term PhD thesis.
+- **1 Jul 2024** · Ton Creus is starting his PhD, bonne courage!
+- **26 Jun 2024** · Ton Creus has defended his Master thesis. Congratulations!
+- **19 Jun 2024** · Meeting M. Giacomini to discuss about preconditioning and ROM jointly with R.Rubio and J.Hernandez.
+- **12 Jun 2024** · Attending to the research seminar of LaCàN at UPC.
+- **3-7 Jun 2024** · Attending to ECCOMAS (Lisbon) to disseminate dehomogenization results developed jointly with G.Allaire, P. Geoffroy. Also presenting last developments with R. Rubio, J. Torres, G.Villalta. O. Schwahofer.
+- **7-9 May 2024** · Attending to Newfrac conference (Porto) with F. Otero and G.Villalta to disseminate some first phase-field results.
+- **1 May 2024** · Starting to teach ENIA at ESEIAAT (UPC).
+- **18 Apr 2024** · Starting teaching Hypersonic aerodynamics at ESEIAAT (UPC)
+- **09 Apr 2024** · Attending to the Advanced Factories conference.
+- **09 Apr 2024** · Starting this news section.

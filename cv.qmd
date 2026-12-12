@@ -4,48 +4,95 @@ title: "Curriculum vitae"
 
 ## Positions
 
-- **Associate Professor**, Universitat Politècnica de Catalunya. Escola de Camins, Dept. of Civil and Environmental Engineering, Applied Mathematics and Statistics section. Associate Professor since 2023, previously in the Dept. of Physics (ESEIAAT); Serra Húnter lecturer 2021–2023.
-- **Researcher**, CIMNE, CAMMS group, and Deep Learning Team.
-- **Sponsored researcher**, Mathematical Institute, University of Oxford, 2022–2023.
-- **Marie Skłodowska-Curie fellow**, CMAP, École Polytechnique, with G. Allaire, 2018–2021.
-- **Postdoctoral researcher**, FEMPAR group, HPC for topology optimization.
-- **Adjunct lecturer**, UPC, 2015–2018.
+- **Associate Professor** (Professor Agregat, permanent), Universitat Politècnica de Catalunya, since Sep 2023. Department of Civil and Environmental Engineering (DECA), Applied Mathematics and Statistics section, Escola de Camins, since Sep 2026; previously Department of Physics, Aeronautics section (ESEIAAT).
+- **Member of [LaCàN](https://www.lacan.upc.edu/)** (Laboratori de Càlcul Numèric, UPC), since 2026.
+- **Researcher at CIMNE**, CAMMS group, since 2021; also with the CIMNE Deep Learning Team.
+- **Serra Húnter Lecturer**, UPC, Department of Physics, 2021–2023.
+- **Sponsored researcher**, Mathematical Institute, University of Oxford, with P. Farrell, 2022–2023 (Ministerio de Universidades, NextGenerationEU).
+- **Marie Skłodowska-Curie fellow**, CMAP, École Polytechnique, with G. Allaire, 2019–2021.
+- **TecnioSpring Marie Curie COFUND fellow**, 2018–2019.
+- **Postdoctoral researcher**, LSSC/FEMPAR group (S. Badia), UPC, HPC for topology optimization, 2017–2018.
+- **Adjunct lecturer** (Profesor Associat), UPC, 2015–2018.
+- **Predoctoral researcher**, CIMNE, FPI fellow, 2011–2017.
 
 ## Education
 
-- **PhD in Computational Mechanics**, UPC, 2017. Multiscale topology optimization ([thesis](https://futur.upc.edu/21128683)).
+- **PhD in Computational Mechanics**, UPC, 2017, cum laude, European Doctorate. Multiscale topology optimization, supervised by J. Oliver and J. C. Cante ([thesis](https://futur.upc.edu/21128683)). Research stay with S. Amstutz, Université d'Avignon, 2016.
+- **MSc in Personal Development and Leadership**, Universitat de Barcelona, 2016.
+- **Aeronautical Engineering**, Universidad de Sevilla, 2011.
 
 ## Grants {#grants}
 
-As principal investigator: FLEXION (MCIU, 2024–2027), TOMAT (MCIU, 2024–2027), Mission Management System (Singular Aircraft, 2025–2027), TopSat (ESA OSIP, 2025–2026), Shape optimization considering bifurcations (Ministerio de Universidades, Oxford stay, 2022–2023), MADAM (MSCA IF 833092, 2019–2021), MAD4AM (MSCA COFUND TecnioSpring, 2018–2019).
+**As principal investigator.**
 
-As researcher: Open Arms Uno energy optimization (UPC, 2023–), FIBREGY and FIBRE4YARDS (H2020, 2021–2024), SOFCAST (2019–2022), ROM (2012–2014, 2019–2022), SOFIA (French AM consortium, 2018–2021), SHAPO (ANR, 2018–2020), ExaQUte (H2020 FET, 2017–2021), COMP-DES-MAT (ERC AdG, 2014–2018).
+- FLEXION, AEI–DFG bilateral (PCI2024-155060-2), with A. Laurain, 2024–2027.
+- TOMAT, MCIU/AEI (PID2023-153213NA-I00), with F. Otero, 2024–2027.
+- Singular Aircraft, mission management and trajectory optimization (MMS and second phase, within a CDTI pre-commercial procurement), co-PI with E. Comellas and F. Otero, 2025–2027.
+- Nucleus-0, Singular Power, work package coordinator, 2026.
+- Exclusive know-how licence to Addicraft, co-PI with F. Otero, 2026.
+- TopSat, ESA OSIP, co-PI and CIMNE lead (PI P. Fernandes, INEGI), 2025–2026.
+- ShapeBif, Ministerio de Universidades (NextGenerationEU), Oxford stay, 2022–2023.
+- MADAM, MSCA Individual Fellowship 833092, 2019–2021.
+- MAD4AM, TecnioSpring PLUS Marie Curie COFUND, 2018–2019.
 
-## Awards
+**As supervisor of fellowships.** SALVE, MSCA Postdoctoral Fellowship (F. Ramírez), 2027–2029; IRMA, MSCA Postdoctoral Fellowship (M. Sorrenti, with X. Martínez), 2025–2027.
 
+**As researcher.** Open Arms Uno energy optimization (UPC, 2023–), FIBREGY and FIBRE4YARDS (H2020, 2021–2024), SOFCAST (RTI2018-096898-B-I00, 2019–2022), ROM (2012–2014, 2019–2022), SOFIA (French AM consortium, 2018–2021), SHAPO (ANR-18-CE40-0013, 2018–2020), ExaQUte (H2020 FET 800898, 2017–2021), COMP-DES-MAT (ERC Advanced Grant, 2014–2018).
+
+## Awards and distinctions
+
+- Supervisor of a finalist of the Robert J. Melosh Medal Competition (A. J. Bertrán), Duke University, 2026.
 - R3 certification as established researcher, Spanish State Research Agency, 2023.
 - IV UPC Social Commitment Award, Open Arms Uno project, 2023.
-- Serra Húnter fellowship, 2021–2025.
-- Marie Skłodowska-Curie Individual Fellowship, 2019; Hadamard fellowship, 2018 (declined); TecnioSpring COFUND fellowship, 2018.
+- AQU research accreditation (Professor Agregat), 2021.
+- Serra Húnter fellowship, 2021.
+- Marie Skłodowska-Curie Individual Fellowship, 2019; Hadamard fellowship, 2018 (declined); TecnioSpring COFUND fellowship, 2018; FPI fellowship, 2012.
 - SIMP-ALL among the top-10 most downloaded papers of IJNME, 2018 and 2020.
-- Supervisor of the second-prize best Master's thesis in aeronautics, 2018.
+- JEC Innovation Award 2024 to the FIBRE4YARDS consortium.
+- Supervisor of the second-prize best Master's thesis in aeronautics (COIAE), 2018.
+- Nominated by the Physics Department for the UPC teaching innovation award, 2017.
 
 ## Selected invited talks
 
+- **Keynote**, MECOM 2021, Argentine Congress on Computational Mechanics (online). [Video](https://www.youtube.com/watch?v=byX-h1FdMdQ)
 - RICAM Special Semester on design optimization, Linz, 2025.
+- 1st GIMC–SEMNI joint workshop, Barcelona, 2025: *Dehomogenization of spatially varying complex materials*.
+- New Frontiers in Homogenization and the Fractional Laplacian, CRM, Barcelona, 2025.
 - *Structural optimization: past and recent advances.* TU Wien, JKU Linz and Oxford PDE group, 2023.
-- *Dehomogenization: a new technique for multiscale topology optimization.* Numerical Analysis Group, Oxford, 2023.
+- *Dehomogenization: a new technique for multiscale topology optimization.* Numerical Analysis Group, Oxford, 2023; Coffee Seminar, The Queen's College, Oxford, 2023.
 - ICIAM, Tokyo, 2023; A 3 × 60 tour of optimal design, Autrans, 2024; Math to Product, Valencia, 2025.
-- ANR-SHAPO Shape Optimization days, Grenoble, 2018; CMAP seminar, École Polytechnique, 2018.
+- MS122, WCCM-ECCOMAS 2020 (online, 2021).
+- ANR-SHAPO Shape Optimization days, Grenoble, 2018; CMAP seminar, École Polytechnique, 2018; SOFIA academic workshop, 2018.
+- Seminars at Universidad de Castilla-La Mancha (2017), Universidade de Lisboa (2017) and Université d'Avignon (2016).
 
-Over forty conference talks since 2015, at ECCOMAS, WCCM, WCSMO, SIM-AM, COMPLAS, CMN and others.
+Over forty conference talks since 2015 (ECCOMAS, WCCM, WCSMO, SIM-AM, COMPLAS, CMN, ESMC, EUCCO and others).
 
-## Organization and service
+## PhD juries and evaluation panels
 
-- **HyperTop 2026**, workshop on hyperelastic shape and topology optimization, CIMNE, 2026.
-- **LaCàN seminar series**, UPC, co-organizer from 2027.
-- Mini-symposia on shape and topology optimization at ESMC, SIM-AM, ADMOS, ECCOMAS, CMN, M2P, SIAM MS and PGMO, 2018–2025.
-- Scientific organizer, MATCOMP 2025 and CIMNE Summer School on Machine Learning 2022.
-- Expert reviewer for the European Commission (MSCA Postdoctoral Fellowships).
-- Referee for CMAME, IJNME, SMO, MMAS, AES, JSV and FEAD.
-- Member of SEMNI, IACM and ISSMO.
+- PhD committee, G. Castello de Andrade, IME-USP, São Paulo, 2026.
+- PhD committee, G. Boscolo, Università di Padova–UPC, 2026–27.
+- Secretary of the PhD jury of Z. Dar, UPC, 2026; PhD jury of R. Bravo, UPC, 2025; PhD committees at UPC and UPM, 2026.
+- External PhD examiner, C. N. Mallon, Monash University, 2024.
+- Research-plan evaluation panels, UPC Applied Mathematics PhD programme, 2024–2026.
+- Expert evaluator for the European Commission (MSCA Postdoctoral Fellowships, since 2022) and the Spanish State Research Agency (AEI, since 2025).
+
+## Organization
+
+- **HyperTop 2026**, workshop on hyperelastic shape and topology optimization, CIMNE, Barcelona, 2026.
+- **LaCàN seminar series**, UPC and CIMNE, co-organizer with M. Giacomini, from 2027.
+- Mini-symposia on shape and topology optimization at ESMC 2027 (with F. Jouve), SIM-AM 2025, ESMC 2025 (with F. Jouve), ADMOS 2025, ECCOMAS 2024, CMN 2024, SIM-AM 2023, M2P 2023, SIAM MS 2020/21, PGMO Days 2019–2020 and CMN 2018.
+- Organizing committee, Math-SOMMa Junior Meeting, CRM, Barcelona, 2024.
+- Scientific committees: MATCOMP 2025, JOFA 4 (Paris, 2019), 22nd UPC final bachelor project award (2021).
+- Scientific organizer of the CIMNE Summer School on Machine Learning, 2022.
+
+## Service and memberships
+
+- **Executive Commission of SEMNI** (Spanish Society for Numerical Methods in Engineering), since 2025: award committees and liaison with the young members (SEMNIj), including a video-interview series.
+- Co-instructor with E. Comellas of the *Write winning proposals* MSCA course, UPC Doctoral School, since 2026.
+- UPC faculty-selection committees and the MUEA master's restructuring.
+- Referee for CMAME, IJNME, SMO, SICON, Mathematics and Mechanics of Solids, MMAS, Mathematics and Computers in Simulation, Applied Mathematical Modelling, Comptes Rendus Mécanique, Composite Structures, AES, JSV, FEAD and SN Applied Sciences.
+- Member of SEMNI, IACM and ISSMO (since 2016).
+
+## Software
+
+- Creator and lead developer of [Swan](https://github.com/SwanLab/Swan), an open-source MATLAB topology optimization laboratory (since 2017, more than 30 contributors).
