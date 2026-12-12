@@ -2,3 +2,5 @@
 _site/
 *_files/
 .DS_Store
+/media/
+tools/__pycache__/

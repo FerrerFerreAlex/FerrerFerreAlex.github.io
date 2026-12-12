@@ -86,7 +86,7 @@ figcaption { font-size: .88rem; color: #666; font-family: $font-family-sans-seri
 .sim-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .6rem; margin-bottom: 1rem; }
 .sim-grid p { margin: 0; }
 .sim-grid figure { margin: 0; }
-.sim-grid img { width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 4px; background: #f3f6f8; }
+.sim-grid img, .sim-grid video { width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 4px; background: #f3f6f8; display: block; }
 .sim-grid figcaption { font-size: .75rem; margin-top: .2rem; }
 
 /* people */
@@ -170,4 +170,4 @@ video.media-fixed { width: 100%; aspect-ratio: 16/10; object-fit: contain; backg
 .design-row img { width: 100%; aspect-ratio: 16/9; object-fit: contain; background: #fff; }
 .g-col-md-5 img, .g-col-md-5 video { max-height: 340px; width: 100%; object-fit: contain; }
 .g-col-md-5 .grid img { aspect-ratio: 1/1; object-fit: contain; background: #fff; max-height: none; }
-.sim-grid img { object-fit: contain; background: #fff; border: 1px solid #eee; }
+.sim-grid img, .sim-grid video { object-fit: contain; background: #fff; border: 1px solid #eee; }

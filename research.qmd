@@ -101,6 +101,7 @@ Simulations and prototypes (click to enlarge)
 
 {{< include _sims_multistable.md >}}
 
+
 ## Architected materials {#materials}
 
 ::: {.grid}
@@ -126,6 +127,7 @@ Simulations and prototypes (click to enlarge)
 :::
 
 {{< include _sims_materials.md >}}
+
 
 ## Multiscale design and fast solvers {#multiscale}
 
@@ -199,6 +201,7 @@ Simulations and prototypes (click to enlarge)
 
 {{< include _sims_multiscale.md >}}
 
+
 ## Shape and topology optimization {#topopt}
 
 ::: {.grid}
@@ -262,11 +265,49 @@ The same 3D cantilever optimized for compliance alone, and with total or relativ
 :::
 :::
 
+### Designing for 3D printing
+
+Overhangs need support material, so we penalize them directly in the optimization through an anisotropic perimeter and a null-space algorithm that handles many constraints at once. The designs become self-supporting without post-processing (PhD thesis of J. A. Torres, with F. Otero; [IJNME 2025](https://doi.org/10.1002/nme.7662), [SMO 2026](https://link.springer.com/article/10.1007/s00158-026-04338-2)).
+
+::: {.grid .tile-square}
+::: {.g-col-6 .g-col-md-4}
+![Dome, printed downwards.](images/am/am-dome-down.gif){group="am" loading="lazy"}
+:::
+::: {.g-col-6 .g-col-md-4}
+![Same dome, printed upwards.](images/am/am-dome-up.gif){group="am" loading="lazy"}
+:::
+::: {.g-col-6 .g-col-md-4}
+![Overhang-free bridge.](images/am/am-bridge-overhang.gif){group="am" loading="lazy"}
+:::
+::: {.g-col-6 .g-col-md-4}
+![Table under overhang control.](images/am/am-table.gif){group="am" loading="lazy"}
+:::
+::: {.g-col-6 .g-col-md-4}
+![Plate, top view.](images/am/am-plate-top.gif){group="am" loading="lazy"}
+:::
+::: {.g-col-6 .g-col-md-4}
+![Cantilever with build direction.](images/am/am-cantilever.gif){group="am" loading="lazy"}
+:::
+:::
+
+::: {.grid .tile-43}
+::: {.g-col-12 .g-col-md-4}
+![Self-supporting design, rendered.](images/am/am-render-1.jpg){group="am" loading="lazy"}
+:::
+::: {.g-col-12 .g-col-md-4}
+![Another view.](images/am/am-render-2.jpg){group="am" loading="lazy"}
+:::
+::: {.g-col-12 .g-col-md-4}
+![Printed parts for different overhang angles.](images/am/am-printed-angles.jpg){group="am" loading="lazy"}
+:::
+:::
+
 ::: {.sims-label}
 Simulations and prototypes (click to enlarge)
 :::
 
 {{< include _sims_topopt.md >}}
+
 
 ## Explore in 3D {#explore-3d}
 
