@@ -86,6 +86,8 @@ ORGANIZED = [
 
 # (date, key, event, url, place, title, presenter)
 GROUP = [
+    ("1 Jul 2026", 202607, "ICMAMS 2026, 5th International Conference on Mechanics of Advanced Materials and Structures", "", "Toulouse, France", "Geometric control of anisotropy in periodic microstructures via area-preserving lattice deformation", "G. Mendonça Nunes, with F. Otero"),
+    ("5 Jun 2025", 202506, "CFRAC 2025, Computational Modelling of Fracture and Failure of Materials and Structures", "", "Porto, Portugal", "Enhanced phase-field model: parametrization of void inclusion for material degradation", "G. Villalta, with F. Otero"),
     ("19–24 Jul 2026", 202607, "WCCM-ECCOMAS 2026", "https://wccm-eccomas2026.org/", "Munich, Germany", "Orientation-dependent degradation for anisotropic phase-field fracture", "G. Villalta, with F. Otero"),
     ("19–24 Jul 2026", 202607, "WCCM-ECCOMAS 2026", "https://wccm-eccomas2026.org/", "Munich, Germany", "EIFEM as a new preconditioning technique for large scale lattice simulation and optimization", "R. Rubio, with J. A. Hernández and P. Antolín"),
     ("19–24 Jul 2026", 202607, "WCCM-ECCOMAS 2026", "https://wccm-eccomas2026.org/", "Munich, Germany", "Topology optimization with approximated constraints on multi-interface stiffness matrices", "J. A. Torres, with F. Otero"),

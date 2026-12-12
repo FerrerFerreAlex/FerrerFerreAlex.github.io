@@ -41,6 +41,7 @@
 - **8 Oct 2025** · Visiting [BSC](https://www.bsc.es/es) to explore new collaborations with the structural mechanics team [Adrià Quintanas](https://www.bsc.es/quintanas-adria) and [Gerard Guillamet](https://www.bsc.es/es/guillamet-busquets-gerard).
 - **6 Oct 2025** · Discussing connectivity constraints with [Javier Príncipe](https://scholar.google.com/citations?user=JGxTonUAAAAJ&hl=es).
 - **3 Oct 2025** · Exchanging with [Jose Postigo](https://www.ehu.eus/en/web/optitrans/members/postigo) about minimum length scale.
+- **Oct 2025** · [José Antonio Torres](group.qmd) starts a research stay with [Grégoire Allaire](http://www.cmap.polytechnique.fr/~allaire/) at CMAP, École Polytechnique, until February 2026.
 - **1 Oct 2025** · Young [SEMNI](https://semni.org/) members meeting to discuss about new communication strategies for [SEMNI](https://semni.org/).
 - **29 Sep 2025** · Exploring with [CIMNE](https://cimne.com/es/) communication team ways to disseminate [ESA](https://www.esa.int/Space_in_Member_States/Spain) project results.
 - **22–25 Sep 2025** · Visiting [Antoine Laurain](https://www.antoinelaurain.com/) at Essen to advance in our [Flexion project](https://cimne.com/es/investigacion/projects/) of Hyperelastic materials. Thanks Antoine for these wonderful days and discussions! :)
@@ -50,6 +51,7 @@
 - **16 Sep 2025** · Visiting [Singular Aircraft](https://singularaircraft.com/en) factory.
 - **15 Sep 2025** · Kick-off of MMS project with [Singular Aircraft](https://singularaircraft.com/en), team formed by Gerard Morales, Pablo Urioste and Marc López. Nice project!
 - **12 Sep 2025** · Meeting with [S. Amstutz](https://samuelamstutz.wordpress.com/) about potential visit.
+- **Sep 2025** · [Raul Rubio](group.qmd) starts a research stay at [EPFL](https://www.epfl.ch/en/) with [Pablo Antolín](https://people.epfl.ch/pablo.antolin).
 - **10 Sep 2025** · Andres begins his PhD supervised jointly with [Ignacio Romero](https://materiales.imdea.org/people/ignacio-romero/), looking forward to it.
 - **9 Sep 2025** · Juan Sebastian ends his PhD in Barcelona, we will miss you.
 - **8–11 Sep 2025** · Attending SIM-AM as mini-symposium organizer, spending time with collaborators [G. Allaire](http://www.cmap.polytechnique.fr/~allaire/) and [F. Feppon](https://people.cs.kuleuven.be/~florian.feppon/).
@@ -86,6 +88,7 @@
 - **9 May 2025** · Visit to [Javier Príncipe](https://scholar.google.com/citations?user=JGxTonUAAAAJ&hl=es) to exchange ideas on topology optimization and additive manufacturing.
 - **25 Apr 2025** · Meeting on restructuring the [MUEA](https://eseiaat.upc.edu/ca/estudis/estudis-en-enginyeria-aeroespacial/master-universitari-en-enginyeria-aeronautica) master’s program at UPC.
 - **24 Apr 2025** · [EU-LAC](https://eucelac-platform.eu/joint-actions/calls/5th-eu-lac-joint-call-sti-2025) project on topology optimization for batteries.
+- **24 Apr 2025** · Visit of the Catalan *consellera* to CIMNE. Raul, Gerard and Gabriel showed her a bridge designed with topology optimization, in front of our whiteboard full of formulas.
 - **22 Apr 2025** · Meeting with [Inegi](https://www.inegi.pt/en/) team on TopSat project progress.
 - **9 Apr 2025** · Attending [Advanced Factories](https://www.advancedmanufacturingbarcelona.com/razones-de-por-que-visitar/?actioncode=100200) event on topology optimization and additive manufacturing.
 - **8 Apr 2025** · Visiting [Asorcad](https://www.asorcad.es/) company to explore potential collaborations.
@@ -145,6 +148,7 @@
 - **25 Sep 2024** · Visiting [Prof. Javier Príncipe](https://scholar.google.es/citations?user=JGxTonUAAAAJ) to discuss about Topology optimization and connectivity constraints.
 - **24 Sep 2024** · Examiner of the [PhD thesis](https://bridges.monash.edu/articles/thesis/Multi-physics_Topology_Optimization_with_Applications_to_Swing_Adsorption_Systems/27927147) (Connor Nicholas Mallon) of the [University of Monash](https://www.monash.edu/) in Topology Optimization
 - **20 Sep 2024** · Our TopSat project selected for the second round of OSIP project for [ESA](https://www.esa.int/) with our colleagues at [Inegi](https://www.inegi.pt/en/).
+- **18 Sep 2024** · Short talk at the CIMNE AI Coffee Talk.
 - **13 Sep 2024** · Starting our [CAMMS](https://cimne.com/research/research-clusters/aeronautical-marine-automotive-and-energy-engineering/composites-and-advanced-materials-for-multifunctional-structures/) meetings at FNB.
 - **9 Sep 2024** · Starting our weekly [Swan](https://swanlab.github.io/Swan/) meetings.
 - **9 Sep 2024** · Mohamed Esmail is visiting our group to develop his final Master thesis related with new nonlinear filters jointly with J. Torres. Welcome!
@@ -177,3 +181,4 @@
 - **18 Apr 2024** · Starting teaching [Hypersonic aerodynamics](https://www.upc.edu/content/grau/guiadocent/pdf/en/205126?_gl=1*1q56jex*_ga*MzYwODg0OTEzLjE3MjE4OTUwOTE.*_ga_P80Z250TEZ*MTcyNjcyNjU5OS41LjAuMTcyNjcyNjU5OS42MC4wLjA.) at ESEIAAT (UPC)
 - **9 Apr 2024** · Attending the [Advanced Factories conference](https://www.advancedfactories.com/en/).
 - **9 Apr 2024** · Starting this news section.
+- **Oct 2023** · Visiting the [IAM3DHub](https://www.iam3dhub.org/) additive manufacturing facilities at Leitat with the PhD students working on additive manufacturing.
