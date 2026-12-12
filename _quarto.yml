@@ -7,6 +7,7 @@ project:
     - "images/sims/**/*.jpg"
     - "images/bistable/*.jpg"
     - "images/stress/*.jpg"
+    - "images/trajectories/*.jpg"
     - "files/**"
     - "stl-viewer.js"
   render:

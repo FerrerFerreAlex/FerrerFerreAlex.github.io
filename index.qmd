@@ -82,32 +82,39 @@ Simulated and printed: one structure, several stable shapes, and hyperelastic si
 
 ::: {.grid}
 
-::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .theme-card}
 [![](images/research/bistable.gif){fig-alt="3D-printed bistable metamaterial switching between states"}](research.qmd#multistable)
 
 #### Multistable metamaterials
 How do we design a soft material so that it has several stable shapes, and control the energy needed to switch between them?
 :::
 
-::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .theme-card}
 [![](images/research/material-design.jpg){fig-alt="Optimized auxetic microstructure"}](research.qmd#materials)
 
 #### Architected materials
 Which microstructure delivers a prescribed effective response, and what are the limits of what a single material can achieve?
 :::
 
-::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .theme-card}
 [![](images/research/dehomogenization.jpg){fig-alt="Dehomogenized lattice with spatially varying holes"}](research.qmd#multiscale)
 
 #### Multiscale design and fast solvers
 How can we optimize at the scale of the microstructure without paying its full computational cost?
 :::
 
-::: {.g-col-12 .g-col-md-6 .g-col-lg-3 .theme-card}
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .theme-card}
 [![](images/research/structural3d.jpg){fig-alt="3D topology-optimized structure"}](research.qmd#topopt)
 
 #### Shape and topology optimization
 How do we let topology change freely, while keeping designs regular, connected and manufacturable?
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .theme-card}
+[![](images/research/trajectories.jpg){fig-alt="Optimal flight path threading three no-fly zones"}](research.qmd#trajectories)
+
+#### Optimal control of flight trajectories
+How fast can we compute the best trajectory an aircraft can actually fly, around terrain and no-fly zones?
 :::
 
 :::
