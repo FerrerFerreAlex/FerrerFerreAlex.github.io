@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cdb2a98006c78fc4c294af6835b6b188.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-9d86233fa8d5e930141a7c14de3d6946.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-cdb2a98006c78fc4c294af6835b6b188.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5829a04a18de21497a6402dcc6872d35.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-932c308cda677349ae676b4d90d0b2ab.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-5829a04a18de21497a6402dcc6872d35.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -126,7 +126,7 @@ window.Quarto = {
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed research-page quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -387,12 +387,6 @@ window.Quarto = {
   <li><a href="#rotating-units-and-kirigami" id="toc-rotating-units-and-kirigami" class="nav-link" data-scroll-target="#rotating-units-and-kirigami">Rotating units and kirigami</a></li>
   </ul></li>
   <li><a href="#materials" id="toc-materials" class="nav-link" data-scroll-target="#materials">Architected materials</a></li>
-  <li><a href="#multiscale" id="toc-multiscale" class="nav-link" data-scroll-target="#multiscale">Multiscale design</a>
-  <ul class="collapse">
-  <li><a href="#stress-minimizing-lattices" id="toc-stress-minimizing-lattices" class="nav-link" data-scroll-target="#stress-minimizing-lattices">Stress-minimizing lattices</a></li>
-  </ul></li>
-  <li><a href="#rom" id="toc-rom" class="nav-link" data-scroll-target="#rom">Reduced-order models and fast solvers</a></li>
-  <li><a href="#machine-learning" id="toc-machine-learning" class="nav-link" data-scroll-target="#machine-learning">Machine learning for computational mechanics</a></li>
   <li><a href="#fracture" id="toc-fracture" class="nav-link" data-scroll-target="#fracture">Fracture and damage</a></li>
   <li><a href="#topopt" id="toc-topopt" class="nav-link" data-scroll-target="#topopt">Shape and topology optimization</a>
   <ul class="collapse">
@@ -403,6 +397,12 @@ window.Quarto = {
   </ul></li>
   <li><a href="#buckling" id="toc-buckling" class="nav-link" data-scroll-target="#buckling">Buckling and stability</a></li>
   <li><a href="#optimal-transport" id="toc-optimal-transport" class="nav-link" data-scroll-target="#optimal-transport">Optimal transport and gradient flows</a></li>
+  <li><a href="#multiscale" id="toc-multiscale" class="nav-link" data-scroll-target="#multiscale">Multiscale design</a>
+  <ul class="collapse">
+  <li><a href="#stress-minimizing-lattices" id="toc-stress-minimizing-lattices" class="nav-link" data-scroll-target="#stress-minimizing-lattices">Stress-minimizing lattices</a></li>
+  </ul></li>
+  <li><a href="#rom" id="toc-rom" class="nav-link" data-scroll-target="#rom">Reduced-order models and fast solvers</a></li>
+  <li><a href="#machine-learning" id="toc-machine-learning" class="nav-link" data-scroll-target="#machine-learning">Machine learning for computational mechanics</a></li>
   <li><a href="#trajectories" id="toc-trajectories" class="nav-link" data-scroll-target="#trajectories">Optimal control of flight trajectories</a></li>
   <li><a href="#current-projects" id="toc-current-projects" class="nav-link" data-scroll-target="#current-projects">Current projects</a></li>
   </ul>
@@ -432,6 +432,15 @@ window.Quarto = {
 
 
 <p>I work on the mathematical and computational design of structures and materials. The common thread is a question: given a physical law and a target behaviour, what is the best geometry, and how far can geometry alone take us? Answering it requires sensitivities (shape and topological derivatives), multiscale models (homogenization and its inverse, dehomogenization) and solvers fast enough to run inside an optimization loop.</p>
+<nav class="theme-nav">
+<div><span>Materials that switch, adapt and break</span><a href="#multistable">Multistable metamaterials</a><a href="#materials">Architected materials</a><a href="#fracture">Fracture and damage</a></div>
+<div><span>Optimal shapes</span><a href="#topopt">Shape and topology optimization</a><a href="#buckling">Buckling and stability</a><a href="#optimal-transport">Optimal transport and gradient flows</a></div>
+<div><span>Across scales, and fast</span><a href="#multiscale">Multiscale design</a><a href="#rom">Reduced-order models and fast solvers</a><a href="#machine-learning">Machine learning for computational mechanics</a></div>
+<div><span>Beyond structures</span><a href="#trajectories">Optimal control of flight trajectories</a></div>
+</nav>
+<div class="theme-group">
+<p>Materials that switch, adapt and break</p>
+</div>
 <section id="multistable" class="level2">
 <h2 class="anchored" data-anchor-id="multistable">Multistable metamaterials</h2>
 <div class="grid">
@@ -485,11 +494,7 @@ window.Quarto = {
 <p>The same 3D-printed lattice rests in either configuration with no external force: every curved ligament has snapped through to its second equilibrium. Which states exist, how much energy separates them and how the structure travels from one to the other are all decided by the geometry, and that geometry is what we optimize.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/bistable/sim-curved-beam-curves.png" class="lightbox" data-gallery="states" title="Energy and reaction force of the simulated 3×3 lattice under imposed compression: shaded bands have negative stiffness, filled dots are stable states with zero force (two rows and all rows snapped), hollow dots are unstable."><img src="images/bistable/sim-curved-beam-curves.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:85.0%" alt="Energy and reaction force of the simulated 3×3 lattice under imposed compression: shaded bands have negative stiffness, filled dots are stable states with zero force (two rows and all rows snapped), hollow dots are unstable."></a></p>
-</figure>
-</div>
+<p><a href="images/bistable/sim-curved-beam-curves.png" class="lightbox" data-gallery="states" title="Energy and reaction force of the simulated 3×3 lattice under imposed compression: shaded bands have negative stiffness, filled dots are stable states with zero force (two rows and all rows snapped), hollow dots are unstable."><img src="images/bistable/sim-curved-beam-curves.png" class="img-fluid figure-img" alt="Energy and reaction force of the simulated 3×3 lattice under imposed compression: shaded bands have negative stiffness, filled dots are stable states with zero force (two rows and all rows snapped), hollow dots are unstable."></a></p>
 <figcaption>Energy and reaction force of the simulated 3×3 lattice under imposed compression: shaded bands have negative stiffness, filled dots are stable states with zero force (two rows and all rows snapped), hollow dots are unstable.</figcaption>
 </figure>
 </div>
@@ -546,11 +551,7 @@ window.Quarto = {
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/bistable/linear-vs-hyperelastic.png" class="lightbox" data-gallery="compare" title="Why the material model matters: the same cell stretched with linear elasticity (left) and with a hyperelastic model (right). From the Master thesis of Ton Creus (2024, with E. Comellas)."><img src="images/bistable/linear-vs-hyperelastic.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:75.0%" loading="lazy" alt="Why the material model matters: the same cell stretched with linear elasticity (left) and with a hyperelastic model (right). From the Master thesis of Ton Creus (2024, with E. Comellas)."></a></p>
-</figure>
-</div>
+<p><a href="images/bistable/linear-vs-hyperelastic.png" class="lightbox" data-gallery="compare" title="Why the material model matters: the same cell stretched with linear elasticity (left) and with a hyperelastic model (right). From the Master thesis of Ton Creus (2024, with E. Comellas)."><img src="images/bistable/linear-vs-hyperelastic.png" class="img-fluid figure-img" loading="lazy" alt="Why the material model matters: the same cell stretched with linear elasticity (left) and with a hyperelastic model (right). From the Master thesis of Ton Creus (2024, with E. Comellas)."></a></p>
 <figcaption>Why the material model matters: the same cell stretched with linear elasticity (left) and with a hyperelastic model (right). From the Master thesis of Ton Creus (2024, with E. Comellas).</figcaption>
 </figure>
 </div>
@@ -561,11 +562,7 @@ window.Quarto = {
 <div class="g-col-12 g-col-md-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/bistable/landscape_before.png" class="lightbox" data-gallery="energy" title="Before: two stable states u_1, u_3 separated by a high barrier at u_2."><img src="images/bistable/landscape_before.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:80.0%" alt="Before: two stable states u_1, u_3 separated by a high barrier at u_2."></a></p>
-</figure>
-</div>
+<p><a href="images/bistable/landscape_before.png" class="lightbox" data-gallery="energy" title="Before: two stable states u_1, u_3 separated by a high barrier at u_2."><img src="images/bistable/landscape_before.png" class="img-fluid figure-img" alt="Before: two stable states u_1, u_3 separated by a high barrier at u_2."></a></p>
 <figcaption>Before: two stable states <span class="math inline">\(u_1\)</span>, <span class="math inline">\(u_3\)</span> separated by a high barrier at <span class="math inline">\(u_2\)</span>.</figcaption>
 </figure>
 </div>
@@ -573,11 +570,7 @@ window.Quarto = {
 <div class="g-col-12 g-col-md-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/bistable/landscape_after.png" class="lightbox" data-gallery="energy" title="After shape optimization: the energy jump between the states is prescribed."><img src="images/bistable/landscape_after.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:80.0%" alt="After shape optimization: the energy jump between the states is prescribed."></a></p>
-</figure>
-</div>
+<p><a href="images/bistable/landscape_after.png" class="lightbox" data-gallery="energy" title="After shape optimization: the energy jump between the states is prescribed."><img src="images/bistable/landscape_after.png" class="img-fluid figure-img" alt="After shape optimization: the energy jump between the states is prescribed."></a></p>
 <figcaption>After shape optimization: the energy jump between the states is prescribed.</figcaption>
 </figure>
 </div>
@@ -585,24 +578,9 @@ window.Quarto = {
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/bistable/energyjump-3d-initial-vs-opt.png" class="lightbox" data-gallery="energy" title="Initial and optimized 3D geometry with its three equilibrium branches (Hadj Slimane, Farrell, Paganini, Ferrer, arXiv:2609.12816)."><img src="images/bistable/energyjump-3d-initial-vs-opt.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%" loading="lazy" alt="Initial and optimized 3D geometry with its three equilibrium branches (Hadj Slimane, Farrell, Paganini, Ferrer, arXiv:2609.12816)."></a></p>
-</figure>
-</div>
+<p><a href="images/bistable/energyjump-3d-initial-vs-opt.png" class="lightbox" data-gallery="energy" title="Initial and optimized 3D geometry with its three equilibrium branches (Hadj Slimane, Farrell, Paganini, Ferrer, arXiv:2609.12816)."><img src="images/bistable/energyjump-3d-initial-vs-opt.png" class="img-fluid figure-img" loading="lazy" alt="Initial and optimized 3D geometry with its three equilibrium branches (Hadj Slimane, Farrell, Paganini, Ferrer, arXiv:2609.12816)."></a></p>
 <figcaption>Initial and optimized 3D geometry with its three equilibrium branches (Hadj Slimane, Farrell, Paganini, Ferrer, <a href="https://arxiv.org/abs/2609.12816">arXiv:2609.12816</a>).</figcaption>
 </figure>
-</div>
-<div class="sims-label">
-<p>Simulations and prototypes (click to enlarge)</p>
-</div>
-<div class="sim-grid">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/sims/multistable/00-design-of-bistable-metamaterials-1.gif" class="lightbox" data-gallery="multistable" title="Bistable metamaterial"><img src="images/sims/multistable/00-design-of-bistable-metamaterials-1.gif" class="img-fluid figure-img" loading="lazy" alt="Bistable metamaterial"></a></p>
-<figcaption>Bistable metamaterial</figcaption>
-</figure>
-</div>
 </div>
 <div class="sims-label">
 <p>From the lab: recent simulations by the group</p>
@@ -657,7 +635,7 @@ window.Quarto = {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/material-design.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-16" title="Auxetic cell."><img src="images/research/material-design.jpg" class="img-fluid figure-img" loading="lazy" alt="Auxetic cell."></a></p>
+<p><a href="images/research/material-design.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-15" title="Auxetic cell."><img src="images/research/material-design.jpg" class="img-fluid figure-img" loading="lazy" alt="Auxetic cell."></a></p>
 <figcaption>Auxetic cell.</figcaption>
 </figure>
 </div>
@@ -665,7 +643,7 @@ window.Quarto = {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/lattices3d.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-17" title="3D maximum-shear lattice."><img src="images/research/lattices3d.jpg" class="img-fluid figure-img" loading="lazy" alt="3D maximum-shear lattice."></a></p>
+<p><a href="images/research/lattices3d.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-16" title="3D maximum-shear lattice."><img src="images/research/lattices3d.jpg" class="img-fluid figure-img" loading="lazy" alt="3D maximum-shear lattice."></a></p>
 <figcaption>3D maximum-shear lattice.</figcaption>
 </figure>
 </div>
@@ -839,252 +817,6 @@ window.Quarto = {
   <div class="stl-card" data-stl="images/stl/auxetic-microstructure.stl"><img src="images/stl/auxetic-microstructure.png" alt="Auxetic microstructure"><button>View in 3D</button><p><strong>Auxetic microstructure.</strong> Topology-optimized auxetic material, 2×2 cells.</p></div>
 </div>
 </section>
-<section id="multiscale" class="level2">
-<h2 class="anchored" data-anchor-id="multiscale">Multiscale design</h2>
-<div class="grid">
-<div class="g-col-12 g-col-md-7">
-<p>Optimizing a structure at the scale of its microstructure is computationally out of reach. Homogenization lets us optimize on a coarse scale; dehomogenization then reconstructs a high-resolution lattice with spatially varying cells, by composing level sets with conformal maps. The open questions are how much performance is lost between the homogenized optimum and a printable lattice, and how to handle stress, which homogenization averages away.</p>
-<p><strong>Key papers.</strong> <a href="https://doi.org/10.1098/rsta.2020.0109">Stress minimization for lattice structures</a> (with Allaire and Geoffroy-Donders) · <a href="https://doi.org/10.1002/nme.5742">Two-scale topology optimization in computational material design</a>.</p>
-</div>
-<div class="g-col-12 g-col-md-5">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/research/dehomogenization.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-42" title="Dehomogenized structure with spatially varying inclusions."><img src="images/research/dehomogenization.jpg" class="img-fluid figure-img" loading="lazy" alt="Dehomogenized structure with spatially varying inclusions."></a></p>
-<figcaption>Dehomogenized structure with spatially varying inclusions.</figcaption>
-</figure>
-</div>
-</div>
-</div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/multiscale/dehomog-steps.png" class="lightbox" data-gallery="multiscale" title="Dehomogenization in three steps: an optimized homogenized design, the orientation field of its microstructure, and the reconstructed high-resolution lattice."><img src="images/multiscale/dehomog-steps.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:80.0%" loading="lazy" alt="Dehomogenization in three steps: an optimized homogenized design, the orientation field of its microstructure, and the reconstructed high-resolution lattice."></a></p>
-</figure>
-</div>
-<figcaption>Dehomogenization in three steps: an optimized homogenized design, the orientation field of its microstructure, and the reconstructed high-resolution lattice.</figcaption>
-</figure>
-</div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/multiscale/dehomog-cantilever.png" class="lightbox" data-gallery="multiscale" title="Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders)."><img src="images/multiscale/dehomog-cantilever.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:40.0%" loading="lazy" alt="Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders)."></a></p>
-</figure>
-</div>
-<figcaption>Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).</figcaption>
-</figure>
-</div>
-<section id="stress-minimizing-lattices" class="level3">
-<h3 class="anchored" data-anchor-id="stress-minimizing-lattices">Stress-minimizing lattices</h3>
-<p>Minimizing the maximum stress, rather than compliance, asks the microstructure to avoid stress concentrations. Super-ellipse holes with optimized shape and orientation do this far better than circles, and dehomogenization turns the optimal fields into printable lattices (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).</p>
-<div class="grid">
-<div class="g-col-12 g-col-md-6">
-<video src="images/stress/stress-cantilever-superellipse-stressnorm.mp4" autoplay="" muted="" loop="" playsinline="" preload="metadata" class="media-fixed"></video>
-<p><span class="meta">Stress-norm minimization of a cantilever with super-ellipse microstructures.</span></p>
-</div>
-<div class="g-col-12 g-col-md-6">
-<video src="images/stress/stress-arch-superellipse-stressnorm.mp4" autoplay="" muted="" loop="" playsinline="" preload="metadata" class="media-fixed"></video>
-<p><span class="meta">The same for an arch, with G. Allaire.</span></p>
-</div>
-</div>
-<div class="grid tile-square">
-<div class="g-col-6 g-col-md-3">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/stress/hole-circle.jpg" class="lightbox" data-gallery="stress" title="Stress around a circular hole."><img src="images/stress/hole-circle.jpg" class="img-fluid figure-img" alt="Stress around a circular hole."></a></p>
-<figcaption>Stress around a circular hole.</figcaption>
-</figure>
-</div>
-</div>
-<div class="g-col-6 g-col-md-3">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/stress/hole-superellipse.jpg" class="lightbox" data-gallery="stress" title="Stress around an optimal super-ellipse hole."><img src="images/stress/hole-superellipse.jpg" class="img-fluid figure-img" alt="Stress around an optimal super-ellipse hole."></a></p>
-<figcaption>Stress around an optimal super-ellipse hole.</figcaption>
-</figure>
-</div>
-</div>
-<div class="g-col-6 g-col-md-3">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/stress/dehomog-lshape.png" class="lightbox" data-gallery="stress" title="Dehomogenized L-bracket."><img src="images/stress/dehomog-lshape.png" class="img-fluid figure-img" alt="Dehomogenized L-bracket."></a></p>
-<figcaption>Dehomogenized L-bracket.</figcaption>
-</figure>
-</div>
-</div>
-<div class="g-col-6 g-col-md-3">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/stress/dehomog-cantilever-lattice.png" class="lightbox" data-gallery="stress" title="Dehomogenized cantilever lattice."><img src="images/stress/dehomog-cantilever-lattice.png" class="img-fluid figure-img" alt="Dehomogenized cantilever lattice."></a></p>
-<figcaption>Dehomogenized cantilever lattice.</figcaption>
-</figure>
-</div>
-</div>
-</div>
-<div class="grid tile-43">
-<div class="g-col-12 g-col-md-6">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/stress/printed-dehomog-lattice-bed.jpg" class="lightbox" data-gallery="stress" title="The dehomogenized lattice, 3D-printed."><img src="images/stress/printed-dehomog-lattice-bed.jpg" class="img-fluid figure-img" alt="The dehomogenized lattice, 3D-printed."></a></p>
-<figcaption>The dehomogenized lattice, 3D-printed.</figcaption>
-</figure>
-</div>
-</div>
-<div class="g-col-12 g-col-md-6">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/stress/printed-dehomog-lattice-hand.jpg" class="lightbox" data-gallery="stress" title="The printed lattice in hand."><img src="images/stress/printed-dehomog-lattice-hand.jpg" class="img-fluid figure-img" alt="The printed lattice in hand."></a></p>
-<figcaption>The printed lattice in hand.</figcaption>
-</figure>
-</div>
-</div>
-</div>
-<div class="sims-label">
-<p>Simulations and prototypes (click to enlarge)</p>
-</div>
-<div class="sim-grid">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/sims/multiscale/05-lattice-structures-dehomogenization-0.jpg" class="lightbox" data-gallery="multiscale" title="Dehomogenized lattice"><img src="images/sims/multiscale/05-lattice-structures-dehomogenization-0.jpg" class="img-fluid figure-img" loading="lazy" alt="Dehomogenized lattice"></a></p>
-<figcaption>Dehomogenized lattice</figcaption>
-</figure>
-</div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/sims/multiscale/19-dehomogenization-0.jpg" class="lightbox" data-gallery="multiscale" title="Dehomogenization with conformal maps"><img src="images/sims/multiscale/19-dehomogenization-0.jpg" class="img-fluid figure-img" loading="lazy" alt="Dehomogenization with conformal maps"></a></p>
-<figcaption>Dehomogenization with conformal maps</figcaption>
-</figure>
-</div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/sims/multiscale/19-dehomogenization-1.jpg" class="lightbox" data-gallery="multiscale" title="Dehomogenization with conformal maps"><img src="images/sims/multiscale/19-dehomogenization-1.jpg" class="img-fluid figure-img" loading="lazy" alt="Dehomogenization with conformal maps"></a></p>
-<figcaption>Dehomogenization with conformal maps</figcaption>
-</figure>
-</div>
-</div>
-<div class="sims-label">
-<p>From the lab: recent simulations by the group</p>
-</div>
-<div class="sim-grid">
-<figure class="figure"><video src="images/sims/multiscale/lab/2024-05-13_gauss-seidel-eifem.mp4" poster="images/sims/multiscale/lab/2024-05-13_gauss-seidel-eifem.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Beam with holes: Gauss–Seidel iterations accelerated by EIFEM (R. Rubio).</figcaption></figure>
-<figure class="figure"><video src="images/sims/multiscale/lab/multiscale-dirichlet-neumann.mp4" poster="images/sims/multiscale/lab/multiscale-dirichlet-neumann.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Dirichlet–Neumann domain decomposition: two subdomains iterate until they match at the interface (R. Rubio).</figcaption></figure>
-<figure class="figure"><video src="images/sims/multiscale/lab/2025-05-13_auxetic.mp4" poster="images/sims/multiscale/lab/2025-05-13_auxetic.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Auxetic lattice solved with EIFEM in Swan (R. Rubio).</figcaption></figure>
-</div>
-<div class="sims-label">
-<p>In 3D: click a model to rotate it</p>
-</div>
-<div class="stl-grid">
-  <div class="stl-card" data-stl="images/stl/dehomog-lattice-cantilever.stl"><img src="images/stl/dehomog-lattice-cantilever.png" alt="Dehomogenized cantilever lattice"><button>View in 3D</button><p><strong>Dehomogenized lattice.</strong> Stress-minimizing cantilever lattice, the one 3D-printed above.</p></div>
-</div>
-</section>
-</section>
-<section id="rom" class="level2">
-<h2 class="anchored" data-anchor-id="rom">Reduced-order models and fast solvers</h2>
-<p>Every design iteration solves the mechanical problem again, so solver cost decides what can be designed: lattices with thousands of cells, or structures that snap through, stay out of reach when each solve takes minutes. How much of the fine-scale physics must actually be resolved? The Empirical Interscale Finite Element Method (EIFEM) answers with a reduced coarse scale: each cell is trained once, offline, and its dominant deformation modes become a coarse element. As a model, it replaces a beam of 160,000 finite elements by 200 (bROM, extended to shells) and follows the snap-through of a hyperelastic chain in 7 seconds instead of 95 minutes. As a coarse space inside conjugate gradients, it lowers the condition number of a lattice from 2.2·10⁶ to 8.75 and keeps the iteration count between 62 and 68 as the lattice grows from 100,000 to 390,000 unknowns, where ILU-preconditioned CG needs thousands. Inside the optimizer, EIFEM operators design 340,000-unknown lattices in seconds (PhD thesis of R. Rubio, with J. A. Hernández).</p>
-<p><strong>Key papers.</strong> <a href="https://www.sciencedirect.com/science/article/pii/S0045794924000555">bROM: beam theory through model order reduction</a> · <a href="https://www.sciencedirect.com/science/article/pii/S0045794924001950">Beam-like ROM element</a> · <a href="https://www.sciencedirect.com/science/article/pii/S0045782526000046">Shell-like ROM element for layered structures</a> · <a href="https://www.sciencedirect.com/science/article/pii/S004578251631355X">Empirical cubature</a> · <a href="https://www.sciencedirect.com/science/article/abs/pii/S0045782525005298">EIFEM preconditioners</a> · <a href="https://arxiv.org/abs/2609.20053">EIFEM in structural optimization</a>.</p>
-<div class="grid">
-<div class="g-col-12 g-col-md-6">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/rom/rom-eifem-convergence-lattice.jpg" class="lightbox" data-gallery="rom" title="Solving an auxetic lattice: plain conjugate gradients need 17,535 iterations, ILU(0) 3,748, the EIFEM coarse space 62 (R. Rubio)."><img src="images/rom/rom-eifem-convergence-lattice.jpg" class="img-fluid figure-img" loading="lazy" alt="Solving an auxetic lattice: plain conjugate gradients need 17,535 iterations, ILU(0) 3,748, the EIFEM coarse space 62 (R. Rubio)."></a></p>
-<figcaption>Solving an auxetic lattice: plain conjugate gradients need 17,535 iterations, ILU(0) 3,748, the EIFEM coarse space 62 (R. Rubio).</figcaption>
-</figure>
-</div>
-</div>
-<div class="g-col-12 g-col-md-6">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/rom/rom-eifem-scalability.jpg" class="lightbox" data-gallery="rom" title="With the EIFEM coarse space the iteration count stays nearly constant as the lattice grows, while ILU(0) climbs past 7,000; algebraic multigrid is comparable (R. Rubio)."><img src="images/rom/rom-eifem-scalability.jpg" class="img-fluid figure-img" loading="lazy" alt="With the EIFEM coarse space the iteration count stays nearly constant as the lattice grows, while ILU(0) climbs past 7,000; algebraic multigrid is comparable (R. Rubio)."></a></p>
-<figcaption>With the EIFEM coarse space the iteration count stays nearly constant as the lattice grows, while ILU(0) climbs past 7,000; algebraic multigrid is comparable (R. Rubio).</figcaption>
-</figure>
-</div>
-</div>
-</div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/rom/rom-opt-cantilever-timing.jpg" class="lightbox" data-gallery="rom" title="The same cantilever designed with standard topology optimization (19,600 unknowns, 2 minutes) and on the EIFEM coarse scale with three lattice cells (340,000 unknowns, 4.5 to 13 seconds after an offline training) (R. Rubio)."><img src="images/rom/rom-opt-cantilever-timing.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:85.0%" loading="lazy" alt="The same cantilever designed with standard topology optimization (19,600 unknowns, 2 minutes) and on the EIFEM coarse scale with three lattice cells (340,000 unknowns, 4.5 to 13 seconds after an offline training) (R. Rubio)."></a></p>
-</figure>
-</div>
-<figcaption>The same cantilever designed with standard topology optimization (19,600 unknowns, 2 minutes) and on the EIFEM coarse scale with three lattice cells (340,000 unknowns, 4.5 to 13 seconds after an offline training) (R. Rubio).</figcaption>
-</figure>
-</div>
-<div class="video-grid">
-<div class="video-card">
-<video class="media-fixed" src="images/rom/rom-hyperelastic-chain-eifem.mp4" poster="images/rom/rom-hyperelastic-chain-eifem.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
-<p>A hyperelastic chain snaps through cell by cell: 10 EIFEM elements match a 10,000-element FE model in 7 seconds instead of 95 minutes (R. Rubio).</p>
-</div>
-<div class="video-card">
-<video class="media-fixed" src="images/rom/rom-opt-cantilever-evolution.mp4" poster="images/rom/rom-opt-cantilever-evolution.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
-<p>Topology optimization on the EIFEM coarse scale: the optimizer tunes the density of each X-braced lattice cell (R. Rubio).</p>
-</div>
-<div class="video-card">
-<video class="media-fixed" src="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.mp4" poster="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
-<p>Auxetic lattice solved by conjugate gradients preconditioned with EIFEM (R. Rubio).</p>
-</div>
-</div>
-<div class="grid tile-43">
-<div class="g-col-6 g-col-md-4">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/rom/rom-eifem-coarse-modes.jpg" class="lightbox" data-gallery="rom" title="How the coarse scale is learned: a cell is loaded node by node and an SVD of the responses gives its deformation modes (R. Rubio)."><img src="images/rom/rom-eifem-coarse-modes.jpg" class="img-fluid figure-img" loading="lazy" alt="How the coarse scale is learned: a cell is loaded node by node and an SVD of the responses gives its deformation modes (R. Rubio)."></a></p>
-<figcaption>How the coarse scale is learned: a cell is loaded node by node and an SVD of the responses gives its deformation modes (R. Rubio).</figcaption>
-</figure>
-</div>
-</div>
-<div class="g-col-6 g-col-md-4">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/rom/rom-hyperelastic-eifem-vs-fem.jpg" class="lightbox" data-gallery="rom" title="Reaction force during snap-through: EIFEM and full FE curves coincide (R. Rubio)."><img src="images/rom/rom-hyperelastic-eifem-vs-fem.jpg" class="img-fluid figure-img" loading="lazy" alt="Reaction force during snap-through: EIFEM and full FE curves coincide (R. Rubio)."></a></p>
-<figcaption>Reaction force during snap-through: EIFEM and full FE curves coincide (R. Rubio).</figcaption>
-</figure>
-</div>
-</div>
-<div class="g-col-6 g-col-md-4">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/rom/rom-brom-beam.jpg" class="lightbox" data-gallery="rom" title="bROM: a composite beam with 200 EIFEM elements instead of 160,000 finite elements (R. Rubio)."><img src="images/rom/rom-brom-beam.jpg" class="img-fluid figure-img" loading="lazy" alt="bROM: a composite beam with 200 EIFEM elements instead of 160,000 finite elements (R. Rubio)."></a></p>
-<figcaption>bROM: a composite beam with 200 EIFEM elements instead of 160,000 finite elements (R. Rubio).</figcaption>
-</figure>
-</div>
-</div>
-<div class="g-col-6 g-col-md-4">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/rom/rom-eifem-condition-number.jpg" class="lightbox" data-gallery="rom" title="Eigenvalue spectrum before and after EIFEM preconditioning (R. Rubio)."><img src="images/rom/rom-eifem-condition-number.jpg" class="img-fluid figure-img" loading="lazy" alt="Eigenvalue spectrum before and after EIFEM preconditioning (R. Rubio)."></a></p>
-<figcaption>Eigenvalue spectrum before and after EIFEM preconditioning (R. Rubio).</figcaption>
-</figure>
-</div>
-</div>
-<div class="g-col-6 g-col-md-4">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/rom/rom-opt-3d-lattice.jpg" class="lightbox" data-gallery="rom" title="3D cantilever designed on the EIFEM coarse scale with a trained lattice cell (R. Rubio)."><img src="images/rom/rom-opt-3d-lattice.jpg" class="img-fluid figure-img" loading="lazy" alt="3D cantilever designed on the EIFEM coarse scale with a trained lattice cell (R. Rubio)."></a></p>
-<figcaption>3D cantilever designed on the EIFEM coarse scale with a trained lattice cell (R. Rubio).</figcaption>
-</figure>
-</div>
-</div>
-</div>
-</section>
-<section id="machine-learning" class="level2">
-<h2 class="anchored" data-anchor-id="machine-learning">Machine learning for computational mechanics</h2>
-<p>Can a model trained on simulations replace, or at least accelerate, the expensive solves inside a design loop? We use learning where it complements physics instead of replacing it: neural networks inside reduced-order models, learned predictors that speed up iterative solvers for lattices and metamaterials, fast surrogates for the buckling modes of aircraft skin panels and for airfoil shape optimization, and deep reinforcement learning with transformers to schedule Earth-observation satellites. Most of this line runs through bachelor and master theses, and through teaching: the course on numerical optimization with applications in machine learning and aeronautical engineering that I created at ESEIAAT (UPC, Terrassa), and the lectures on machine learning for computational engineering at the <a href="https://csums2022.cimne.com/">CIMNE Summer School</a> (<a href="./teaching.html#lectures-on-video">videos and notes</a>).</p>
-<div class="grid">
-<div class="g-col-12 g-col-md-5">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/research/machine-learning.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-62" title="From the lecture notes: forward propagation in a neural network."><img src="images/research/machine-learning.jpg" class="img-fluid figure-img" loading="lazy" alt="From the lecture notes: forward propagation in a neural network."></a></p>
-<figcaption>From the lecture notes: forward propagation in a neural network.</figcaption>
-</figure>
-</div>
-</div>
-<div class="g-col-12 g-col-md-7">
-<p><strong>Theses.</strong> On the use of machine learning for accelerating iterative solvers in structural analysis (A. J. Bertrán) · Iterative solvers for metamaterials modelling via machine learning · Accelerating buckling modes computation of skin panels via machine learning (N. Heinz) · Shape optimization of an airfoil via machine learning · Earth observation satellite planning with deep reinforcement learning and transformers (M. Gironès, with G. Morales) · Variational autoencoders. The full list is in <a href="./group.html#masters-and-bachelors-theses">Group</a>.</p>
-</div>
-</div>
-</section>
 <section id="fracture" class="level2">
 <h2 class="anchored" data-anchor-id="fracture">Fracture and damage</h2>
 <p>Where and how does a material break, and can the microstructure be designed to decide it? Phase-field models describe cracks as smooth damage fields, but their degradation functions are usually postulated. We derive them instead from the homogenized response of a cracked cell, which links damage to the microstructure and makes the models isotropic by construction. The same framework compares phase-field, continuum damage and cohesive-zone descriptions, and is a step toward designing microstructures for toughness as well as stiffness (PhD thesis of G. Villalta, with F. Otero).</p>
@@ -1103,6 +835,9 @@ window.Quarto = {
 <p class="figure-caption">Phase-field crack growing in an L-shaped domain (G. Villalta).</p>
 </div>
 </div>
+<div class="theme-group">
+<p>Optimal shapes</p>
+</div>
 </section>
 <section id="topopt" class="level2">
 <h2 class="anchored" data-anchor-id="topopt">Shape and topology optimization</h2>
@@ -1116,7 +851,7 @@ window.Quarto = {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/perimeter.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-64" title="Perimeter in 3D."><img src="images/research/perimeter.gif" class="img-fluid figure-img" loading="lazy" alt="Perimeter in 3D."></a></p>
+<p><a href="images/research/perimeter.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-42" title="Perimeter in 3D."><img src="images/research/perimeter.gif" class="img-fluid figure-img" loading="lazy" alt="Perimeter in 3D."></a></p>
 <figcaption>Perimeter in 3D.</figcaption>
 </figure>
 </div>
@@ -1124,7 +859,7 @@ window.Quarto = {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/compliant.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-65" title="3D-printed gripper."><img src="images/research/compliant.gif" class="img-fluid figure-img" loading="lazy" alt="3D-printed gripper."></a></p>
+<p><a href="images/research/compliant.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-43" title="3D-printed gripper."><img src="images/research/compliant.gif" class="img-fluid figure-img" loading="lazy" alt="3D-printed gripper."></a></p>
 <figcaption>3D-printed gripper.</figcaption>
 </figure>
 </div>
@@ -1132,7 +867,7 @@ window.Quarto = {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/buckling.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-66" title="Optimal column."><img src="images/research/buckling.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal column."></a></p>
+<p><a href="images/research/buckling.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-44" title="Optimal column."><img src="images/research/buckling.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal column."></a></p>
 <figcaption>Optimal column.</figcaption>
 </figure>
 </div>
@@ -1140,7 +875,7 @@ window.Quarto = {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/stool.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-67" title="Optimal stool."><img src="images/research/stool.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal stool."></a></p>
+<p><a href="images/research/stool.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-45" title="Optimal stool."><img src="images/research/stool.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal stool."></a></p>
 <figcaption>Optimal stool.</figcaption>
 </figure>
 </div>
@@ -1195,24 +930,6 @@ window.Quarto = {
 <figure class="figure">
 <p><a href="images/am/am-bridge-overhang.gif" class="lightbox" data-gallery="am" title="Overhang-free bridge."><img src="images/am/am-bridge-overhang.gif" class="img-fluid figure-img" loading="lazy" alt="Overhang-free bridge."></a></p>
 <figcaption>Overhang-free bridge.</figcaption>
-</figure>
-</div>
-</div>
-</div>
-<div class="grid tile-43">
-<div class="g-col-12 g-col-md-6">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/am/am-render-1.jpg" class="lightbox" data-gallery="am" title="Self-supporting design, rendered."><img src="images/am/am-render-1.jpg" class="img-fluid figure-img" loading="lazy" alt="Self-supporting design, rendered."></a></p>
-<figcaption>Self-supporting design, rendered.</figcaption>
-</figure>
-</div>
-</div>
-<div class="g-col-12 g-col-md-6">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/am/am-render-2.jpg" class="lightbox" data-gallery="am" title="Another view."><img src="images/am/am-render-2.jpg" class="img-fluid figure-img" loading="lazy" alt="Another view."></a></p>
-<figcaption>Another view.</figcaption>
 </figure>
 </div>
 </div>
@@ -1559,6 +1276,246 @@ window.Quarto = {
 </figure>
 </div>
 </div>
+</div>
+<div class="theme-group">
+<p>Across scales, and fast</p>
+</div>
+</section>
+<section id="multiscale" class="level2">
+<h2 class="anchored" data-anchor-id="multiscale">Multiscale design</h2>
+<div class="grid">
+<div class="g-col-12 g-col-md-7">
+<p>Optimizing a structure at the scale of its microstructure is computationally out of reach. Homogenization lets us optimize on a coarse scale; dehomogenization then reconstructs a high-resolution lattice with spatially varying cells, by composing level sets with conformal maps. The open questions are how much performance is lost between the homogenized optimum and a printable lattice, and how to handle stress, which homogenization averages away.</p>
+<p><strong>Key papers.</strong> <a href="https://doi.org/10.1098/rsta.2020.0109">Stress minimization for lattice structures</a> (with Allaire and Geoffroy-Donders) · <a href="https://doi.org/10.1002/nme.5742">Two-scale topology optimization in computational material design</a>.</p>
+</div>
+<div class="g-col-12 g-col-md-5">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/research/dehomogenization.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-86" title="Dehomogenized structure with spatially varying inclusions."><img src="images/research/dehomogenization.jpg" class="img-fluid figure-img" loading="lazy" alt="Dehomogenized structure with spatially varying inclusions."></a></p>
+<figcaption>Dehomogenized structure with spatially varying inclusions.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/multiscale/dehomog-steps.png" class="lightbox" data-gallery="multiscale" title="Dehomogenization in three steps: an optimized homogenized design, the orientation field of its microstructure, and the reconstructed high-resolution lattice."><img src="images/multiscale/dehomog-steps.png" class="img-fluid figure-img" loading="lazy" alt="Dehomogenization in three steps: an optimized homogenized design, the orientation field of its microstructure, and the reconstructed high-resolution lattice."></a></p>
+<figcaption>Dehomogenization in three steps: an optimized homogenized design, the orientation field of its microstructure, and the reconstructed high-resolution lattice.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/multiscale/dehomog-cantilever.png" class="lightbox" data-gallery="multiscale" title="Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders)."><img src="images/multiscale/dehomog-cantilever.png" class="img-fluid figure-img" loading="lazy" alt="Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders)."></a></p>
+<figcaption>Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).</figcaption>
+</figure>
+</div>
+<section id="stress-minimizing-lattices" class="level3">
+<h3 class="anchored" data-anchor-id="stress-minimizing-lattices">Stress-minimizing lattices</h3>
+<p>Minimizing the maximum stress, rather than compliance, asks the microstructure to avoid stress concentrations. Super-ellipse holes with optimized shape and orientation do this far better than circles, and dehomogenization turns the optimal fields into printable lattices (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).</p>
+<div class="grid">
+<div class="g-col-12 g-col-md-6">
+<video src="images/stress/stress-cantilever-superellipse-stressnorm.mp4" autoplay="" muted="" loop="" playsinline="" preload="metadata" class="media-fixed"></video>
+<p><span class="meta">Stress-norm minimization of a cantilever with super-ellipse microstructures.</span></p>
+</div>
+<div class="g-col-12 g-col-md-6">
+<video src="images/stress/stress-arch-superellipse-stressnorm.mp4" autoplay="" muted="" loop="" playsinline="" preload="metadata" class="media-fixed"></video>
+<p><span class="meta">The same for an arch, with G. Allaire.</span></p>
+</div>
+</div>
+<div class="grid tile-square">
+<div class="g-col-6 g-col-md-3">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/stress/hole-circle.jpg" class="lightbox" data-gallery="stress" title="Stress around a circular hole."><img src="images/stress/hole-circle.jpg" class="img-fluid figure-img" alt="Stress around a circular hole."></a></p>
+<figcaption>Stress around a circular hole.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6 g-col-md-3">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/stress/hole-superellipse.jpg" class="lightbox" data-gallery="stress" title="Stress around an optimal super-ellipse hole."><img src="images/stress/hole-superellipse.jpg" class="img-fluid figure-img" alt="Stress around an optimal super-ellipse hole."></a></p>
+<figcaption>Stress around an optimal super-ellipse hole.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6 g-col-md-3">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/stress/dehomog-lshape.png" class="lightbox" data-gallery="stress" title="Dehomogenized L-bracket."><img src="images/stress/dehomog-lshape.png" class="img-fluid figure-img" alt="Dehomogenized L-bracket."></a></p>
+<figcaption>Dehomogenized L-bracket.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6 g-col-md-3">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/stress/dehomog-cantilever-lattice.png" class="lightbox" data-gallery="stress" title="Dehomogenized cantilever lattice."><img src="images/stress/dehomog-cantilever-lattice.png" class="img-fluid figure-img" alt="Dehomogenized cantilever lattice."></a></p>
+<figcaption>Dehomogenized cantilever lattice.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="grid tile-43">
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/stress/printed-dehomog-lattice-bed.jpg" class="lightbox" data-gallery="stress" title="The dehomogenized lattice, 3D-printed."><img src="images/stress/printed-dehomog-lattice-bed.jpg" class="img-fluid figure-img" alt="The dehomogenized lattice, 3D-printed."></a></p>
+<figcaption>The dehomogenized lattice, 3D-printed.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/stress/printed-dehomog-lattice-hand.jpg" class="lightbox" data-gallery="stress" title="The printed lattice in hand."><img src="images/stress/printed-dehomog-lattice-hand.jpg" class="img-fluid figure-img" alt="The printed lattice in hand."></a></p>
+<figcaption>The printed lattice in hand.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="sims-label">
+<p>Simulations and prototypes (click to enlarge)</p>
+</div>
+<div class="sim-grid">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/sims/multiscale/05-lattice-structures-dehomogenization-0.jpg" class="lightbox" data-gallery="multiscale" title="Dehomogenized lattice"><img src="images/sims/multiscale/05-lattice-structures-dehomogenization-0.jpg" class="img-fluid figure-img" loading="lazy" alt="Dehomogenized lattice"></a></p>
+<figcaption>Dehomogenized lattice</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/sims/multiscale/19-dehomogenization-0.jpg" class="lightbox" data-gallery="multiscale" title="Dehomogenization with conformal maps"><img src="images/sims/multiscale/19-dehomogenization-0.jpg" class="img-fluid figure-img" loading="lazy" alt="Dehomogenization with conformal maps"></a></p>
+<figcaption>Dehomogenization with conformal maps</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/sims/multiscale/19-dehomogenization-1.jpg" class="lightbox" data-gallery="multiscale" title="Dehomogenization with conformal maps"><img src="images/sims/multiscale/19-dehomogenization-1.jpg" class="img-fluid figure-img" loading="lazy" alt="Dehomogenization with conformal maps"></a></p>
+<figcaption>Dehomogenization with conformal maps</figcaption>
+</figure>
+</div>
+</div>
+<div class="sims-label">
+<p>From the lab: recent simulations by the group</p>
+</div>
+<div class="sim-grid">
+<figure class="figure"><video src="images/sims/multiscale/lab/2024-05-13_gauss-seidel-eifem.mp4" poster="images/sims/multiscale/lab/2024-05-13_gauss-seidel-eifem.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Beam with holes: Gauss–Seidel iterations accelerated by EIFEM (R. Rubio).</figcaption></figure>
+<figure class="figure"><video src="images/sims/multiscale/lab/multiscale-dirichlet-neumann.mp4" poster="images/sims/multiscale/lab/multiscale-dirichlet-neumann.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Dirichlet–Neumann domain decomposition: two subdomains iterate until they match at the interface (R. Rubio).</figcaption></figure>
+<figure class="figure"><video src="images/sims/multiscale/lab/2025-05-13_auxetic.mp4" poster="images/sims/multiscale/lab/2025-05-13_auxetic.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Auxetic lattice solved with EIFEM in Swan (R. Rubio).</figcaption></figure>
+</div>
+<div class="sims-label">
+<p>In 3D: click a model to rotate it</p>
+</div>
+<div class="stl-grid">
+  <div class="stl-card" data-stl="images/stl/dehomog-lattice-cantilever.stl"><img src="images/stl/dehomog-lattice-cantilever.png" alt="Dehomogenized cantilever lattice"><button>View in 3D</button><p><strong>Dehomogenized lattice.</strong> Stress-minimizing cantilever lattice, the one 3D-printed above.</p></div>
+</div>
+</section>
+</section>
+<section id="rom" class="level2">
+<h2 class="anchored" data-anchor-id="rom">Reduced-order models and fast solvers</h2>
+<p>Every design iteration solves the mechanical problem again, so solver cost decides what can be designed: lattices with thousands of cells, or structures that snap through, stay out of reach when each solve takes minutes. How much of the fine-scale physics must actually be resolved? The Empirical Interscale Finite Element Method (EIFEM) answers with a reduced coarse scale: each cell is trained once, offline, and its dominant deformation modes become a coarse element. As a model, it replaces a beam of 160,000 finite elements by 200 (bROM, extended to shells) and follows the snap-through of a hyperelastic chain in 7 seconds instead of 95 minutes. As a coarse space inside conjugate gradients, it lowers the condition number of a lattice from 2.2·10⁶ to 8.75 and keeps the iteration count between 62 and 68 as the lattice grows from 100,000 to 390,000 unknowns, where ILU-preconditioned CG needs thousands. Inside the optimizer, EIFEM operators design 340,000-unknown lattices in seconds (PhD thesis of R. Rubio, with J. A. Hernández).</p>
+<p><strong>Key papers.</strong> <a href="https://www.sciencedirect.com/science/article/pii/S0045794924000555">bROM: beam theory through model order reduction</a> · <a href="https://www.sciencedirect.com/science/article/pii/S0045794924001950">Beam-like ROM element</a> · <a href="https://www.sciencedirect.com/science/article/pii/S0045782526000046">Shell-like ROM element for layered structures</a> · <a href="https://www.sciencedirect.com/science/article/pii/S004578251631355X">Empirical cubature</a> · <a href="https://www.sciencedirect.com/science/article/abs/pii/S0045782525005298">EIFEM preconditioners</a> · <a href="https://arxiv.org/abs/2609.20053">EIFEM in structural optimization</a>.</p>
+<div class="grid">
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/rom/rom-eifem-convergence-lattice.jpg" class="lightbox" data-gallery="rom" title="Solving an auxetic lattice: plain conjugate gradients need 17,535 iterations, ILU(0) 3,748, the EIFEM coarse space 62 (R. Rubio)."><img src="images/rom/rom-eifem-convergence-lattice.jpg" class="img-fluid figure-img" loading="lazy" alt="Solving an auxetic lattice: plain conjugate gradients need 17,535 iterations, ILU(0) 3,748, the EIFEM coarse space 62 (R. Rubio)."></a></p>
+<figcaption>Solving an auxetic lattice: plain conjugate gradients need 17,535 iterations, ILU(0) 3,748, the EIFEM coarse space 62 (R. Rubio).</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/rom/rom-eifem-scalability.jpg" class="lightbox" data-gallery="rom" title="With the EIFEM coarse space the iteration count stays nearly constant as the lattice grows, while ILU(0) climbs past 7,000; algebraic multigrid is comparable (R. Rubio)."><img src="images/rom/rom-eifem-scalability.jpg" class="img-fluid figure-img" loading="lazy" alt="With the EIFEM coarse space the iteration count stays nearly constant as the lattice grows, while ILU(0) climbs past 7,000; algebraic multigrid is comparable (R. Rubio)."></a></p>
+<figcaption>With the EIFEM coarse space the iteration count stays nearly constant as the lattice grows, while ILU(0) climbs past 7,000; algebraic multigrid is comparable (R. Rubio).</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/rom/rom-opt-cantilever-timing.jpg" class="lightbox" data-gallery="rom" title="The same cantilever designed with standard topology optimization (19,600 unknowns, 2 minutes) and on the EIFEM coarse scale with three lattice cells (340,000 unknowns, 4.5 to 13 seconds after an offline training) (R. Rubio)."><img src="images/rom/rom-opt-cantilever-timing.jpg" class="img-fluid figure-img" loading="lazy" alt="The same cantilever designed with standard topology optimization (19,600 unknowns, 2 minutes) and on the EIFEM coarse scale with three lattice cells (340,000 unknowns, 4.5 to 13 seconds after an offline training) (R. Rubio)."></a></p>
+<figcaption>The same cantilever designed with standard topology optimization (19,600 unknowns, 2 minutes) and on the EIFEM coarse scale with three lattice cells (340,000 unknowns, 4.5 to 13 seconds after an offline training) (R. Rubio).</figcaption>
+</figure>
+</div>
+<div class="video-grid">
+<div class="video-card">
+<video class="media-fixed" src="images/rom/rom-hyperelastic-chain-eifem.mp4" poster="images/rom/rom-hyperelastic-chain-eifem.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>A hyperelastic chain snaps through cell by cell: 10 EIFEM elements match a 10,000-element FE model in 7 seconds instead of 95 minutes (R. Rubio).</p>
+</div>
+<div class="video-card">
+<video class="media-fixed" src="images/rom/rom-opt-cantilever-evolution.mp4" poster="images/rom/rom-opt-cantilever-evolution.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>Topology optimization on the EIFEM coarse scale: the optimizer tunes the density of each X-braced lattice cell (R. Rubio).</p>
+</div>
+<div class="video-card">
+<video class="media-fixed" src="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.mp4" poster="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>Auxetic lattice solved by conjugate gradients preconditioned with EIFEM (R. Rubio).</p>
+</div>
+</div>
+<div class="grid tile-43">
+<div class="g-col-6 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/rom/rom-eifem-coarse-modes.jpg" class="lightbox" data-gallery="rom" title="How the coarse scale is learned: a cell is loaded node by node and an SVD of the responses gives its deformation modes (R. Rubio)."><img src="images/rom/rom-eifem-coarse-modes.jpg" class="img-fluid figure-img" loading="lazy" alt="How the coarse scale is learned: a cell is loaded node by node and an SVD of the responses gives its deformation modes (R. Rubio)."></a></p>
+<figcaption>How the coarse scale is learned: a cell is loaded node by node and an SVD of the responses gives its deformation modes (R. Rubio).</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/rom/rom-hyperelastic-eifem-vs-fem.jpg" class="lightbox" data-gallery="rom" title="Reaction force during snap-through: EIFEM and full FE curves coincide (R. Rubio)."><img src="images/rom/rom-hyperelastic-eifem-vs-fem.jpg" class="img-fluid figure-img" loading="lazy" alt="Reaction force during snap-through: EIFEM and full FE curves coincide (R. Rubio)."></a></p>
+<figcaption>Reaction force during snap-through: EIFEM and full FE curves coincide (R. Rubio).</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/rom/rom-brom-beam.jpg" class="lightbox" data-gallery="rom" title="bROM: a composite beam with 200 EIFEM elements instead of 160,000 finite elements (R. Rubio)."><img src="images/rom/rom-brom-beam.jpg" class="img-fluid figure-img" loading="lazy" alt="bROM: a composite beam with 200 EIFEM elements instead of 160,000 finite elements (R. Rubio)."></a></p>
+<figcaption>bROM: a composite beam with 200 EIFEM elements instead of 160,000 finite elements (R. Rubio).</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/rom/rom-eifem-condition-number.jpg" class="lightbox" data-gallery="rom" title="Eigenvalue spectrum before and after EIFEM preconditioning (R. Rubio)."><img src="images/rom/rom-eifem-condition-number.jpg" class="img-fluid figure-img" loading="lazy" alt="Eigenvalue spectrum before and after EIFEM preconditioning (R. Rubio)."></a></p>
+<figcaption>Eigenvalue spectrum before and after EIFEM preconditioning (R. Rubio).</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-6 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/rom/rom-opt-3d-lattice.jpg" class="lightbox" data-gallery="rom" title="3D cantilever designed on the EIFEM coarse scale with a trained lattice cell (R. Rubio)."><img src="images/rom/rom-opt-3d-lattice.jpg" class="img-fluid figure-img" loading="lazy" alt="3D cantilever designed on the EIFEM coarse scale with a trained lattice cell (R. Rubio)."></a></p>
+<figcaption>3D cantilever designed on the EIFEM coarse scale with a trained lattice cell (R. Rubio).</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="machine-learning" class="level2">
+<h2 class="anchored" data-anchor-id="machine-learning">Machine learning for computational mechanics</h2>
+<p>Can a model trained on simulations replace, or at least accelerate, the expensive solves inside a design loop? We use learning where it complements physics instead of replacing it: neural networks inside reduced-order models, learned predictors that speed up iterative solvers for lattices and metamaterials, fast surrogates for the buckling modes of aircraft skin panels and for airfoil shape optimization, and deep reinforcement learning with transformers to schedule Earth-observation satellites. Most of this line runs through bachelor and master theses, and through teaching: the course on numerical optimization with applications in machine learning and aeronautical engineering that I created at ESEIAAT (UPC, Terrassa), and the lectures on machine learning for computational engineering at the <a href="https://csums2022.cimne.com/">CIMNE Summer School</a> (<a href="./teaching.html#lectures-on-video">videos and notes</a>).</p>
+<div class="grid">
+<div class="g-col-12 g-col-md-5">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/research/machine-learning.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-106" title="From the lecture notes: forward propagation in a neural network."><img src="images/research/machine-learning.jpg" class="img-fluid figure-img" loading="lazy" alt="From the lecture notes: forward propagation in a neural network."></a></p>
+<figcaption>From the lecture notes: forward propagation in a neural network.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-7">
+<p><strong>Theses.</strong> On the use of machine learning for accelerating iterative solvers in structural analysis (A. J. Bertrán) · Iterative solvers for metamaterials modelling via machine learning · Accelerating buckling modes computation of skin panels via machine learning (N. Heinz) · Shape optimization of an airfoil via machine learning · Earth observation satellite planning with deep reinforcement learning and transformers (M. Gironès, with G. Morales) · Variational autoencoders. The full list is in <a href="./group.html#masters-and-bachelors-theses">Group</a>.</p>
+</div>
+</div>
+<div class="theme-group">
+<p>Beyond structures</p>
 </div>
 </section>
 <section id="trajectories" class="level2">
