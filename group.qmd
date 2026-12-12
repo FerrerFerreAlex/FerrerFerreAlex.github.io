@@ -93,7 +93,7 @@ Additive manufacturing constraints in topology optimization using a perimeter fu
 ::: {.people-grid}
 
 ::: {.person-card}
-[GC]{.initials}
+![](images/people/giovanna-castello.jpg){fig-alt="Giovanna Castello de Andrade"}
 
 **Giovanna Castello de Andrade**<br>
 PhD stay: connectivity constraints<br>
