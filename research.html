@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-90489b265e2a485fe2284dbfcfab0fef.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4ddd2838e635a4296a0b10c57c5c2133.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -80,6 +80,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <meta property="og:title" content="Research – Alex Ferrer">
 <meta property="og:description" content="Shape and topology optimization, metamaterials and multiscale methods. Alex Ferrer, UPC and CIMNE, Barcelona.">
@@ -207,12 +236,23 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <section id="one-structure-two-stable-shapes" class="level3">
 <h3 class="anchored" data-anchor-id="one-structure-two-stable-shapes">One structure, two stable shapes</h3>
-<div class="state-pair">
+<div class="design-row">
 <div class="state">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/bistable/printed-state-open.jpg" class="lightbox" data-gallery="states" title="State A. Open configuration."><img src="images/bistable/printed-state-open.jpg" class="img-fluid figure-img" alt="State A. Open configuration."></a></p>
-<figcaption><strong>State A.</strong> Open configuration.</figcaption>
+<p><a href="images/bistable/design-curved-beam-3x3.png" class="lightbox" data-gallery="states" title="Design. Curved-beam bistable lattice, ready to print."><img src="images/bistable/design-curved-beam-3x3.png" class="img-fluid figure-img" alt="Design. Curved-beam bistable lattice, ready to print."></a></p>
+<figcaption><strong>Design.</strong> Curved-beam bistable lattice, ready to print.</figcaption>
+</figure>
+</div>
+</div>
+<div class="state-arrow">
+<p>→</p>
+</div>
+<div class="state">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/bistable/printed-state-open.jpg" class="lightbox" data-gallery="states" title="Printed, state A. Open configuration."><img src="images/bistable/printed-state-open.jpg" class="img-fluid figure-img" alt="Printed, state A. Open configuration."></a></p>
+<figcaption><strong>Printed, state A.</strong> Open configuration.</figcaption>
 </figure>
 </div>
 </div>
@@ -222,13 +262,81 @@ ul.task-list li input[type="checkbox"] {
 <div class="state">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/bistable/printed-state-closed.jpg" class="lightbox" data-gallery="states" title="State B. Snapped configuration."><img src="images/bistable/printed-state-closed.jpg" class="img-fluid figure-img" alt="State B. Snapped configuration."></a></p>
-<figcaption><strong>State B.</strong> Snapped configuration.</figcaption>
+<p><a href="images/bistable/printed-state-closed.jpg" class="lightbox" data-gallery="states" title="Printed, state B. Snapped configuration."><img src="images/bistable/printed-state-closed.jpg" class="img-fluid figure-img" alt="Printed, state B. Snapped configuration."></a></p>
+<figcaption><strong>Printed, state B.</strong> Snapped configuration.</figcaption>
 </figure>
 </div>
 </div>
 </div>
 <p>The same 3D-printed lattice rests in either configuration with no external force: every curved ligament has snapped through to its second equilibrium. Which states exist, how much energy separates them and how the structure travels from one to the other are all decided by the geometry, and that geometry is what we optimize.</p>
+</section>
+<section id="from-simulation-to-print" class="level3">
+<h3 class="anchored" data-anchor-id="from-simulation-to-print">From simulation to print</h3>
+<div class="compare-grid">
+<div class="compare">
+<p><span class="compare-tag">Simulated</span></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/bistable/sim-snapthrough-levelset.gif" class="lightbox" data-gallery="compare" title="Level-set topology optimization of a snap-through (negative-stiffness) mechanism in Swan."><img src="images/bistable/sim-snapthrough-levelset.gif" class="img-fluid figure-img" loading="lazy" alt="Level-set topology optimization of a snap-through (negative-stiffness) mechanism in Swan."></a></p>
+<figcaption>Level-set topology optimization of a snap-through (negative-stiffness) mechanism in Swan.</figcaption>
+</figure>
+</div>
+</div>
+<div class="compare">
+<p><span class="compare-tag printed">Printed</span></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/bistable/printed-snapthrough.gif" class="lightbox" data-gallery="compare" title="The optimized mechanism, 3D-printed, snapping between its two states."><img src="images/bistable/printed-snapthrough.gif" class="img-fluid figure-img" loading="lazy" alt="The optimized mechanism, 3D-printed, snapping between its two states."></a></p>
+<figcaption>The optimized mechanism, 3D-printed, snapping between its two states.</figcaption>
+</figure>
+</div>
+</div>
+<div class="compare">
+<p><span class="compare-tag">Simulated</span></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/bistable/sim-lattice-expand.gif" class="lightbox" data-gallery="compare" title="Hyperelastic simulation of a lattice of rotating units opening in two directions."><img src="images/bistable/sim-lattice-expand.gif" class="img-fluid figure-img" loading="lazy" alt="Hyperelastic simulation of a lattice of rotating units opening in two directions."></a></p>
+<figcaption>Hyperelastic simulation of a lattice of rotating units opening in two directions.</figcaption>
+</figure>
+</div>
+</div>
+<div class="compare">
+<p><span class="compare-tag printed">Printed</span></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/bistable/printed-lattice-expand.gif" class="lightbox" data-gallery="compare" title="The printed lattice, deployed by hand into its expanded stable state."><img src="images/bistable/printed-lattice-expand.gif" class="img-fluid figure-img" loading="lazy" alt="The printed lattice, deployed by hand into its expanded stable state."></a></p>
+<figcaption>The printed lattice, deployed by hand into its expanded stable state.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="choosing-the-energy-barrier" class="level3">
+<h3 class="anchored" data-anchor-id="choosing-the-energy-barrier">Choosing the energy barrier</h3>
+<div class="grid">
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/bistable/landscape_before.png" class="lightbox" data-gallery="energy" title="Before: two stable states u_1, u_3 separated by a high barrier at u_2."><img src="images/bistable/landscape_before.png" class="img-fluid figure-img" alt="Before: two stable states u_1, u_3 separated by a high barrier at u_2."></a></p>
+<figcaption>Before: two stable states <span class="math inline">\(u_1\)</span>, <span class="math inline">\(u_3\)</span> separated by a high barrier at <span class="math inline">\(u_2\)</span>.</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-6">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/bistable/landscape_after.png" class="lightbox" data-gallery="energy" title="After shape optimization: the energy jump between the states is prescribed."><img src="images/bistable/landscape_after.png" class="img-fluid figure-img" alt="After shape optimization: the energy jump between the states is prescribed."></a></p>
+<figcaption>After shape optimization: the energy jump between the states is prescribed.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/bistable/energyjump-3d-initial-vs-opt.png" class="lightbox" data-gallery="energy" title="Initial and optimized 3D geometry with its three equilibrium branches (Hadj Slimane, Farrell, Paganini, Ferrer, arXiv:2609.12816)."><img src="images/bistable/energyjump-3d-initial-vs-opt.png" class="img-fluid figure-img" loading="lazy" alt="Initial and optimized 3D geometry with its three equilibrium branches (Hadj Slimane, Farrell, Paganini, Ferrer, arXiv:2609.12816)."></a></p>
+<figcaption>Initial and optimized 3D geometry with its three equilibrium branches (Hadj Slimane, Farrell, Paganini, Ferrer, <a href="https://arxiv.org/abs/2609.12816">arXiv:2609.12816</a>).</figcaption>
+</figure>
+</div>
 <div class="sims-label">
 <p>Simulations and prototypes (click to enlarge)</p>
 </div>
@@ -278,7 +386,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/material-design.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-9" title="Auxetic cell."><img src="images/research/material-design.jpg" class="img-fluid figure-img" loading="lazy" alt="Auxetic cell."></a></p>
+<p><a href="images/research/material-design.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-17" title="Auxetic cell."><img src="images/research/material-design.jpg" class="img-fluid figure-img" loading="lazy" alt="Auxetic cell."></a></p>
 <figcaption>Auxetic cell.</figcaption>
 </figure>
 </div>
@@ -286,7 +394,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/lattices3d.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-10" title="3D maximum-shear lattice."><img src="images/research/lattices3d.jpg" class="img-fluid figure-img" loading="lazy" alt="3D maximum-shear lattice."></a></p>
+<p><a href="images/research/lattices3d.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-18" title="3D maximum-shear lattice."><img src="images/research/lattices3d.jpg" class="img-fluid figure-img" loading="lazy" alt="3D maximum-shear lattice."></a></p>
 <figcaption>3D maximum-shear lattice.</figcaption>
 </figure>
 </div>
@@ -454,7 +562,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="g-col-12 g-col-md-5">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/dehomogenization.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-35" title="Dehomogenized structure with spatially varying inclusions."><img src="images/research/dehomogenization.jpg" class="img-fluid figure-img" loading="lazy" alt="Dehomogenized structure with spatially varying inclusions."></a></p>
+<p><a href="images/research/dehomogenization.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-43" title="Dehomogenized structure with spatially varying inclusions."><img src="images/research/dehomogenization.jpg" class="img-fluid figure-img" loading="lazy" alt="Dehomogenized structure with spatially varying inclusions."></a></p>
 <figcaption>Dehomogenized structure with spatially varying inclusions.</figcaption>
 </figure>
 </div>
@@ -496,7 +604,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/perimeter.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-39" title="Perimeter in 3D."><img src="images/research/perimeter.gif" class="img-fluid figure-img" loading="lazy" alt="Perimeter in 3D."></a></p>
+<p><a href="images/research/perimeter.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-47" title="Perimeter in 3D."><img src="images/research/perimeter.gif" class="img-fluid figure-img" loading="lazy" alt="Perimeter in 3D."></a></p>
 <figcaption>Perimeter in 3D.</figcaption>
 </figure>
 </div>
@@ -504,7 +612,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/compliant.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-40" title="3D-printed gripper."><img src="images/research/compliant.gif" class="img-fluid figure-img" loading="lazy" alt="3D-printed gripper."></a></p>
+<p><a href="images/research/compliant.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-48" title="3D-printed gripper."><img src="images/research/compliant.gif" class="img-fluid figure-img" loading="lazy" alt="3D-printed gripper."></a></p>
 <figcaption>3D-printed gripper.</figcaption>
 </figure>
 </div>
@@ -512,7 +620,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/buckling.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-41" title="Optimal column."><img src="images/research/buckling.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal column."></a></p>
+<p><a href="images/research/buckling.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-49" title="Optimal column."><img src="images/research/buckling.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal column."></a></p>
 <figcaption>Optimal column.</figcaption>
 </figure>
 </div>
@@ -520,7 +628,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="g-col-6">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/research/stool.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-42" title="Optimal stool."><img src="images/research/stool.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal stool."></a></p>
+<p><a href="images/research/stool.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-50" title="Optimal stool."><img src="images/research/stool.gif" class="img-fluid figure-img" loading="lazy" alt="Optimal stool."></a></p>
 <figcaption>Optimal stool.</figcaption>
 </figure>
 </div>
