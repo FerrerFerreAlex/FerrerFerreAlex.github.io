@@ -221,9 +221,9 @@ Beca de col·laboració<br>
 :::
 
 ::: {.person-card}
-[YA]{.initials}
+![](images/people/younes-akhazzan.jpg){fig-alt="Younes Akhazzan El Bouazaoui"}
 
-**Youness Azhazzan El Bouazaoui**<br>
+**Younes Akhazzan El Bouazaoui**<br>
 Beca de col·laboració<br>
 [UPC, Department of Physics · 2022–23]{.meta}
 :::
