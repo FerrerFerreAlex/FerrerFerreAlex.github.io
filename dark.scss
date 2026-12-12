@@ -33,3 +33,17 @@ p, li, td, .pub, .entry, .thesis { color: #dde3e8; }
 .stl-card { border-color: #2a3138; } .stl-card p { color: #c2cad1; } .stl-card img, .stl-canvas { background: #1f262c; }
 .g-col-md-5 .grid img, .sim-grid img { background: #fff; }
 .tutorial-card { border-color: #2a3138 !important; } .tutorial-card span { color: #c2cad1; } .tutorial-card img { background: #fff; }
+/* review fixes */
+.theme-nav { background: #1b2329 !important; }
+.theme-nav span, .theme-group { color: #5fc6ea !important; }
+.theme-group { border-top-color: #009acd; }
+p code:not(.sourceCode), li code, td code { background: #1f262c !important; color: #f0a6c8 !important; }
+.tutorial-card code { background: none !important; color: #9aa5ad !important; }
+.person-card img { background: #1b3440; }
+details summary { color: #c2cad1 !important; }
+details { border-color: #2a3138 !important; }
+.navbar .quarto-color-scheme-toggle, .navbar .quarto-color-scheme-toggle .bi, .navbar #quarto-search .aa-DetachedSearchButtonIcon, .navbar #quarto-search .aa-SubmitIcon { color: #c2cad1 !important; }
+.callout, .callout .callout-title-container, .callout-body-container { color: #dde3e8 !important; }
+.callout .callout-toggle::before, .callout-icon::before { filter: invert(.85); }
+.stl-card img { filter: brightness(.9); }
+.join-card { background: #1b2329 !important; }

@@ -37,7 +37,7 @@ Drone frames designed by students with generative design and topology optimizati
 
 ## Lectures on video
 
-**An excursion into Machine Learning and its application to Computational Engineering.** [CIMNE Summer School](https://csums2022.cimne.com/), Barcelona, July 2022 (16 h).
+**An excursion into Machine Learning and its application to Computational Engineering.** [CIMNE Summer School](https://csums2022.cimne.com/), Barcelona, July 2022 (16 h). Lecture 2, *Applications in Machine Learning*, has [notes](files/notes/ML-02-applications-machine-learning.pdf) only.
 
 ::: {.video-grid}
 
@@ -78,7 +78,6 @@ Drone frames designed by students with generative design and topology optimizati
 
 :::
 
-Lecture 2, *Applications in Machine Learning*: [notes](files/notes/ML-02-applications-machine-learning.pdf).
 
 **Lessons in Topology Optimization.** Graduate course, UPC, 2022 ([notes](files/notes/TO-introduction-topology-optimization.pdf)).
 

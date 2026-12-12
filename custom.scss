@@ -220,3 +220,28 @@ video.media-fixed { width: 100%; aspect-ratio: 16/10; object-fit: contain; backg
 .research-page .video-grid:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 760px) { .research-page .video-grid:has(> :nth-child(3):last-child) { grid-template-columns: 1fr; } }
 .feature .grid .quarto-figure img { width: 100%; aspect-ratio: 16/10; object-fit: contain; background: #fff; border: 1px solid #eee; border-radius: 6px; }
+
+/* ===== fixes from the phone / dark-mode review ===== */
+/* galleries keep 2–3 columns on phones */
+.research-page .sim-grid, .research-page .stl-grid { grid-template-columns: repeat(auto-fill, minmax(min(150px, 44%), 1fr)); }
+/* group label sits close to its first heading, not glued to it */
+.theme-group { margin-bottom: .1rem; }
+.theme-group + h2, .theme-group + section > h2 { margin-top: .4rem; }
+/* simulated/printed tiles: same square, filled */
+.compare .quarto-figure img, .compare img, .compare video { width: 100% !important; max-height: none !important; aspect-ratio: 1/1; object-fit: cover; border-radius: 6px; display: block; }
+/* simulation -> state A <-> state B strip */
+.design-row { align-items: center; }
+.design-row img, .design-row .state img { aspect-ratio: 4/3; object-fit: cover; width: 100%; max-height: none !important; }
+/* hero photo centred on phones */
+@media (max-width: 767px) { .hero-photo { display: block; margin: 0 auto; } }
+/* Swan tutorial cards */
+.tutorial-card code { overflow-wrap: anywhere; word-break: break-all; white-space: normal; }
+@media (max-width: 576px) { .tutorial-grid { grid-template-columns: 1fr 1fr; } .tutorial-card span { display: none; } }
+#getting-started pre, #getting-started pre code { white-space: pre-wrap; word-break: break-all; }
+/* news: same spacing for every list */
+.news li > p, main ul li > p:only-child { margin: 0; }
+/* people avatars on a soft disc */
+.person-card img { background: #e6f3f9; }
+/* join-us cards */
+.join-card p:last-child { margin-bottom: 0; }
+.join-card { margin-bottom: 1rem; }
