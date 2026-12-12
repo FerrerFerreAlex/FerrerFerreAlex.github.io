@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-85456297d515c6702fbb4607f0b3ce16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-2233d04985a251219d076f19e2afcc3f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-85456297d515c6702fbb4607f0b3ce16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-7c39680b0c5b655b188c64c8ebe5d663.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-031d09713661b23ff2f2a076d78dd29d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-7c39680b0c5b655b188c64c8ebe5d663.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -958,6 +958,9 @@ window.Quarto = {
 <p>From the lab: recent simulations by the group</p>
 </div>
 <div class="sim-grid">
+<figure class="figure"><video src="images/sims/multiscale/lab/multiscale-graded-holes-cantilever.mp4" poster="images/sims/multiscale/lab/multiscale-graded-holes-cantilever.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Cantilever plate whose hole sizes are optimized cell by cell (J. A. Torres).</figcaption></figure>
+<figure class="figure"><video src="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.mp4" poster="images/sims/multiscale/lab/multiscale-eifem-auxetic-lattice.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Auxetic lattice solved by conjugate gradients preconditioned with EIFEM (R. Rubio).</figcaption></figure>
+<figure class="figure"><video src="images/sims/multiscale/lab/multiscale-dirichlet-neumann.mp4" poster="images/sims/multiscale/lab/multiscale-dirichlet-neumann.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Dirichlet–Neumann domain decomposition: two subdomains iterate until they match at the interface (R. Rubio).</figcaption></figure>
 <figure class="figure"><video src="images/sims/multiscale/lab/2024-05-13_gauss-seidel-eifem.mp4" poster="images/sims/multiscale/lab/2024-05-13_gauss-seidel-eifem.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Beam with holes: Gauss–Seidel iterations accelerated by EIFEM (R. Rubio).</figcaption></figure>
 <figure class="figure"><video src="images/sims/multiscale/lab/2025-05-13_auxetic.mp4" poster="images/sims/multiscale/lab/2025-05-13_auxetic.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Auxetic lattice solved with EIFEM in Swan (R. Rubio).</figcaption></figure>
 </div>
@@ -1104,12 +1107,12 @@ window.Quarto = {
 <p>What if material were a cloud of particles that moves to where it is needed? In the PhD thesis of A. A. Méndez-Hernández (with I. Romero), the density is the filtered image of thousands of particles driven by a Wasserstein gradient flow, with a Modica–Mortola perimeter and a penalty that keeps the density below one. The optimal design emerges from where the particles go.</p>
 <div class="video-grid">
 <div class="video-card">
-<video class="media-fixed" src="images/ot/mendez_ot_particles_compliance.mp4" poster="images/ot/mendez_ot_particles_compliance.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
-<p>Compliance minimization as an optimal transport of material particles: a uniform cloud condenses into a truss of thin bars.</p>
+<video class="media-fixed" src="images/ot/mendez_ot_particles_perimeter.mp4" poster="images/ot/mendez_ot_particles_perimeter.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
+<p>Compliance minimization as an optimal transport of material particles, with a perimeter term: a uniform cloud condenses into a cantilever truss.</p>
 </div>
 <div class="video-card">
 <video class="media-fixed" src="images/ot/mendez_ot_density_total_perimeter.mp4" poster="images/ot/mendez_ot_density_total_perimeter.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video>
-<p>The filtered density with a total-perimeter term: material separates into a hierarchical cantilever.</p>
+<p>The density induced by the same particles: material separates into a hierarchical cantilever.</p>
 </div>
 </div>
 <div class="grid">
@@ -1349,6 +1352,8 @@ window.Quarto = {
 <p>From the lab: recent simulations by the group</p>
 </div>
 <div class="sim-grid">
+<figure class="figure"><video src="images/sims/topopt/lab/topopt-cantilever-levelset-holes.mp4" poster="images/sims/topopt/lab/topopt-cantilever-levelset-holes.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Level-set cantilever from a perforated plate: holes grow, merge and settle into a truss (J. A. Torres).</figcaption></figure>
+<figure class="figure"><video src="images/sims/topopt/lab/topopt-arch-bridge-sharp.mp4" poster="images/sims/topopt/lab/topopt-arch-bridge-sharp.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Arch bridge with a sharp interface, converging to a clean truss (J. A. Torres).</figcaption></figure>
 <figure class="figure"><video src="images/sims/topopt/lab/2025-10-28_isodensity.mp4" poster="images/sims/topopt/lab/2025-10-28_isodensity.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Cantilever, isotropic, density method (J. A. Torres).</figcaption></figure>
 <figure class="figure"><video src="images/sims/topopt/lab/2025-10-28_anidensity.mp4" poster="images/sims/topopt/lab/2025-10-28_anidensity.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Same cantilever with anisotropic perimeter, density (J. A. Torres).</figcaption></figure>
 <figure class="figure"><video src="images/sims/topopt/lab/2025-10-28_isolevelset.mp4" poster="images/sims/topopt/lab/2025-10-28_isolevelset.jpg" autoplay="" muted="" loop="" playsinline="" preload="none"></video><figcaption>Cantilever, isotropic, level set (J. A. Torres).</figcaption></figure>
