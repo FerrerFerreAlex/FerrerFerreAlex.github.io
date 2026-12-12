@@ -5,7 +5,7 @@ toc-location: right
 toc-title: "On this page"
 ---
 
-Invited talks and seminars, conference talks, posters, the sessions I have organized, and talks given by members of the group. Slides and videos are linked when available. 45 talks since 2013.
+Invited talks and seminars, conference talks, posters, the sessions I have organized, and talks given by members of the group. Slides and videos are linked when available. 46 talks since 2013.
 
 ## Invited talks and seminars
 
@@ -56,6 +56,10 @@ Invited talks and seminars, conference talks, posters, the sessions I have organ
 - **25 Sep 2013** · Seminar, CIMNE, Barcelona, Spain. *Hierarchical multiscale optimization of microstructure arrangement and macroscopic topology in computational material design*.
 
 ## Conference talks
+
+**2027**
+
+- **27–30 Jun 2027** · [COUPLED 2027, XII International Conference on Coupled Problems in Science and Engineering, invited session IS045](https://coupled2027.cimne.com/), Palma, Spain. (upcoming)
 
 **2025**
 
@@ -139,6 +143,7 @@ Invited talks and seminars, conference talks, posters, the sessions I have organ
 **2027**
 
 - **5–9 Jul 2027** · ESMC 2027, European Solid Mechanics Conference, Louvain-la-Neuve, Belgium. *Mini-symposium on shape and topology optimization, with F. Jouve (upcoming)*.
+- **14–16 Jun 2027** · [ADMOS 2027, XIII International Conference on Adaptive Modeling and Simulation](https://admos2027.cimne.com/), Barcelona, Spain. *Mini-symposium, with M. Giacomini and J. Principe (upcoming)*.
 
 **2026**
 
@@ -182,6 +187,10 @@ Talks presented by PhD students and postdocs of the group on joint work.
 **2026**
 
 - **23–25 Sep 2026** · [HyperTop 2026 (poster)](https://hypertop.cimne.com/), CIMNE, Barcelona. *A mollified approach to the minimal compliance problem. Topology optimization with an optimal transport flavor*. Presented by A. A. Méndez-Hernández, with I. Romero.
+- **19–24 Jul 2026** · [WCCM-ECCOMAS 2026](https://wccm-eccomas2026.org/), Munich, Germany. *Orientation-dependent degradation for anisotropic phase-field fracture*. Presented by G. Villalta, with F. Otero.
+- **19–24 Jul 2026** · [WCCM-ECCOMAS 2026](https://wccm-eccomas2026.org/), Munich, Germany. *EIFEM as a new preconditioning technique for large scale lattice simulation and optimization*. Presented by R. Rubio, with J. A. Hernández and P. Antolín.
+- **19–24 Jul 2026** · [WCCM-ECCOMAS 2026](https://wccm-eccomas2026.org/), Munich, Germany. *Topology optimization with approximated constraints on multi-interface stiffness matrices*. Presented by J. A. Torres, with F. Otero.
+- **1–3 Jul 2026** · [CMN 2026](https://cmn2026.semni.org/), Gijón, Spain. *Anisotropy in phase-field fracture via homogenized orientation-dependent degradation*. Presented by G. Villalta, with F. Otero.
 - **3 Jun 2026** · Jornada CIMNE–CEAM. Presented by J. A. Torres.
 - **28 May 2026** · EMMC 2026, European Mechanics of Materials Conference. *Isotropic phase-field models: linking degradation to microstructural homogenisation*. Presented by G. Villalta, with F. Otero.
 

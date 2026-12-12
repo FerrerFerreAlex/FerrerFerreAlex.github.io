@@ -1,3 +1,4 @@
+- **27–30 Jun 2027** · [COUPLED 2027, XII International Conference on Coupled Problems in Science and Engineering, invited session IS045](https://coupled2027.cimne.com/), Palma, Spain. (upcoming)
 - **7 Apr 2027** · School lecture, UKACM 2027, Glasgow, UK. (upcoming)
 - **20 Nov 2025** · Seminar, EPFL, Lausanne, Switzerland. *Additive manufacturing constraints in topology optimization*. [Slides](https://docs.google.com/presentation/d/1gFIo5w3UtgUUAuMxwP1TGLxT-5K3Yp2Ukf3LVx3PHRY/edit)
 - **27–31 Oct 2025** · [RICAM Special Semester, Workshop: Advanced techniques for design optimization in engineering applications](https://www.ricam.oeaw.ac.at/specsem/specsem2025/workshop2/), Linz, Austria. *Additive manufacturing constraints in topology optimization*. [Slides](https://docs.google.com/presentation/d/1aS2Vme8QyTtRc63Qqm7TtbFU1cNDdRnXeBhMcz80L1Y/edit)

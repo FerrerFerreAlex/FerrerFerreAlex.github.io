@@ -29,6 +29,7 @@ INVITED = [
 ]
 
 CONFERENCE = [
+    ("27–30 Jun 2027", 202706, "COUPLED 2027, XII International Conference on Coupled Problems in Science and Engineering, invited session IS045", "https://coupled2027.cimne.com/", "Palma, Spain", "", "(upcoming)"),
     ("9–11 Sep 2025", 202509, "SIM-AM 2025, 5th International Conference on Simulation for Additive Manufacturing", "https://sim-am2025.cimne.com/", "Pavia, Italy", "Dehomogenization in stress minimization problems", ""),
     ("2–4 Jun 2025", 202506, "Math to Product (M2P 2025)", "https://www.m2p2025.com/M2P2025", "Valencia, Spain", "PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics (invited session IS20)", ""),
     ("4–6 Sep 2024", 202409, "CMN 2024, Congress on Numerical Methods in Engineering", "https://www.ua.pt/en/cmn", "Aveiro, Portugal", "Optimization and dehomogenization of structures with spatially varying complex inclusions", ""),
@@ -65,6 +66,7 @@ POSTERS = [
 ]
 
 ORGANIZED = [
+    ("14–16 Jun 2027", 202706, "ADMOS 2027, XIII International Conference on Adaptive Modeling and Simulation", "https://admos2027.cimne.com/", "Barcelona, Spain", "Mini-symposium, with M. Giacomini and J. Principe (upcoming)", ""),
     ("1–3 Jul 2026", 202607, "CMN 2026, Congress on Numerical Methods in Engineering", "", "Gijón, Spain", "Thematic session TS-030: New trends in shape and topology optimization, with E. Nadal and J. Martínez-Frutos; thematic session TS027: Optimal control, with J. J. Muñoz", ""),
     ("5–9 Jul 2027", 202707, "ESMC 2027, European Solid Mechanics Conference", "", "Louvain-la-Neuve, Belgium", "Mini-symposium on shape and topology optimization, with F. Jouve (upcoming)", ""),
     ("23–25 Sep 2026", 202609, "HyperTop 2026 workshop", "https://hypertop.cimne.com/", "CIMNE, Barcelona", "Co-organizer, with A. Laurain, E. Comellas, J. Príncipe, R. Rubio and J. C. Bellido", ""),
@@ -84,6 +86,10 @@ ORGANIZED = [
 
 # (date, key, event, url, place, title, presenter)
 GROUP = [
+    ("19–24 Jul 2026", 202607, "WCCM-ECCOMAS 2026", "https://wccm-eccomas2026.org/", "Munich, Germany", "Orientation-dependent degradation for anisotropic phase-field fracture", "G. Villalta, with F. Otero"),
+    ("19–24 Jul 2026", 202607, "WCCM-ECCOMAS 2026", "https://wccm-eccomas2026.org/", "Munich, Germany", "EIFEM as a new preconditioning technique for large scale lattice simulation and optimization", "R. Rubio, with J. A. Hernández and P. Antolín"),
+    ("19–24 Jul 2026", 202607, "WCCM-ECCOMAS 2026", "https://wccm-eccomas2026.org/", "Munich, Germany", "Topology optimization with approximated constraints on multi-interface stiffness matrices", "J. A. Torres, with F. Otero"),
+    ("1–3 Jul 2026", 202607, "CMN 2026", "https://cmn2026.semni.org/", "Gijón, Spain", "Anisotropy in phase-field fracture via homogenized orientation-dependent degradation", "G. Villalta, with F. Otero"),
     ("3 Jun 2026", 202606, "Jornada CIMNE–CEAM", "", "", "", "J. A. Torres"),
     ("26–28 Jul 2023", 202307, "SIM-AM 2023, in our mini-symposium", "https://sim-am2023.cimne.com/", "Munich, Germany", "Additive manufacturing constraints in topology optimization through anisotropic perimeter", "J. A. Torres"),
     ("18–22 Jan 2027", 202701, "VIII Congreso de Jóvenes Investigadores, RSME", "", "Zaragoza, Spain", "", "A. A. Méndez-Hernández (upcoming)"),
