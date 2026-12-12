@@ -1,5 +1,6 @@
 ---
 pagetitle: "Alex Ferrer"
+image: images/bistable/printed-state-open.jpg
 page-layout: article
 ---
 
