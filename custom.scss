@@ -219,3 +219,4 @@ video.media-fixed { width: 100%; aspect-ratio: 16/10; object-fit: contain; backg
 .research-page .stl-card p { font-size: .8rem; }
 .research-page .video-grid:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 760px) { .research-page .video-grid:has(> :nth-child(3):last-child) { grid-template-columns: 1fr; } }
+.feature .grid .quarto-figure img { width: 100%; aspect-ratio: 16/10; object-fit: contain; background: #fff; border: 1px solid #eee; border-radius: 6px; }
