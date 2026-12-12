@@ -23,6 +23,7 @@
   <div class="stl-card" data-stl="images/stl/hyperelastic-metamaterial.stl"><img src="images/stl/hyperelastic-metamaterial.png" alt="Holey metamaterial"><button>View in 3D</button><p><strong>Holey metamaterial.</strong> 2×2 sample of circular holes, the classic soft metamaterial that switches pattern under compression.</p></div>
   <div class="stl-card" data-stl="images/stl/auxetic-microstructure.stl"><img src="images/stl/auxetic-microstructure.png" alt="Auxetic microstructure"><button>View in 3D</button><p><strong>Auxetic microstructure.</strong> Topology-optimized auxetic material, 2×2 cells.</p></div>
   <div class="stl-card" data-stl="images/stl/dehomog-lattice-cantilever.stl"><img src="images/stl/dehomog-lattice-cantilever.png" alt="Dehomogenized cantilever lattice"><button>View in 3D</button><p><strong>Dehomogenized lattice.</strong> Stress-minimizing cantilever lattice, the one 3D-printed above.</p></div>
+  <div class="stl-card" data-stl="images/stl/cantilever-levelset-holes.stl"><img src="images/stl/cantilever-levelset-holes.png" alt="Level-set cantilever with X bracing"><button>View in 3D</button><p><strong>Braced cantilever.</strong> Level-set compliance design with an X-braced core, from the Swan tutorials.</p></div>
 </div>
 <script type="importmap">
 { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
