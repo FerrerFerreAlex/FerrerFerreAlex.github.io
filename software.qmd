@@ -4,6 +4,8 @@ title: "Software"
 
 ## Swan: Topology Optimization Laboratory
 
+[![GitHub stars](https://img.shields.io/github/stars/SwanLab/Swan?style=social)](https://github.com/SwanLab/Swan) [![GitHub forks](https://img.shields.io/github/forks/SwanLab/Swan?style=social)](https://github.com/SwanLab/Swan/fork)
+
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-7}
 [Swan](https://github.com/SwanLab/Swan) is an open-source MATLAB laboratory for topology optimization that I created and lead at CIMNE. It has over 200 stars and more than 30 contributors on GitHub, and it is the platform behind most of the results on this site, as well as the theses of the group.

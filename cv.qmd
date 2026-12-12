@@ -115,6 +115,15 @@ Over forty conference talks since 2015 (ECCOMAS, WCCM, WCSMO, SIM-AM, COMPLAS, C
 - Referee for CMAME, IJNME, SMO, SICON, Mathematics and Mechanics of Solids, MMAS, Mathematics and Computers in Simulation, Applied Mathematical Modelling, Comptes Rendus Mécanique, Composite Structures, AES, JSV, FEAD and SN Applied Sciences.
 - Member of SEMNI, IACM and ISSMO (since 2016).
 
+## Outreach
+
+- SEMNI video-interview series with leading researchers in computational mechanics (first episode with E. Cueto, Universidad de Zaragoza, 2025).
+- Energy optimization of the humanitarian vessel Open Arms Uno: applied research with social impact, IV UPC Social Commitment Award 2023 ([UPC news](https://www.upc.edu/en/press-room/news/the-fnb-contributes-innovative-technology-to-reduce-fuel-consumption-on-the-open-arms-rescue-vessel)).
+- Talk on CubeSat design with topology optimization at Secpho, the Catalan photonics and deep-tech cluster, 2025.
+- Organizer of the Math-SOMMa Junior Meeting for young mathematicians, CRM, 2024.
+- Supervised theses featured in the press: best Master thesis in aeronautics, 2018 ([Actualidad Aeroespacial](https://actualidadaeroespacial.com/25323-2/)).
+- Physics Department teaching days, UPC (talks on teaching methodology), 2024.
+
 ## Software
 
 - Creator and lead developer of [Swan](https://github.com/SwanLab/Swan), an open-source MATLAB topology optimization laboratory (since 2017, more than 30 contributors).

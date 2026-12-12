@@ -7,7 +7,7 @@ title: "Teaching"
 - **Computational Engineering (Optimization)**, MSc in Civil Engineering, Escola de Camins, UPC.
 - **Numerical Modelling (Finite Element Method)**, MSc in Civil Engineering, Escola de Camins, UPC.
 - **Càlcul Vectorial i Equacions Diferencials**, Bachelor in Civil Engineering, Escola de Camins, UPC.
-- **Write winning proposals: a hands-on Marie Curie proposal writing course**, with Ester Comellas, UPC Doctoral School (since 2026).
+- **[Write winning proposals: a hands-on Marie Curie proposal writing course](https://doctorat.upc.edu/en/doctoral-candidates/cross-disciplinary-training/courses/write-winning-proposals-a-hands-on-marie-curie-proposal-writing-course)**, with Ester Comellas, UPC Doctoral School (since 2026). A practical course for PhD students and postdocs preparing MSCA Postdoctoral Fellowship applications: from the research idea to the evaluation criteria, with real examples and peer review of drafts.
 
 ## Previous courses
 
