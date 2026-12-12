@@ -11,6 +11,7 @@ project:
     - "images/tutorials/*"
     - "images/connectivity/*.jpg"
     - "images/ot/*.jpg"
+    - "images/kirigami/*.jpg"
     - "files/**"
     - "stl-viewer.js"
   render:

@@ -111,6 +111,22 @@ Simulations and prototypes (click to enlarge)
 {{< include _sims_multistable_lab.md >}}
 
 
+### Rotating units and kirigami
+
+Cutting a sheet into rigid units joined by thin hinges turns a simple material into a mechanism: the units rotate, the sheet unfolds and its shape changes by tens of percent at small strain. Hyperelastic simulations follow the whole deployment, not only its end state, and show that the same sheet can reach the same open configuration along different paths. Which path is taken, and at what energy cost, is the question behind our current work on transition sequences.
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+![A hexagonal kirigami sheet, closed and fully deployed: small cuts let the units rotate.](images/kirigami/kirigami-hex-states.jpg){group="kirigami" loading="lazy"}
+:::
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<video class="media-fixed" src="images/kirigami/kirigami-square-two-paths.mp4" poster="images/kirigami/kirigami-square-two-paths.jpg" autoplay muted loop playsinline preload="metadata"></video>
+<p class="figure-caption">The same sheet, two paths to the same open state: uniform opening (left) and a front that sweeps across it (right).</p>
+```
+:::
+:::
+
 ## Architected materials {#materials}
 
 ::: {.grid}
