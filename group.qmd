@@ -126,6 +126,110 @@ Internship: Chambolle–Pock methods for perimeter<br>
 
 :::
 
+## Internships and collaboration grants
+
+Students who joined the group for an internship, mostly at CIMNE, or with a *beca de col·laboració* at UPC.
+
+::: {.people-grid}
+
+::: {.person-card}
+[JD]{.initials}
+
+**Jordina De Juan Sánchez**<br>
+Internship: Nucleus-0 feasibility study (Singular Power)<br>
+[UPC ESEIAAT · CIMNE · since 2026]{.meta}
+:::
+
+::: {.person-card}
+[MF]{.initials}
+
+**Marc Ferrero Fuentes**<br>
+Internship: topology optimization for industry (Addicraft)<br>
+[UPC ESEIAAT · CIMNE · since 2026]{.meta}
+:::
+
+::: {.person-card}
+[MS]{.initials}
+
+**Madelina Scorici Girleanu**<br>
+Internship and bachelor thesis: topology optimization (FLEXION)<br>
+[UPC ESEIAAT · CIMNE · since 2026]{.meta}
+:::
+
+::: {.person-card}
+[AB]{.initials}
+
+**Abril Jin Bertrán Garrigós**<br>
+Internships (bachelor, then master): machine learning to accelerate simulations<br>
+[UPC ESEIAAT · CIMNE · 2025–27]{.meta}
+:::
+
+::: {.person-card}
+![](images/people/pablo-urioste.jpg){fig-alt="Pablo Urioste Alarcón"}
+
+**Pablo Urioste Alarcón**<br>
+Internship: trajectory optimization with Singular Aircraft<br>
+[UPC ESEIAAT · CIMNE · since 2025]{.meta}
+:::
+
+::: {.person-card}
+![](images/people/marc-lopez.jpg){fig-alt="Marc López Súria"}
+
+**Marc López Súria**<br>
+Internship: trajectory optimization with Singular Aircraft<br>
+[UPC ESEIAAT · CIMNE · since 2025]{.meta}
+:::
+
+::: {.person-card}
+![](images/people/rosa-galan.jpg){fig-alt="Rosa Galán Muñoz"}
+
+**Rosa Galán Muñoz**<br>
+Internship: Singular Aircraft projects, with F. Otero<br>
+[UPC ESEIAAT · CIMNE · 2025–26]{.meta}
+:::
+
+::: {.person-card}
+[JS]{.initials}
+
+**Joel Sendra Revuelta**<br>
+Summer internship: Swan<br>
+[UPC CFIS · CIMNE · 2025]{.meta}
+:::
+
+::: {.person-card}
+[OS]{.initials}
+
+**Oliver Schwahofer**<br>
+Internship: lattice microstructures in Swan, with R. Rubio and J. A. Torres<br>
+[TU München · 2023–24]{.meta}
+:::
+
+::: {.person-card}
+[PC]{.initials}
+
+**Pau Climent**<br>
+Beca de col·laboració<br>
+[UPC, Department of Physics · 2024–25]{.meta}
+:::
+
+::: {.person-card}
+![](images/people/pau-tarres.jpg){fig-alt="Pau Tarrés"}
+
+**Pau Tarrés**<br>
+Beca de col·laboració<br>
+[UPC, Department of Physics · 2023–24]{.meta}
+:::
+
+::: {.person-card}
+[YA]{.initials}
+
+**Youness Azhazzan El Bouazaoui**<br>
+Beca de col·laboració<br>
+[UPC, Department of Physics · 2022–23]{.meta}
+:::
+
+:::
+
 ## Master's and Bachelor's theses
 
 Over seventy theses since 2017, mostly at ESEIAAT (Aerospace Engineering) and now also at the Escola de Camins. Several became papers (J. Geli on SIMP-ALL in 3D; B. Descalzi and A. Mañeru on [buckling of columns](https://doi.org/10.1016/j.ijsolstr.2026.114105)) or won awards (A. J. Bertrán, Melosh Medal finalist 2026; A. Sorribas, Terrassa research fellowship; F. de la Fuente, best Master thesis in aeronautics). Most are on [UPCommons](https://upcommons.upc.edu/).
