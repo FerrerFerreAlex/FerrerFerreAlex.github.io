@@ -5,6 +5,7 @@ project:
     - "images/**/*.mp4"
     - "images/**/*.stl"
     - "files/**"
+    - "stl-viewer.js"
   render:
     - "*.qmd"
     - "!tools/"

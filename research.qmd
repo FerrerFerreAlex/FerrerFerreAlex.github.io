@@ -142,6 +142,12 @@ Optimizing a structure at the scale of its microstructure is computationally out
 
 ![Stress-minimizing dehomogenized lattice for a cantilever (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).](images/multiscale/dehomog-cantilever.png){group="multiscale" loading="lazy" width="40%" fig-align="center"}
 
+### Fracture via homogenization
+
+Homogenization also links damage and fracture to the microstructure: the degradation function of a phase-field model can be derived from the homogenized response of a cracked cell, instead of being postulated (with G. Villalta and F. Otero; [Int. J. Fracture 2025](https://link.springer.com/article/10.1007/s10704-025-00861-3), [Eng. Fract. Mech. 2026](https://www.sciencedirect.com/science/article/pii/S0013794426006594)).
+
+![Phase-field damage pattern computed with a homogenization-based degradation model (G. Villalta).](images/multiscale/phasefield-damage.png){group="multiscale" width="45%" fig-align="center"}
+
 ### Stress-minimizing lattices
 
 Minimizing the maximum stress, rather than compliance, asks the microstructure to avoid stress concentrations. Super-ellipse holes with optimized shape and orientation do this far better than circles, and dehomogenization turns the optimal fields into printable lattices (MSCA MADAM, with G. Allaire and P. Geoffroy-Donders).

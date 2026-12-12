@@ -18,6 +18,23 @@ title: "Teaching"
 - Aerospace Vehicles (coordinator; created the course), MSc in Aeronautical Engineering, ESEIAAT-UPC, 2014–2018. Student surveys 4.8–5.0/5.
 - Project tutor and jury, MAP511, École Polytechnique, 2018–2019.
 
+## Student projects in 3D
+
+Drone frames designed by students with generative design and topology optimization, ready for 3D printing. Click on a model to rotate it.
+
+```{=html}
+<div class="stl-grid">
+  <div class="stl-card" data-stl="images/stl/uav-droneframe.stl"><img src="images/stl/uav-droneframe.png" alt="Drone frame"><button>View in 3D</button><p><strong>Drone frame.</strong> Generative design of a quadcopter frame.</p></div>
+  <div class="stl-card" data-stl="images/stl/uav-frame-v1.stl"><img src="images/stl/uav-frame-v1.png" alt="Drone frame variant"><button>View in 3D</button><p><strong>Frame, second design.</strong> A lighter variant of the same concept.</p></div>
+  <div class="stl-card" data-stl="images/stl/uav-longrange.stl"><img src="images/stl/uav-longrange.png" alt="Long-range drone"><button>View in 3D</button><p><strong>Long-range drone.</strong> Full assembly with the optimized frame.</p></div>
+</div>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+               "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+<script type="module" src="stl-viewer.js"></script>
+```
+
 ## Lectures on video
 
 **An excursion into Machine Learning and its application to Computational Engineering.** [CIMNE Summer School](https://csums2022.cimne.com/), Barcelona, July 2022 (16 h).
