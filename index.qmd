@@ -140,4 +140,13 @@ How do we let topology change freely, while keeping designs regular, connected a
 
 ## Collaborators
 
-Grégoire Allaire (École Polytechnique) · Samuel Amstutz (Avignon) · José Carlos Bellido (UCLM) · Ester Comellas (UPC) · Patrick Farrell (Oxford) · Joaquín A. Hernández (UPC) · Antoine Laurain (Duisburg–Essen) · Fermín Otero (CIMNE) · Javier Príncipe (UPC) · Ignacio Romero (UPM, IMDEA)
+Grégoire Allaire (École Polytechnique) · Samuel Amstutz (Avignon) · José Carlos Bellido (UCLM) · Ester Comellas (UPC) · Charles Dapogny (CNRS, Grenoble) · Patrick Farrell (Oxford) · Peter Gangl (RICAM, Linz) · Joaquín A. Hernández (UPC) · Antoine Laurain (Duisburg–Essen) · Jesús Martínez-Frutos (UPCT) · Rogelio Ortigosa (UPCT) · Fermín Otero (CIMNE) · Javier Príncipe (UPC) · Ignacio Romero (UPM, IMDEA)
+
+## Contact
+
+::: {.contact}
+**Alex Ferrer**<br>
+Office C2-302b (Building C2, third floor), Campus Nord UPC<br>
+C/ Jordi Girona 1-3, 08034 Barcelona, Spain<br>
+[alex.ferrer@upc.edu](mailto:alex.ferrer@upc.edu) · [aferrer@cimne.upc.edu](mailto:aferrer@cimne.upc.edu)
+:::

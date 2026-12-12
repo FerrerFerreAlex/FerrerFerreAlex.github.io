@@ -119,11 +119,11 @@ Selection is by interest, not grades. Weekly 30-minute meetings, flexible schedu
 
 **Some current topics:**
 
-- Bistable and multistable metamaterials: design, simulation and 3D printing
-- Mechanical metamaterials for 3D printing
-- Design of a motorcycle seat with flexible lattices (with Asorcad)
-- Drone structures with generative design and 3D printing
-- Optimal control of UAV trajectories and autopilots (with Singular Aircraft)
+- Bistable and multistable metamaterials: design, hyperelastic simulation and 3D printing
+- Shape and topology optimization of civil engineering structures (bridges, shells, connections)
+- Finite element and optimization methods for civil and structural engineering (Escola de Camins)
+- Optimal control of aircraft and UAV trajectories, mission management and autopilots (with Singular Aircraft)
 - Fast solvers: preconditioning, domain decomposition and machine learning
+- Mechanical metamaterials and lattices for additive manufacturing
 
 Your own proposals are welcome. [Write to me](mailto:alex.ferrer@upc.edu?subject=Thesis%20or%20position%20enquiry) with a few lines about yourself and what interests you.
