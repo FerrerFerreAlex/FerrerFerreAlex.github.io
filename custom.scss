@@ -121,3 +121,18 @@ details summary { cursor: pointer; font-family: $font-family-sans-serif; font-we
 .feature { background: #f4fafd; border-left: 4px solid $skyblue; border-radius: 6px; padding: 1rem 1.2rem; margin: 1.5rem 0 1rem; }
 .feature-label { display: block; font-family: $font-family-sans-serif; font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: darken($skyblue, 10%); font-weight: 700; }
 .feature p { margin-bottom: .3rem; }
+
+/* design -> print row and printed vs simulated */
+.design-row { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; gap: .6rem; margin: 1rem 0; }
+.design-row figcaption { font-size: .8rem; }
+@media (max-width: 760px) { .design-row { grid-template-columns: 1fr; } .design-row .state-arrow { text-align: center; transform: rotate(90deg); } }
+.compare-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; margin: 1rem 0 1.5rem; }
+.compare { position: relative; }
+.compare img { width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 6px; background: #f3f6f8; }
+.compare figure { margin: 0; }
+.compare figcaption { font-size: .8rem; }
+.compare-tag { position: absolute; top: .4rem; left: .4rem; z-index: 2; font-family: $font-family-sans-serif; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: .1rem .5rem; border-radius: 3px; background: $skyblue; color: #fff; }
+.compare-tag.printed { background: #333; }
+.compare-grid { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 900px) { .compare-grid { grid-template-columns: repeat(2, 1fr); } }
+.compare img { object-fit: contain; background: #fff; border: 1px solid #eee; }

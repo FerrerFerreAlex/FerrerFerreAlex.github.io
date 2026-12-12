@@ -20,19 +20,63 @@ Soft architected materials can hold several stable configurations and switch bet
 
 ### One structure, two stable shapes
 
-::: {.state-pair}
+::: {.design-row}
 ::: {.state}
-![**State A.** Open configuration.](images/bistable/printed-state-open.jpg){group="states"}
+![**Design.** Curved-beam bistable lattice, ready to print.](images/bistable/design-curved-beam-3x3.png){group="states"}
+:::
+::: {.state-arrow}
+→
+:::
+::: {.state}
+![**Printed, state A.** Open configuration.](images/bistable/printed-state-open.jpg){group="states"}
 :::
 ::: {.state-arrow}
 ⇄
 :::
 ::: {.state}
-![**State B.** Snapped configuration.](images/bistable/printed-state-closed.jpg){group="states"}
+![**Printed, state B.** Snapped configuration.](images/bistable/printed-state-closed.jpg){group="states"}
 :::
 :::
 
 The same 3D-printed lattice rests in either configuration with no external force: every curved ligament has snapped through to its second equilibrium. Which states exist, how much energy separates them and how the structure travels from one to the other are all decided by the geometry, and that geometry is what we optimize.
+
+### From simulation to print
+
+::: {.compare-grid}
+::: {.compare}
+[Simulated]{.compare-tag}
+
+![Level-set topology optimization of a snap-through (negative-stiffness) mechanism in Swan.](images/bistable/sim-snapthrough-levelset.gif){group="compare" loading="lazy"}
+:::
+::: {.compare}
+[Printed]{.compare-tag .printed}
+
+![The optimized mechanism, 3D-printed, snapping between its two states.](images/bistable/printed-snapthrough.gif){group="compare" loading="lazy"}
+:::
+::: {.compare}
+[Simulated]{.compare-tag}
+
+![Hyperelastic simulation of a lattice of rotating units opening in two directions.](images/bistable/sim-lattice-expand.gif){group="compare" loading="lazy"}
+:::
+::: {.compare}
+[Printed]{.compare-tag .printed}
+
+![The printed lattice, deployed by hand into its expanded stable state.](images/bistable/printed-lattice-expand.gif){group="compare" loading="lazy"}
+:::
+:::
+
+### Choosing the energy barrier
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+![Before: two stable states $u_1$, $u_3$ separated by a high barrier at $u_2$.](images/bistable/landscape_before.png){group="energy"}
+:::
+::: {.g-col-12 .g-col-md-6}
+![After shape optimization: the energy jump between the states is prescribed.](images/bistable/landscape_after.png){group="energy"}
+:::
+:::
+
+![Initial and optimized 3D geometry with its three equilibrium branches (Hadj Slimane, Farrell, Paganini, Ferrer, [arXiv:2609.12816](https://arxiv.org/abs/2609.12816)).](images/bistable/energyjump-3d-initial-vs-opt.png){group="energy" loading="lazy"}
 
 ::: {.sims-label}
 Simulations and prototypes (click to enlarge)
