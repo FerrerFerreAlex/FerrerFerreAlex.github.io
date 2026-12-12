@@ -4,6 +4,9 @@ project:
   resources:
     - "images/**/*.mp4"
     - "images/**/*.stl"
+    - "images/sims/**/*.jpg"
+    - "images/bistable/*.jpg"
+    - "images/stress/*.jpg"
     - "files/**"
     - "stl-viewer.js"
   render:

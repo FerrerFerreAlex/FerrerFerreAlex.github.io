@@ -67,7 +67,10 @@ The same 3D-printed lattice rests in either configuration with no external force
 ::: {.compare}
 [Printed]{.compare-tag .printed}
 
-![The printed lattice, deployed by hand into its expanded stable state.](images/bistable/printed-lattice-expand.gif){group="compare" loading="lazy"}
+```{=html}
+<video src="images/bistable/printed-lattice-stretch-green.mp4" poster="images/bistable/printed-lattice-stretch-green.jpg" autoplay muted loop playsinline preload="metadata"></video>
+```
+The printed lattice, pulled open by hand: the rotating units deploy together.
 :::
 ::: {.compare}
 [Simulated]{.compare-tag}
