@@ -9,6 +9,7 @@
 - **29 Jan 2026** · Abimael Campillo has defended his undergraduate final thesis on Real-Time Optimal Trajectory Generation for Fixed-Wing UAVs in Firefighting Missions via Numerical Integration and Constrained Optimization. Congratulations Abi!
 - **27 Jan 2026** · Accompanying [Ester Comellas](https://wwwdfen.webs.upc.edu/php_pagina_web/person_id.php?id=ester.comellas) during the visit of the Aeronautical Engineering students to [Singular Aircraft](https://singularaircraft.com/en).
 - **21 Jan 2026** · New batteries design [Horizon Europe proposal](https://cordis.europa.eu/programme/id/HORIZON_HORIZON-CL5-2026-01-D2-05) lead by [IREC](https://www.irec.cat/) submitted. Thanks to all partners from your work.
+- **20 Jan 2026** · Formal presentation of the first results of the mission management system (MMS) we develop with [Singular Aircraft](https://singularaircraft.com/): optimal trajectories around terrain and no-fly zones, computed in seconds. Proud of the students behind it!
 - **19 Jan 2026** · Giulio Renieri is defending his final Master thesis on Thermomechanical topology optimization for batteries. Very nice work!
 - **14 Jan 2026** · [Ignacio Romero](https://materiales.imdea.org/people/ignacio-romero/) and Andres Méndez are visiting us and Samuel. Very nice to discuss about Optimal transport.
 - **13-16 Jan 2026** · [Samuel Amstutz](https://samuelamstutz.wordpress.com/) is visiting us. Discussing about Chambolle-Pock, optimal transport, plasticity and many different things. As always, Very nice to have you here!
@@ -25,12 +26,13 @@
 - **3 Dec 2025** · Attending Xarfa2Market from [CIM-UPC](https://www.cimupc.org/) to learn about new trends in additive manufacturing.
 - **3 Dec 2025** · [SEMNI](https://semni.org/) Young Members meeting for new communication strategies.
 - **26–28 Nov 2025** · Visiting [Ignacio Romero](https://materiales.imdea.org/people/ignacio-romero/), [David Portillo](https://portalcientifico.upm.es/es/ipublic/researcher/332376), and Andrés Mendez at UPM (Madrid) to discuss optimal transport and incremental variational schemes for nonlinear elasticity.
-- **20–21 Nov 2025** · Visiting [Pablo Antolin](https://people.epfl.ch/pablo.antolin) and Raul Rubio, together with [Joaquin Hernandez](https://apren.upc.edu/es/professorat/1089925), at [EPFL](https://www.epfl.ch/schools/sb/research/math/) to advance in preconditioning and reduced order models for structural optimization.
+- **20–21 Nov 2025** · Visiting [Pablo Antolin](https://people.epfl.ch/pablo.antolin) and Raul Rubio, together with [Joaquin Hernandez](https://apren.upc.edu/es/professorat/1089925), at [EPFL](https://www.epfl.ch/schools/sb/research/math/) to advance in preconditioning and reduced order models for structural optimization, and giving a seminar at EPFL on additive manufacturing constraints in topology optimization.
 - **19 Nov 2025** · Attending the [Diderot project](https://www.didearot-project.eu/) meeting at [BSC](https://www.bsc.es/es).
 - **18 Nov 2025** · Visit of the [Singular team](https://singularaircraft.com/) at CIMNE to explore future research projects.
 - **12 Nov 2025** · Meeting with [Michael Kofler](https://www.tuwien.at/mwbw/ilsb/team/team-leichtbau/michael-kofler/) about latent spaces in reduced order models for lattice optimization.
 - **11 Nov 2025** · General meeting of the Executive Commission of [SEMNI](https://semni.org/).
 - **7 Nov 2025** · Meeting with the Structural Analysis team of [Airbus](https://www.airbus.com/es/about-us/our-worldwide-presence/airbus-in-europe/airbus-en-espana) about preconditioning for large-scale structures.
+- **Nov 2025** · Talk at the [LaCàN](https://www.lacan.upc.edu/) seminar at UPC, my new home group. Great to share our work with the lab!
 - **6–7 Nov 2025** · Visit of [Luca Calatroni](https://sites.google.com/view/lucacalatroni/home). Nice [seminar](https://www.lacan.upc.edu/model-aware-learning-for-image-reconstruction-problems-in-fluorescence-microscopy/) and very interesting discussions about bi-level optimization.
 - **27-31 Oct 2025** · Attending to RICAM special semester on [Shape and Topology optimization](https://www.ricam.oeaw.ac.at/specsem/specsem2025/workshop2/). Very nice workshop organized by [Peter Gangl](https://www.applied.math.tugraz.at/~gangl/)and [Theodore Cherrière](https://tcherrie.github.io/) and very happy to see many friends.
 - **22 Oct 2025** · Preparing with Ester Comellas a new course for writing [Marie Curie individual fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/).
