@@ -157,7 +157,7 @@ Internship and bachelor thesis: topology optimization (FLEXION)<br>
 :::
 
 ::: {.person-card}
-[AB]{.initials}
+![](images/people/abril-bertran.jpg){fig-alt="Abril Jin Bertrán Garrigós"}
 
 **Abril Jin Bertrán Garrigós**<br>
 Internships (bachelor, then master): machine learning to accelerate simulations<br>
