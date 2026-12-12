@@ -32,7 +32,7 @@
 - **12 Nov 2025** · Meeting with [Michael Kofler](https://www.tuwien.at/mwbw/ilsb/team/team-leichtbau/michael-kofler/) about latent spaces in reduced order models for lattice optimization.
 - **11 Nov 2025** · General meeting of the Executive Commission of [SEMNI](https://semni.org/).
 - **7 Nov 2025** · Meeting with the Structural Analysis team of [Airbus](https://www.airbus.com/es/about-us/our-worldwide-presence/airbus-in-europe/airbus-en-espana) about preconditioning for large-scale structures.
-- **Nov 2025** · Talk at the [LaCàN](https://www.lacan.upc.edu/) seminar at UPC, my new home group. Great to share our work with the lab!
+- **Nov 2025** · Talk at the [LaCàN](https://www.lacan.upc.edu/) seminar at UPC. Great to share our work with the lab!
 - **6–7 Nov 2025** · Visit of [Luca Calatroni](https://sites.google.com/view/lucacalatroni/home). Nice [seminar](https://www.lacan.upc.edu/model-aware-learning-for-image-reconstruction-problems-in-fluorescence-microscopy/) and very interesting discussions about bi-level optimization.
 - **27–31 Oct 2025** · Attending RICAM special semester on [Shape and Topology optimization](https://www.ricam.oeaw.ac.at/specsem/specsem2025/workshop2/). Very nice workshop organized by [Peter Gangl](https://www.applied.math.tugraz.at/~gangl/)and [Theodore Cherrière](https://tcherrie.github.io/) and very happy to see many friends.
 - **22 Oct 2025** · Preparing with Ester Comellas a new course for writing [Marie Curie individual fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/).

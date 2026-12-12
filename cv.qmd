@@ -101,7 +101,7 @@ Over forty conference talks since 2015 (ECCOMAS, WCCM, WCSMO, SIM-AM, COMPLAS, C
 ## Organization
 
 - **HyperTop 2026**, workshop on hyperelastic shape and topology optimization, CIMNE, Barcelona, 2026.
-- **LaCàN seminar series**, UPC and CIMNE, co-organizer with M. Giacomini, from 2027.
+- **LaCàN seminar series**, UPC and CIMNE, co-organizer with M. Giacomini, M. Aguirre, A. Muixí and D. Codony, from 2027.
 - Mini-symposia on shape and topology optimization at ESMC 2027 (with F. Jouve), SIM-AM 2025, ESMC 2025 (with F. Jouve), ADMOS 2025, ECCOMAS 2024, CMN 2024, SIM-AM 2023, M2P 2023, SIAM MS 2020/21, PGMO Days 2019–2020 and CMN 2018.
 - Organizing committee, Math-SOMMa Junior Meeting, CRM, Barcelona, 2024.
 - Scientific committees: MATCOMP 2025, JOFA 4 (Paris, 2019), 22nd UPC final bachelor project award (2021).
