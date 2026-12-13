@@ -182,7 +182,7 @@ Talks presented by PhD students and postdocs of the group on joint work.
 
 **2027**
 
-- **18–22 Jan 2027** · VIII Congreso de Jóvenes Investigadores, RSME, Zaragoza, Spain. Presented by A. A. Méndez-Hernández (upcoming).
+- **18–22 Jan 2027** · VIII Congreso de Jóvenes Investigadores, RSME, Zaragoza, Spain. *A regularized particle method for the perimeter functional with a Wasserstein gradient flow implementation*. Presented by A. A. Méndez-Hernández (upcoming).
 
 **2026**
 

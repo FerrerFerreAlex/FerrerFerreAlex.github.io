@@ -94,7 +94,7 @@ GROUP = [
     ("1–3 Jul 2026", 202607, "CMN 2026", "https://cmn2026.semni.org/", "Gijón, Spain", "Anisotropy in phase-field fracture via homogenized orientation-dependent degradation", "G. Villalta, with F. Otero"),
     ("3 Jun 2026", 202606, "Jornada CIMNE–CEAM", "", "", "", "J. A. Torres"),
     ("26–28 Jul 2023", 202307, "SIM-AM 2023, in our mini-symposium", "https://sim-am2023.cimne.com/", "Munich, Germany", "Additive manufacturing constraints in topology optimization through anisotropic perimeter", "J. A. Torres"),
-    ("18–22 Jan 2027", 202701, "VIII Congreso de Jóvenes Investigadores, RSME", "", "Zaragoza, Spain", "", "A. A. Méndez-Hernández (upcoming)"),
+    ("18–22 Jan 2027", 202701, "VIII Congreso de Jóvenes Investigadores, RSME", "", "Zaragoza, Spain", "A regularized particle method for the perimeter functional with a Wasserstein gradient flow implementation", "A. A. Méndez-Hernández (upcoming)"),
     ("23–25 Sep 2026", 202609, "HyperTop 2026 (poster)", "https://hypertop.cimne.com/", "CIMNE, Barcelona", "A mollified approach to the minimal compliance problem. Topology optimization with an optimal transport flavor", "A. A. Méndez-Hernández, with I. Romero"),
     ("28 May 2026", 202605, "EMMC 2026, European Mechanics of Materials Conference", "", "", "Isotropic phase-field models: linking degradation to microstructural homogenisation", "G. Villalta, with F. Otero"),
     ("27–31 Oct 2025", 202510, "RICAM Special Semester workshop (poster)", "https://www.ricam.oeaw.ac.at/specsem/specsem2025/workshop2/", "Linz, Austria", "Additive manufacturing constraints in topology optimization", "J. A. Torres"),
