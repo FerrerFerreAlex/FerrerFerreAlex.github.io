@@ -116,6 +116,14 @@ Master thesis: nonlinear filters for topology optimization<br>
 [TU Munich · 2024]{.meta}
 :::
 
+::: {.person-card}
+![](images/people/oliver-schwahofer.jpg){fig-alt="Oliver Schwahofer"}
+
+**Oliver Schwahofer**<br>
+Internship: lattice microstructures in Swan, with R. Rubio and J. A. Torres<br>
+[TU Munich · 2023–24]{.meta}
+:::
+
 :::
 
 ## Internships
@@ -129,7 +137,7 @@ Students who joined the group for an internship, mostly at CIMNE and UPC.
 
 **Jules Fossey**<br>
 Internship: Chambolle–Pock methods for perimeter<br>
-[2026–27]{.meta}
+[ISAE-Supméca, Paris · CIMNE · 2026–27]{.meta}
 :::
 
 ::: {.person-card}
@@ -194,14 +202,6 @@ Internship: Singular Aircraft projects, with F. Otero<br>
 **Joel Sendra Revuelta**<br>
 Internship: optimal navigation of the Open Arms vessel, with X. Martínez<br>
 [UPC CFIS · CIMNE · 2025]{.meta}
-:::
-
-::: {.person-card}
-![](images/people/oliver-schwahofer.jpg){fig-alt="Oliver Schwahofer"}
-
-**Oliver Schwahofer**<br>
-Internship: lattice microstructures in Swan, with R. Rubio and J. A. Torres<br>
-[TU München · 2023–24]{.meta}
 :::
 
 ::: {.person-card}
