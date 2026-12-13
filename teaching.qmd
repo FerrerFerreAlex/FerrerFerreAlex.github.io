@@ -15,7 +15,7 @@ title: "Teaching"
 - Numerical Optimization with applications in Machine Learning and Aeronautical Engineering (responsible; created the course), Bachelor, ESEIAAT-UPC, 2020–2025.
 - Hypersonic Aerodynamics (responsible; created the course), MSc in Aeronautical Engineering, ESEIAAT-UPC, 2023–2025.
 - ENIA: Airspace, Navigation and Infrastructures (responsible), Bachelor, ESEIAAT-UPC, 2024–2025.
-- Aerospace Vehicles (coordinator; created the course), MSc in Aeronautical Engineering, ESEIAAT-UPC, 2014–2018. Student surveys 4.8–5.0/5.
+- Aerospace Vehicles (coordinator; created the course), MSc in Aeronautical Engineering, ESEIAAT-UPC, 2014/15–2017/18. Student surveys 4.8–5.0/5.
 - Project tutor and jury, MAP511 and PSC (Projet scientifique collectif), École Polytechnique, 2018–2019.
 
 ## Student projects in 3D

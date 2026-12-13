@@ -18,7 +18,7 @@ INVITED = [
     ("8 Mar 2023", 202303, "Coffee seminar, PDE group, The Queen's College, University of Oxford", "", "Oxford, UK", "Structural optimization: past and recent advances", "[Slides](https://drive.google.com/file/d/1lyKv2ugW6rqGJzFOQpj4Bo8AsqNngIyb/view)"),
     ("7 Mar 2023", 202303, "Numerical Analysis Group, University of Oxford", "https://www.maths.ox.ac.uk/node/62251", "Oxford, UK", "Dehomogenization: a new technique for multi-scale topology optimization", "[Slides](https://drive.google.com/file/d/1Ns4IJ1goYpUYpOUVTrai8k_LXAWN2e2M/view)"),
     ("3 Nov 2021", 202111, "Keynote, MECOM 2021, Argentine Congress on Computational Mechanics", "", "online", "Stress minimization for lattice structures", "[Video](https://www.youtube.com/watch?v=byX-h1FdMdQ)"),
-    ("Jan 2021", 202101, "WCCM-ECCOMAS 2020, invited talk in MS122", "https://www.wccm-eccomas2020.org/frontal/MSList.asp", "online", "Stress minimization for lattice structures", ""),
+    ("Jan 2021", 202101, "WCCM-ECCOMAS 2020, invited talk in MS122", "", "online", "Stress minimization for lattice structures", ""),
     ("7 Dec 2018", 201812, "ANR SHAPO, Shape Optimization days", "http://www.velichkov.it/workshop_shapo.html", "Grenoble, France", "Connecting shape and topological derivatives with the SIMP method", ""),
     ("4 Dec 2018", 201812, "Seminar, Centre de Mathématiques Appliquées (CMAP), École Polytechnique", "", "Palaiseau, France", "A consistent relaxation of optimal design problems for coupling shape and topological derivatives: numerical aspects", ""),
     ("17 Nov 2017", 201711, "Applied Mathematics seminar, ETSI, Universidad de Castilla-La Mancha", "", "Ciudad Real, Spain", "SIMP-ALL: a generalized SIMP method based on topological and shape derivatives", ""),
@@ -31,7 +31,7 @@ INVITED = [
 CONFERENCE = [
     ("27–30 Jun 2027", 202706, "COUPLED 2027, XII International Conference on Coupled Problems in Science and Engineering, invited session IS045", "https://coupled2027.cimne.com/", "Palma, Spain", "", "(upcoming)"),
     ("9–11 Sep 2025", 202509, "SIM-AM 2025, 5th International Conference on Simulation for Additive Manufacturing", "https://sim-am2025.cimne.com/", "Pavia, Italy", "Dehomogenization in stress minimization problems", ""),
-    ("2–4 Jun 2025", 202506, "Math to Product (M2P 2025)", "https://www.m2p2025.com/M2P2025", "Valencia, Spain", "PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics (invited session IS20)", ""),
+    ("4–6 Jun 2025", 202506, "Math to Product (M2P 2025)", "", "Valencia, Spain", "PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics (invited session IS20)", ""),
     ("4–6 Sep 2024", 202409, "CMN 2024, Congress on Numerical Methods in Engineering", "https://www.ua.pt/en/cmn", "Aveiro, Portugal", "Optimization and dehomogenization of structures with spatially varying complex inclusions", ""),
     ("3–7 Jun 2024", 202406, "ECCOMAS 2024, 9th European Congress on Computational Methods in Applied Sciences and Engineering, invited talk in MS162", "https://eccomas2024.org/", "Lisbon, Portugal", "Dehomogenization in stress minimization", ""),
     ("25–28 Sep 2023", 202309, "EUCCO 2023, 6th European Conference on Computational Optimization", "", "Heidelberg, Germany", "Dehomogenization in stress minimization problems", "[Slides](https://drive.google.com/file/d/1YMopQeLL03l-CcYNzp3JlfblErLRTk1z/view)"),
@@ -66,15 +66,15 @@ POSTERS = [
 ]
 
 ORGANIZED = [
-    ("14–16 Jun 2027", 202706, "ADMOS 2027, XIII International Conference on Adaptive Modeling and Simulation", "https://admos2027.cimne.com/", "Barcelona, Spain", "Mini-symposium, with M. Giacomini and J. Principe (upcoming)", ""),
+    ("14–16 Jun 2027", 202706, "ADMOS 2027, XIII International Conference on Adaptive Modeling and Simulation", "https://admos2027.cimne.com/", "Barcelona, Spain", "Mini-symposium, with M. Giacomini and J. Príncipe (upcoming)", ""),
     ("1–3 Jul 2026", 202607, "CMN 2026, Congress on Numerical Methods in Engineering", "", "Gijón, Spain", "Thematic session TS-030: New trends in shape and topology optimization, with E. Nadal and J. Martínez-Frutos; thematic session TS027: Optimal control, with J. J. Muñoz", ""),
     ("5–9 Jul 2027", 202707, "ESMC 2027, European Solid Mechanics Conference", "", "Louvain-la-Neuve, Belgium", "Mini-symposium on shape and topology optimization, with F. Jouve (upcoming)", ""),
     ("23–25 Sep 2026", 202609, "HyperTop 2026 workshop", "https://hypertop.cimne.com/", "CIMNE, Barcelona", "Co-organizer, with A. Laurain, E. Comellas, J. Príncipe, R. Rubio and J. C. Bellido", ""),
     ("9–11 Sep 2025", 202509, "SIM-AM 2025", "https://sim-am2025.cimne.com/", "Pavia, Italy", "Invited session IS17: New applications of topology optimization in the context of additive manufacturing, with F. Auricchio and B. Bogosel", ""),
-    ("9–11 Jul 2025", 202507, "MATCOMP 2025, XVI Congreso Nacional de Materiales Compuestos", "https://matcomp2025.cimne.com/", "Barcelona, Spain", "Scientific organizer", ""),
+    ("8–10 Jul 2025", 202507, "MATCOMP 2025, XVI Congreso Nacional de Materiales Compuestos", "https://matcomp2025.cimne.com/", "Barcelona, Spain", "Scientific committee", ""),
     ("7–11 Jul 2025", 202507, "ESMC 2025, 12th European Solid Mechanics Conference", "https://esmc2025.sciencesconf.org/", "Lyon, France", "Mini-symposium 7.6 on shape and topology optimization, with F. Jouve", ""),
     ("9–11 Jun 2025", 202506, "ADMOS 2025, XII International Conference on Adaptive Modeling and Simulation", "https://admos2025.cimne.com/", "Barcelona, Spain", "Mini-symposium: Advances in geometrical model generation based on shape and topology optimization tools, with J. J. Ródenas, E. Nadal, O. Navarro and J. Martínez-Frutos", ""),
-    ("2–4 Jun 2025", 202506, "M2P 2025", "https://www.m2p2025.com/M2P2025", "Valencia, Spain", "Session co-organizer", ""),
+    ("4–6 Jun 2025", 202506, "M2P 2025", "", "Valencia, Spain", "Session co-organizer", ""),
     ("4–6 Sep 2024", 202409, "CMN 2024", "https://www.ua.pt/en/cmn", "Aveiro, Portugal", "Session TS16: Recent advances in shape and topology optimization, with J. Martínez-Frutos", ""),
     ("2024", 202401, "Math-SOMMa Junior Meeting, CRM", "", "Barcelona, Spain", "Organizing committee", ""),
     ("26–28 Jul 2023", 202307, "SIM-AM 2023", "https://sim-am2023.cimne.com/", "Munich, Germany", "Mini-symposium: Advanced methods and innovative technologies for the optimal design of structures and materials, with M. Giacomini, S. Perotto and N. Ferro", ""),
@@ -94,14 +94,14 @@ GROUP = [
     ("1–3 Jul 2026", 202607, "CMN 2026", "https://cmn2026.semni.org/", "Gijón, Spain", "Anisotropy in phase-field fracture via homogenized orientation-dependent degradation", "G. Villalta, with F. Otero"),
     ("3 Jun 2026", 202606, "Jornada CIMNE–CEAM", "", "", "", "J. A. Torres"),
     ("26–28 Jul 2023", 202307, "SIM-AM 2023, in our mini-symposium", "https://sim-am2023.cimne.com/", "Munich, Germany", "Additive manufacturing constraints in topology optimization through anisotropic perimeter", "J. A. Torres"),
-    ("18–22 Jan 2027", 202701, "VIII Congreso de Jóvenes Investigadores, RSME", "", "Zaragoza, Spain", "A regularized particle method for the perimeter functional with a Wasserstein gradient flow implementation", "A. A. Méndez-Hernández (upcoming)"),
-    ("23–25 Sep 2026", 202609, "HyperTop 2026 (poster)", "https://hypertop.cimne.com/", "CIMNE, Barcelona", "A mollified approach to the minimal compliance problem. Topology optimization with an optimal transport flavor", "A. A. Méndez-Hernández, with I. Romero"),
+    ("18–22 Jan 2027", 202701, "VIII Congreso de Jóvenes Investigadores, RSME", "", "Zaragoza, Spain", "A regularized particle method for the perimeter functional with a Wasserstein gradient flow implementation", "A. A. Méndez Hernández (upcoming)"),
+    ("23–25 Sep 2026", 202609, "HyperTop 2026 (poster)", "https://hypertop.cimne.com/", "CIMNE, Barcelona", "A mollified approach to the minimal compliance problem. Topology optimization with an optimal transport flavor", "A. A. Méndez Hernández, with I. Romero"),
     ("28 May 2026", 202605, "EMMC 2026, European Mechanics of Materials Conference", "", "", "Isotropic phase-field models: linking degradation to microstructural homogenisation", "G. Villalta, with F. Otero"),
     ("27–31 Oct 2025", 202510, "RICAM Special Semester workshop (poster)", "https://www.ricam.oeaw.ac.at/specsem/specsem2025/workshop2/", "Linz, Austria", "Additive manufacturing constraints in topology optimization", "J. A. Torres"),
-    ("9–11 Jul 2025", 202507, "MATCOMP 2025", "https://matcomp2025.cimne.com/", "Barcelona, Spain", "Definition of shell-like reduced-order models for studying laminated composite structures with discontinuities", "F. Turon, with F. Otero and X. Martínez"),
-    ("9–11 Jul 2025", 202507, "MATCOMP 2025", "https://matcomp2025.cimne.com/", "Barcelona, Spain", "Non-linear filtering for local minimum length and overhang control in topology optimization", "J. A. Torres, with M. Esmail and F. Otero"),
+    ("8–10 Jul 2025", 202507, "MATCOMP 2025", "https://matcomp2025.cimne.com/", "Barcelona, Spain", "Definition of shell-like reduced-order models for studying laminated composite structures with discontinuities", "F. Turon, with F. Otero and X. Martínez"),
+    ("8–10 Jul 2025", 202507, "MATCOMP 2025", "https://matcomp2025.cimne.com/", "Barcelona, Spain", "Non-linear filtering for local minimum length and overhang control in topology optimization", "J. A. Torres, with M. Esmail and F. Otero"),
     ("9–11 Jun 2025", 202506, "ADMOS 2025", "https://admos2025.cimne.com/", "Barcelona, Spain", "Local perimeter and non-linear filtering for controlling minimum length and overhang in topology optimization", "J. A. Torres, with M. Esmail and F. Otero"),
-    ("2–4 Jun 2025", 202506, "M2P 2025", "https://www.m2p2025.com/M2P2025", "Valencia, Spain", "", "R. Rubio"),
+    ("4–6 Jun 2025", 202506, "M2P 2025", "", "Valencia, Spain", "Preconditioning iterative solvers via reduced-order modelling for the simulation of lattice structures", "R. Rubio, with J. A. Hernández"),
     ("25–28 May 2025", 202505, "COUPLED 2025, ECCOMAS thematic conference", "", "Villasimius, Italy", "Local perimeter and non-linear filtering for minimum length and overhang control in topology optimization", "J. A. Torres, with M. Esmail and F. Otero"),
     ("30–31 Jan 2025", 202501, "1st GIMC–SEMNI joint workshop", "https://gimc.semni.org/", "Barcelona, Spain", "Definition of shell-like reduced-order models compatible with classical shell theories", "F. Turon, with F. Otero and X. Martínez"),
     ("22 Jan 2025", 202501, "LaCàN seminar, UPC", "", "Barcelona, Spain", "Preconditioning iterative solvers via reduced-order modelling", "R. Rubio"),
@@ -158,7 +158,7 @@ def section(rows, group=False):
     return "\n".join(out) + "\n"
 
 
-n_talks = len(INVITED) + len(CONFERENCE)
+n_talks = sum(1 for r in INVITED + CONFERENCE if "upcoming" not in r[-1])
 page = f"""---
 title: "Talks"
 toc: true

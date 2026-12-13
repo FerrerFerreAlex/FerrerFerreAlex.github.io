@@ -14,7 +14,7 @@ title: "Curriculum vitae"
 - **Marie Skłodowska-Curie fellow**, CMAP, École Polytechnique, with G. Allaire, 2019–2021.
 - **TecnioSpring Marie Curie COFUND fellow**, 2018–2019.
 - **Postdoctoral researcher**, LSSC/FEMPAR group (S. Badia), UPC, HPC for topology optimization, 2017–2018.
-- **Adjunct lecturer** (Profesor Associat), UPC, 2015–2018.
+- **Adjunct lecturer** (Professor Associat), UPC, 2015–2018.
 - **Predoctoral researcher**, CIMNE, FPI fellow, 2011–2017.
 
 ::: {.paris-strip}
@@ -72,15 +72,14 @@ The Marie Curie years in Paris (2018–2021), with the MMOF group of Grégoire A
 - 1st GIMC–SEMNI joint workshop, Barcelona, 2025: *Dehomogenization of structures with spatially varying complex inclusions*.
 - New Frontiers in Homogenization and Fractional Calculus, CRM, Barcelona, 2025.
 - *Structural optimization: past and recent advances.* TU Wien, JKU Linz and Oxford PDE group, 2023.
-- *Dehomogenization: a new technique for multiscale topology optimization.* Numerical Analysis Group, Oxford, 2023; Coffee Seminar, The Queen's College, Oxford, 2023.
+- *Dehomogenization: a new technique for multiscale topology optimization.* Numerical Analysis Group, Oxford, 2023.
 - *Dehomogenization in stress minimization problems.* ICIAM, Tokyo, 2023; WCSMO-15, Cork, 2023; EUCCO, Heidelberg, 2023; ECCOMAS, Lisbon, 2024; A 3 × 60 tour of optimal design, Autrans, 2024.
 - *PDE-constrained optimization using homogenization for topology optimization and phase-field fracture.* Math to Product, Valencia, 2025.
-- *Stress minimization for lattice structures.* SIM-AM, Pavia, 2019; WCCM-ECCOMAS 2020; COMPLAS 2021; ECCOMAS 2022.
-- MS122, WCCM-ECCOMAS 2020 (online, 2021).
+- *Stress minimization for lattice structures.* WCCM-ECCOMAS 2020, MS122 (online, 2021).
 - ANR-SHAPO Shape Optimization days, Grenoble, 2018; CMAP seminar, École Polytechnique, 2018.
 - Seminars at Universidad de Castilla-La Mancha (2017), Universidade de Lisboa (2017) and Université d'Avignon (2016).
 
-Over forty conference talks since 2013 (ECCOMAS, WCCM, WCSMO, SIM-AM, COMPLAS, CMN, EUCCO and others). The full list, with slides, posters, sessions organized and talks by the group, is on the [Talks](talks.qmd) page.
+Over forty talks since 2013 (ECCOMAS, WCCM, WCSMO, SIM-AM, COMPLAS, CMN, EUCCO and others). The full list, with slides, posters, sessions organized and talks by the group, is on the [Talks](talks.qmd) page.
 
 ## PhD juries and evaluation panels
 

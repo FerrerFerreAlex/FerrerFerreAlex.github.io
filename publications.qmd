@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
 :::
 
 ::: {.pub data-themes="multiscale"}
-[Accelerating structural optimization via EIFEM: a ROM-based preconditioner.]{.title} R. Rubio, **A. Ferrer**, J. A. Hernández, P. Antolin. Preprint, 2026. [arXiv:2609.20053](https://arxiv.org/abs/2609.20053) · [PDF](https://arxiv.org/pdf/2609.20053)
+[Accelerating structural optimization via EIFEM: a ROM-based preconditioner.]{.title} R. Rubio, **A. Ferrer**, J. A. Hernández, P. Antolín. Preprint, 2026. [arXiv:2609.20053](https://arxiv.org/abs/2609.20053) · [PDF](https://arxiv.org/pdf/2609.20053)
 :::
 
 ::: {.pub data-themes="multistable topopt"}

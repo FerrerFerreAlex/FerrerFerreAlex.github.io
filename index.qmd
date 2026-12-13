@@ -94,7 +94,7 @@ Simulated and printed: one structure, several stable shapes, and hyperelastic si
 :::
 :::
 
-What if material were a cloud of particles that flows to where it is needed? Minimizing compliance becomes a Wasserstein gradient flow: thousands of particles (left) condense into the optimal cantilever, whose density emerges from where they go (right). PhD work of A. A. Méndez-Hernández, with I. Romero. [More on optimal transport →](research.qmd#optimal-transport)
+What if material were a cloud of particles that flows to where it is needed? Minimizing compliance becomes a Wasserstein gradient flow: thousands of particles (left) condense into the optimal cantilever, whose density emerges from where they go (right). PhD work of A. A. Méndez Hernández, with I. Romero. [More on optimal transport →](research.qmd#optimal-transport)
 :::
 
 ::: {.feature}
@@ -195,7 +195,7 @@ How fast can we compute the best trajectory an aircraft can actually fly, around
 - **9 Oct 2026** · Abril Jin Bertrán, whose bachelor thesis I supervised with Raul Rubio, was a finalist of the **Robert J. Melosh Medal Competition** at Duke University! Super proud of you Abril!
 - **23–25 Sep 2026** · **HyperTop 2026** at CIMNE: three days of hyperelasticity, shape and topology optimization with friends from all over Europe. Thanks everyone for coming!
 - **Sep 2026** · New preprint on arXiv: [Controlling the energy jump of multistable structures using shape optimization](https://arxiv.org/abs/2609.12816), with A. Hadj Slimane, Patrick Farrell and Alberto Paganini.
-- **Jun 2026** · Two PhD defenses in one week: **Dr. Raul Rubio** and **Dr. José Antonio Torres**. Congratulations to both!!
+- **Jun 2026** · Two PhD defenses a week apart: **Dr. Raul Rubio** and **Dr. José Antonio Torres**. Congratulations to both!!
 :::
 
 [All news →](news.qmd)

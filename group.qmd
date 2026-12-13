@@ -101,7 +101,7 @@ PhD stay: connectivity constraints<br>
 :::
 
 ::: {.person-card}
-[GR]{.initials}
+![](images/people/giulio-renieri.jpg){fig-alt="Giulio Renieri"}
 
 **Giulio Renieri**<br>
 Master thesis: thermo-mechanical topology optimization of EV battery modules as structural elements<br>
@@ -232,7 +232,7 @@ Internship (beca de col·laboració)<br>
 
 ## Master's and Bachelor's theses
 
-Over seventy theses since 2017, mostly at ESEIAAT (Aerospace Engineering) and now also at the Escola de Camins. Several became papers (J. Geli on SIMP-ALL in 3D; B. Descalzi and A. Mañeru on [buckling of columns](https://doi.org/10.1016/j.ijsolstr.2026.114105)) or won awards (A. J. Bertrán, Melosh Medal finalist 2026; A. Sorribas, Terrassa research fellowship; F. de la Fuente, best Master thesis in aeronautics). Most are on [UPCommons](https://upcommons.upc.edu/).
+Over seventy theses since 2017, mostly at ESEIAAT (Aerospace Engineering) and now also at the Escola de Camins. Several became papers (B. Descalzi and A. Mañeru on [buckling of columns](https://doi.org/10.1016/j.ijsolstr.2026.114105)) or won awards (A. J. Bertrán, Melosh Medal finalist 2026; A. Sorribas, Terrassa research fellowship; F. de la Fuente, best Master thesis in aeronautics). Most are on [UPCommons](https://upcommons.upc.edu/).
 
 {{< include _theses.md >}}
 

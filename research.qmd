@@ -361,9 +361,9 @@ A slender structure rarely fails because the material breaks: it buckles. Maximi
 
 ## Optimal transport and gradient flows {#optimal-transport}
 
-What if material were a cloud of particles that moves to where it is needed? In the PhD thesis of A. A. Méndez-Hernández (with I. Romero), the density is the filtered image of thousands of particles driven by a Wasserstein gradient flow, with a Modica–Mortola perimeter and a penalty that keeps the density below one. The optimal design emerges from where the particles go. Behind it is a precise structure: a mollified Modica–Mortola compliance functional whose minimization is a Wasserstein gradient flow, which brings the tools of optimal transport (convexity along geodesics, JKO schemes) into topology optimization.
+What if material were a cloud of particles that moves to where it is needed? In the PhD thesis of A. A. Méndez Hernández (with I. Romero), the density is the filtered image of thousands of particles driven by a Wasserstein gradient flow, with a Modica–Mortola perimeter and a penalty that keeps the density below one. The optimal design emerges from where the particles go. Behind it is a precise structure: a mollified Modica–Mortola compliance functional whose minimization is a Wasserstein gradient flow, which brings the tools of optimal transport (convexity along geodesics, JKO schemes) into topology optimization.
 
-**Key paper.** A mollified Modica–Mortola compliance formulation with Wasserstein gradient-flow structure (with A. A. Méndez-Hernández and I. Romero, in preparation).
+**Key paper.** A mollified Modica–Mortola compliance formulation with Wasserstein gradient-flow structure (with A. A. Méndez Hernández and I. Romero, in preparation).
 
 ::: {.video-grid}
 ::: {.video-card}
@@ -535,7 +535,7 @@ Can a model trained on simulations replace, or at least accelerate, the expensiv
 ![From the lecture notes: forward propagation in a neural network.](images/research/machine-learning.jpg){loading="lazy"}
 :::
 ::: {.g-col-12 .g-col-md-7}
-**Theses.** On the use of machine learning for accelerating iterative solvers in structural analysis (A. J. Bertrán) · Iterative solvers for metamaterials modelling via machine learning · Accelerating buckling modes computation of skin panels via machine learning (N. Heinz) · Shape optimization of an airfoil via machine learning · Earth observation satellite planning with deep reinforcement learning and transformers (M. Gironès, with G. Morales) · Variational autoencoders. The full list is in [Group](group.qmd#masters-and-bachelors-theses).
+**Theses.** On the use of machine learning for accelerating iterative solvers in structural analysis (A. J. Bertrán) · Iterative solvers for metamaterials modelling via machine learning · Accelerating buckling modes computation of skin panels via machine learning (N. Heinz) · Shape optimization of an airfoil via machine learning · Earth observation satellite planning with deep reinforcement learning and transformers (G. Morales; M. Gironès) · Variational autoencoders. The full list is in [Group](group.qmd#masters-and-bachelors-theses).
 :::
 :::
 
@@ -566,7 +566,7 @@ We transcribe the equations of flight by direct collocation into sparse nonlinea
 ![No-fly zones and waypoints with an imposed heading.](images/trajectories/mms-nfz-waypoints-heading.jpg){group="traj" loading="lazy"}
 :::
 ::: {.g-col-12 .g-col-md-6}
-![A flyable first guess (Hybrid A* plus inverse dynamics) lets the interior-point solver converge where cold starts stall (TFG P. Urioste, 2026).](images/trajectories/urioste-warmstart-hybridastar.jpg){group="traj" loading="lazy"}
+![A flyable first guess (Hybrid A* plus inverse dynamics) lets the interior-point solver converge where cold starts stall (bachelor thesis of P. Urioste, 2026).](images/trajectories/urioste-warmstart-hybridastar.jpg){group="traj" loading="lazy"}
 :::
 ::: {.g-col-12 .g-col-md-6}
 ![From a graph-search path...](images/trajectories/mms-hybridastar-path.jpg){group="traj" loading="lazy"}

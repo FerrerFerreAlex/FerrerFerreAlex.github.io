@@ -3,7 +3,7 @@
 - **20 Nov 2025** · Seminar, EPFL, Lausanne, Switzerland. *Additive manufacturing constraints in topology optimization*. [Slides](https://docs.google.com/presentation/d/1gFIo5w3UtgUUAuMxwP1TGLxT-5K3Yp2Ukf3LVx3PHRY/edit)
 - **27–31 Oct 2025** · [RICAM Special Semester, Workshop: Advanced techniques for design optimization in engineering applications](https://www.ricam.oeaw.ac.at/specsem/specsem2025/workshop2/), Linz, Austria. *Additive manufacturing constraints in topology optimization*. [Slides](https://docs.google.com/presentation/d/1aS2Vme8QyTtRc63Qqm7TtbFU1cNDdRnXeBhMcz80L1Y/edit)
 - **9–11 Sep 2025** · [SIM-AM 2025, 5th International Conference on Simulation for Additive Manufacturing](https://sim-am2025.cimne.com/), Pavia, Italy. *Dehomogenization in stress minimization problems*.
-- **2–4 Jun 2025** · [Math to Product (M2P 2025)](https://www.m2p2025.com/M2P2025), Valencia, Spain. *PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics (invited session IS20)*.
+- **4–6 Jun 2025** · Math to Product (M2P 2025), Valencia, Spain. *PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics (invited session IS20)*.
 - **24–25 Mar 2025** · [New Frontiers in Homogenization and Fractional Calculus, CRM](https://www.crm.cat/school-on-new-frontiers-in-homogenization-and-fractional-calculus/), Barcelona, Spain. *Dehomogenization in stress minimization problems*.
 - **30–31 Jan 2025** · [1st GIMC–SEMNI joint workshop](https://gimc.semni.org/), Barcelona, Spain. *Dehomogenization of structures with spatially varying complex inclusions*.
 - **4–6 Sep 2024** · [CMN 2024, Congress on Numerical Methods in Engineering](https://www.ua.pt/en/cmn), Aveiro, Portugal. *Optimization and dehomogenization of structures with spatially varying complex inclusions*.
@@ -24,7 +24,7 @@
 - **7–9 Sep 2021** · [COMPLAS 2021, International Conference on Computational Plasticity](https://complas2021.cimne.com/), Barcelona, Spain. *Stress minimization for lattice structures*.
 - **13–18 Jun 2021** · WCSMO-14, 14th World Congress of Structural and Multidisciplinary Optimization, online. *Stress minimization for lattice structures*.
 - **May 2021** · SIAM Conference on Mathematical Aspects of Materials Science (MS21), MS58, online.
-- **Jan 2021** · [WCCM-ECCOMAS 2020, invited talk in MS122](https://www.wccm-eccomas2020.org/frontal/MSList.asp), online. *Stress minimization for lattice structures*.
+- **Jan 2021** · WCCM-ECCOMAS 2020, invited talk in MS122, online. *Stress minimization for lattice structures*.
 - **Jan 2020** · Vercors 2020, workshop on shape and topology optimization, Vercors, France. *Stress minimization for lattice structures (with P. Geoffroy-Donders and G. Allaire)*.
 - **Oct 2019** · New trends in PDE-constrained optimization, RICAM Special Semester, Linz, Austria. *Stress minimization for lattice structures (with G. Allaire)*.
 - **Oct 2019** · JOFA 2019, Journées Optimisation de Formes et Applications, Paris, France. *Stress minimization for lattice structures (with G. Allaire)*.

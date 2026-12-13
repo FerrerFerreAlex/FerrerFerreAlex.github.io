@@ -10,7 +10,7 @@ What has been going on in the group: defenses, papers, visits, talks and a few o
 
 - **Dec 2026** · From January I co-organize with [Matteo Giacomini](https://www.lacan.upc.edu/author/matteo-giacomini/), Miquel Aguirre, Alba Muixí and David Codony the [LaCàN](https://www.lacan.upc.edu/) seminar series, also part of the [CIMNE](https://www.cimne.com/) seminars: first Wednesday of every month at 12:00. The first guests are already booked. Come and join us!
 - **30 Nov 2026** · Member of the research-plan panel of Enrico Savona, PhD student in Applied Mathematics at UPC. Very nice project, good luck Enrico!
-- **23 Nov 2026** · Congratulations to Montserrat Dolz from our [CAMMS](https://cimne.com/research/research-clusters/aeronautical-marine-automotive-and-energy-engineering/composites-and-advanced-materials-for-multifunctional-structures/) group on her PhD defense on additively manufactured composite materials. Happy to be part of the committee, congratulations Dr. Dolz!
+- **23 Nov 2026** · Congratulations to Montserrat Dolz from our [CAMMS](https://cimne.com/research/research-clusters/aeronautical-marine-automotive-and-energy-engineering/composites-and-advanced-materials-for-multifunctional-structures/) group on her PhD defense on additively manufactured composite materials. Happy to be a substitute member of the committee, congratulations Dr. Dolz!
 - **Oct–Nov 2026** · Organizing with [François Jouve](https://scholar.google.com/citations?user=oTkaqKwAAAAJ) a mini-symposium on shape and topology optimization at [ESMC 2027](https://esmc2027.sciencesconf.org/) (Louvain-la-Neuve, 5–9 July 2027). See you there!
 - **16 Oct 2026** · Happy to join the PhD committee of Gianmarco Boscolo (Padova–UPC cotutelle).
 - **9 Oct 2026** · [Abril Jin Bertrán](group.qmd#masters-and-bachelors-theses), whose bachelor thesis I supervised with [Raul Rubio](group.qmd), was one of the finalists of the **[Robert J. Melosh Medal Competition](https://cee.duke.edu/about/awards/melosh/)** at Duke University! Super proud of you Abril!
@@ -28,7 +28,7 @@ What has been going on in the group: defenses, papers, visits, talks and a few o
 - **2 Sep 2026** · Kick-off of **Nucleus-0** with **Singular Power**, a feasibility study of a thorium accelerator-driven subcritical reactor together with UPC colleagues. I coordinate one of the work packages. A completely new world for me, very excited!
 - **1 Sep 2026** · New chapter! After almost 11 years in the Aeronautics section of the [Physics Department](https://fisica.upc.edu/en), I move to the Department of Civil and Environmental Engineering ([DECA](https://deca.upc.edu/en)) at the [Escola de Camins](https://camins.upc.edu/en). Thanks to all my aero colleagues for these years!
 - **23 Jul 2026** · Good news from [Gerard Villalta](group.qmd): our paper [Isotropic phase-field models: linking degradation to microstructural homogenisation](https://hdl.handle.net/2117/473159), with [Fermín Otero](https://web.cimne.upc.edu/users/fotero/), is accepted in Engineering Fracture Mechanics. Well done Gerard!
-- **20–24 Jul 2026** · [Gerard Villalta](group.qmd) presents our phase-field work at [WCCM-ECCOMAS 2026](https://wccm-eccomas2026.org/).
+- **19–24 Jul 2026** · [Gerard Villalta](group.qmd) presents our phase-field work at [WCCM-ECCOMAS 2026](https://wccm-eccomas2026.org/).
 - **17 Jul 2026** · Bachelor thesis defenses of [Pablo Urioste](group.qmd#masters-and-bachelors-theses), Pol Morató, [Marc López](group.qmd#masters-and-bachelors-theses), David Rodrigo and Sergio Sanz. Congratulations to all of you!
 - **16 Jul 2026** · [Abril Jin Bertrán](group.qmd#masters-and-bachelors-theses) and [Raul Rubio](group.qmd) present to [Airbus](https://www.airbus.com/en) our work on accelerating eigenpair computations with machine learning and EIFEM. Great job!
 - **14 Jul 2026** · Bachelor thesis defenses of [Ivan Mateos](group.qmd#masters-and-bachelors-theses), [Carlos Monreal](group.qmd#masters-and-bachelors-theses), Marc Freixinet, Eliot Gravellier and Marc Gironès. Congratulations!
@@ -48,7 +48,7 @@ What has been going on in the group: defenses, papers, visits, talks and a few o
 - **8 May 2026** · Together with [Ester Comellas](https://www.lacan.upc.edu/author/ester-comellas/), supporting [Singular Aircraft](https://singularaircraft.com/en)'s candidacy to the Spanish National Innovation Award. Fingers crossed for the team!
 - **22 Apr 2026** · Meeting at [CIMNE](https://www.cimne.com/) with [Singular Aircraft](https://singularaircraft.com/en), [Ester Comellas](https://www.lacan.upc.edu/author/ester-comellas/) and [Fermín Otero](https://web.cimne.upc.edu/users/fotero/) to explore new R&D lines.
 - **17–22 Apr 2026** · [Raul Rubio](group.qmd) and [José Antonio Torres](group.qmd) deposit their PhD theses. Almost there!
-- **20 Apr 2026** · [FLEXION](https://www.cimne.com/sgp/rtd/Project.aspx?id=1030) meeting with [Antoine Laurain](https://www.antoinelaurain.com/).
+- **20 Apr 2026** · FLEXION meeting with [Antoine Laurain](https://www.antoinelaurain.com/).
 - **Mar 2026** · Paternity leave, see you soon!
 - **11 Mar 2026** · Kick-off with [Stijn Koppen](https://www.amolf.nl/people/stijn-koppen/) ([AMOLF](https://www.amolf.nl/)) of [Carlos Monreal](group.qmd#masters-and-bachelors-theses)'s bachelor thesis on multi-DOF compliant mechanisms, with [José Antonio Torres](group.qmd). Thanks Stijn!
 - **11 Mar 2026** · Preparing with [Corrado Maurini](https://www.dalembert.upmc.fr/home/maurini/) [Gerard Villalta](group.qmd)'s research stay in Paris.
@@ -58,7 +58,7 @@ What has been going on in the group: defenses, papers, visits, talks and a few o
 - **27 Feb 2026** · Meeting with [Patrick Farrell](https://pefarrell.org/) about new joint ideas.
 - **26 Feb 2026** · Online meeting with [Pablo Antolín](https://people.epfl.ch/pablo.antolin) ([EPFL](https://www.epfl.ch/en/)) on preconditioning and reduced order models.
 - **25 Feb 2026** · Lunch with [Addicraft](https://www.addicrafteng.com/) and [CIMNE](https://www.cimne.com/) Tecnología, with [Fermín Otero](https://web.cimne.upc.edu/users/fotero/), to push the transfer of our topology optimization know-how.
-- **24 Feb 2026** · Topology optimization in Julia with [Jesús Martínez Frutos](https://personas.upct.es/perfil/jesus.martinez), without GridapTopOpt this time.
+- **24 Feb 2026** · Topology optimization in Julia with [Jesús Martínez-Frutos](https://personas.upct.es/perfil/jesus.martinez), without GridapTopOpt this time.
 {{< include _news_old.md >}}
 
 :::

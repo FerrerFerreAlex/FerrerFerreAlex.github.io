@@ -5,7 +5,7 @@ toc-location: right
 toc-title: "On this page"
 ---
 
-Invited talks and seminars, conference talks, posters, the sessions I have organized, and talks given by members of the group. Slides and videos are linked when available. 46 talks since 2013.
+Invited talks and seminars, conference talks, posters, the sessions I have organized, and talks given by members of the group. Slides and videos are linked when available. 44 talks since 2013.
 
 ## Invited talks and seminars
 
@@ -34,7 +34,7 @@ Invited talks and seminars, conference talks, posters, the sessions I have organ
 **2021**
 
 - **3 Nov 2021** · Keynote, MECOM 2021, Argentine Congress on Computational Mechanics, online. *Stress minimization for lattice structures*. [Video](https://www.youtube.com/watch?v=byX-h1FdMdQ)
-- **Jan 2021** · [WCCM-ECCOMAS 2020, invited talk in MS122](https://www.wccm-eccomas2020.org/frontal/MSList.asp), online. *Stress minimization for lattice structures*.
+- **Jan 2021** · WCCM-ECCOMAS 2020, invited talk in MS122, online. *Stress minimization for lattice structures*.
 
 **2018**
 
@@ -64,7 +64,7 @@ Invited talks and seminars, conference talks, posters, the sessions I have organ
 **2025**
 
 - **9–11 Sep 2025** · [SIM-AM 2025, 5th International Conference on Simulation for Additive Manufacturing](https://sim-am2025.cimne.com/), Pavia, Italy. *Dehomogenization in stress minimization problems*.
-- **2–4 Jun 2025** · [Math to Product (M2P 2025)](https://www.m2p2025.com/M2P2025), Valencia, Spain. *PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics (invited session IS20)*.
+- **4–6 Jun 2025** · Math to Product (M2P 2025), Valencia, Spain. *PDE-constrained optimization using homogenization for topology optimization and phase-field fracture mechanics (invited session IS20)*.
 
 **2024**
 
@@ -143,7 +143,7 @@ Invited talks and seminars, conference talks, posters, the sessions I have organ
 **2027**
 
 - **5–9 Jul 2027** · ESMC 2027, European Solid Mechanics Conference, Louvain-la-Neuve, Belgium. *Mini-symposium on shape and topology optimization, with F. Jouve (upcoming)*.
-- **14–16 Jun 2027** · [ADMOS 2027, XIII International Conference on Adaptive Modeling and Simulation](https://admos2027.cimne.com/), Barcelona, Spain. *Mini-symposium, with M. Giacomini and J. Principe (upcoming)*.
+- **14–16 Jun 2027** · [ADMOS 2027, XIII International Conference on Adaptive Modeling and Simulation](https://admos2027.cimne.com/), Barcelona, Spain. *Mini-symposium, with M. Giacomini and J. Príncipe (upcoming)*.
 
 **2026**
 
@@ -153,10 +153,10 @@ Invited talks and seminars, conference talks, posters, the sessions I have organ
 **2025**
 
 - **9–11 Sep 2025** · [SIM-AM 2025](https://sim-am2025.cimne.com/), Pavia, Italy. *Invited session IS17: New applications of topology optimization in the context of additive manufacturing, with F. Auricchio and B. Bogosel*.
-- **9–11 Jul 2025** · [MATCOMP 2025, XVI Congreso Nacional de Materiales Compuestos](https://matcomp2025.cimne.com/), Barcelona, Spain. *Scientific organizer*.
+- **8–10 Jul 2025** · [MATCOMP 2025, XVI Congreso Nacional de Materiales Compuestos](https://matcomp2025.cimne.com/), Barcelona, Spain. *Scientific committee*.
 - **7–11 Jul 2025** · [ESMC 2025, 12th European Solid Mechanics Conference](https://esmc2025.sciencesconf.org/), Lyon, France. *Mini-symposium 7.6 on shape and topology optimization, with F. Jouve*.
 - **9–11 Jun 2025** · [ADMOS 2025, XII International Conference on Adaptive Modeling and Simulation](https://admos2025.cimne.com/), Barcelona, Spain. *Mini-symposium: Advances in geometrical model generation based on shape and topology optimization tools, with J. J. Ródenas, E. Nadal, O. Navarro and J. Martínez-Frutos*.
-- **2–4 Jun 2025** · [M2P 2025](https://www.m2p2025.com/M2P2025), Valencia, Spain. *Session co-organizer*.
+- **4–6 Jun 2025** · M2P 2025, Valencia, Spain. *Session co-organizer*.
 
 **2024**
 
@@ -182,11 +182,11 @@ Talks presented by PhD students and postdocs of the group on joint work.
 
 **2027**
 
-- **18–22 Jan 2027** · VIII Congreso de Jóvenes Investigadores, RSME, Zaragoza, Spain. *A regularized particle method for the perimeter functional with a Wasserstein gradient flow implementation*. Presented by A. A. Méndez-Hernández (upcoming).
+- **18–22 Jan 2027** · VIII Congreso de Jóvenes Investigadores, RSME, Zaragoza, Spain. *A regularized particle method for the perimeter functional with a Wasserstein gradient flow implementation*. Presented by A. A. Méndez Hernández (upcoming).
 
 **2026**
 
-- **23–25 Sep 2026** · [HyperTop 2026 (poster)](https://hypertop.cimne.com/), CIMNE, Barcelona. *A mollified approach to the minimal compliance problem. Topology optimization with an optimal transport flavor*. Presented by A. A. Méndez-Hernández, with I. Romero.
+- **23–25 Sep 2026** · [HyperTop 2026 (poster)](https://hypertop.cimne.com/), CIMNE, Barcelona. *A mollified approach to the minimal compliance problem. Topology optimization with an optimal transport flavor*. Presented by A. A. Méndez Hernández, with I. Romero.
 - **1 Jul 2026** · ICMAMS 2026, 5th International Conference on Mechanics of Advanced Materials and Structures, Toulouse, France. *Geometric control of anisotropy in periodic microstructures via area-preserving lattice deformation*. Presented by G. Mendonça Nunes, with F. Otero.
 - **19–24 Jul 2026** · [WCCM-ECCOMAS 2026](https://wccm-eccomas2026.org/), Munich, Germany. *Orientation-dependent degradation for anisotropic phase-field fracture*. Presented by G. Villalta, with F. Otero.
 - **19–24 Jul 2026** · [WCCM-ECCOMAS 2026](https://wccm-eccomas2026.org/), Munich, Germany. *EIFEM as a new preconditioning technique for large scale lattice simulation and optimization*. Presented by R. Rubio, with J. A. Hernández and P. Antolín.
@@ -198,11 +198,11 @@ Talks presented by PhD students and postdocs of the group on joint work.
 **2025**
 
 - **27–31 Oct 2025** · [RICAM Special Semester workshop (poster)](https://www.ricam.oeaw.ac.at/specsem/specsem2025/workshop2/), Linz, Austria. *Additive manufacturing constraints in topology optimization*. Presented by J. A. Torres.
-- **9–11 Jul 2025** · [MATCOMP 2025](https://matcomp2025.cimne.com/), Barcelona, Spain. *Definition of shell-like reduced-order models for studying laminated composite structures with discontinuities*. Presented by F. Turon, with F. Otero and X. Martínez.
-- **9–11 Jul 2025** · [MATCOMP 2025](https://matcomp2025.cimne.com/), Barcelona, Spain. *Non-linear filtering for local minimum length and overhang control in topology optimization*. Presented by J. A. Torres, with M. Esmail and F. Otero.
+- **8–10 Jul 2025** · [MATCOMP 2025](https://matcomp2025.cimne.com/), Barcelona, Spain. *Definition of shell-like reduced-order models for studying laminated composite structures with discontinuities*. Presented by F. Turon, with F. Otero and X. Martínez.
+- **8–10 Jul 2025** · [MATCOMP 2025](https://matcomp2025.cimne.com/), Barcelona, Spain. *Non-linear filtering for local minimum length and overhang control in topology optimization*. Presented by J. A. Torres, with M. Esmail and F. Otero.
 - **5 Jun 2025** · CFRAC 2025, Computational Modelling of Fracture and Failure of Materials and Structures, Porto, Portugal. *Enhanced phase-field model: parametrization of void inclusion for material degradation*. Presented by G. Villalta, with F. Otero.
 - **9–11 Jun 2025** · [ADMOS 2025](https://admos2025.cimne.com/), Barcelona, Spain. *Local perimeter and non-linear filtering for controlling minimum length and overhang in topology optimization*. Presented by J. A. Torres, with M. Esmail and F. Otero.
-- **2–4 Jun 2025** · [M2P 2025](https://www.m2p2025.com/M2P2025), Valencia, Spain. Presented by R. Rubio.
+- **4–6 Jun 2025** · M2P 2025, Valencia, Spain. *Preconditioning iterative solvers via reduced-order modelling for the simulation of lattice structures*. Presented by R. Rubio, with J. A. Hernández.
 - **25–28 May 2025** · COUPLED 2025, ECCOMAS thematic conference, Villasimius, Italy. *Local perimeter and non-linear filtering for minimum length and overhang control in topology optimization*. Presented by J. A. Torres, with M. Esmail and F. Otero.
 - **30–31 Jan 2025** · [1st GIMC–SEMNI joint workshop](https://gimc.semni.org/), Barcelona, Spain. *Definition of shell-like reduced-order models compatible with classical shell theories*. Presented by F. Turon, with F. Otero and X. Martínez.
 - **22 Jan 2025** · LaCàN seminar, UPC, Barcelona, Spain. *Preconditioning iterative solvers via reduced-order modelling*. Presented by R. Rubio.
