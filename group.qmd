@@ -88,7 +88,7 @@ Additive manufacturing constraints in topology optimization using a perimeter fu
 
 **Former PhD members.** Ton Creus Costa (hyperelastic metamaterials, with E. Comellas, 2024–25) and Juan Sebastián Castaño Franco (topological derivative for flexible materials, 2025).
 
-## Visitors and interns
+## Visitors
 
 ::: {.people-grid}
 
@@ -116,14 +116,6 @@ Master thesis: nonlinear filters for topology optimization<br>
 [TU Munich · 2024]{.meta}
 :::
 
-::: {.person-card}
-[JF]{.initials}
-
-**Jules Fossey**<br>
-Internship: Chambolle–Pock methods for perimeter<br>
-[2026–27]{.meta}
-:::
-
 :::
 
 ## Internships
@@ -131,6 +123,14 @@ Internship: Chambolle–Pock methods for perimeter<br>
 Students who joined the group for an internship, mostly at CIMNE and UPC.
 
 ::: {.people-grid}
+
+::: {.person-card}
+[JF]{.initials}
+
+**Jules Fossey**<br>
+Internship: Chambolle–Pock methods for perimeter<br>
+[2026–27]{.meta}
+:::
 
 ::: {.person-card}
 [JD]{.initials}
