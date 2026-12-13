@@ -592,7 +592,7 @@ Same start and end, two objectives: minimum fuel against maximum speed.
 - **SALVE** (2027–2029, MSCA Postdoctoral Fellowship of F. Ramírez): 3D thermo-structural topology optimization of battery enclosures. Supervisor.
 - **Singular Aircraft** (2025–2027, MMS and its second phase): trajectory optimization, mission management and autopilot for UAVs. Co-PI with E. Comellas and F. Otero.
 - **Nucleus-0** (2026, Singular Power): feasibility study of a thorium accelerator-driven subcritical reactor. Work package coordinator.
-- **Addicraft** (2026): exclusive licence of the CAMMS topology optimization know-how. Co-PI with F. Otero.
+- **Addicraft** (2026): licence of the CAMMS topology optimization know-how. Co-PI with F. Otero.
 
 Past projects (ESA TopSat, MSCA MADAM, ShapeBif, ERC COMP-DES-MAT, H2020 ExaQUte, FIBREGY, ANR SHAPO, among others) are listed in the [CV](cv.qmd#grants).
 

@@ -39,9 +39,9 @@ The Marie Curie years in Paris (2018–2021), with the MMOF group of Grégoire A
 
 - FLEXION, AEI–DFG bilateral (PCI2024-155060-2), with A. Laurain, 2024–2027.
 - TOMAT, MCIU/AEI (PID2023-153213NA-I00), with F. Otero, 2024–2027.
-- Singular Aircraft, mission management and trajectory optimization (MMS and second phase, within a CDTI pre-commercial procurement), co-PI with E. Comellas and F. Otero, 2025–2027.
+- Singular Aircraft, mission management and trajectory optimization (MMS and second phase), co-PI with E. Comellas and F. Otero, 2025–2027.
 - Nucleus-0, Singular Power, work package coordinator, 2026.
-- Exclusive know-how licence to Addicraft, co-PI with F. Otero, 2026.
+- Know-how licence to Addicraft, co-PI with F. Otero, 2026.
 - TopSat, ESA OSIP, co-PI and CIMNE lead (PI P. Fernandes, INEGI), 2025–2026.
 - ShapeBif, Ministerio de Universidades (NextGenerationEU), Oxford stay, 2022–2023.
 - MADAM, MSCA Individual Fellowship 833092, 2019–2021.

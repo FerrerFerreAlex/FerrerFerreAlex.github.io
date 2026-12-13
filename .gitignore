@@ -4,3 +4,4 @@ _site/
 .DS_Store
 /media/
 tools/__pycache__/
+tools/discord_media.py
