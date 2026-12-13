@@ -18,14 +18,14 @@ title: "Curriculum vitae"
 - **Predoctoral researcher**, CIMNE, FPI fellow, 2011–2017.
 
 ::: {.paris-strip}
-![The MMOF group at CMAP, École Polytechnique.](images/paris/mmof-group-cmap.jpg){group="paris"}
+![Lecturing on continuous optimization at the CIMNE Summer School, 2022.](images/teaching/summer-school-2022-board.jpg){group="paris"}
 
-![Grégoire Allaire and Samuel Amstutz at the blackboard.](images/paris/allaire-amstutz-blackboard.jpg){group="paris"}
+![Grégoire Allaire and Samuel Amstutz at the blackboard, Paris.](images/paris/allaire-amstutz-blackboard.jpg){group="paris"}
 
-![The SOFIA metal additive manufacturing consortium.](images/paris/sofia-project-group.jpg){group="paris"}
+![Optimality conditions at the CIMNE Summer School, 2022.](images/teaching/summer-school-2022-pointing.jpg){group="paris"}
 :::
 
-The Marie Curie years in Paris (2018–2021), with the MMOF group of Grégoire Allaire at CMAP and the SOFIA consortium: homogenization, optimal transport, convex optimization and a lot of French.
+The Marie Curie years in Paris (2018–2021), with the MMOF group of Grégoire Allaire at CMAP and the SOFIA consortium: homogenization, optimal transport, convex optimization and a lot of French. The CIMNE Summer School lectures (2022) are on the [Teaching](teaching.qmd) page.
 
 ## Education
 
