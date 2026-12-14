@@ -74,3 +74,6 @@ format:
     smooth-scroll: true
     lightbox: true
     link-external-newwindow: true
+    include-in-header:
+      text: |
+        <script data-goatcounter="https://ferrerferrealex.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
