@@ -134,7 +134,7 @@ Students who joined the group for an internship, mostly at CIMNE and UPC.
 ::: {.people-grid}
 
 ::: {.person-card}
-[JF]{.initials}
+![](images/people/jules-fossey.jpg){fig-alt="Jules Fossey"}
 
 **Jules Fossey**<br>
 Internship: Chambolle–Pock methods for perimeter<br>
@@ -142,7 +142,7 @@ Internship: Chambolle–Pock methods for perimeter<br>
 :::
 
 ::: {.person-card}
-[JD]{.initials}
+![](images/people/jordina-de-juan.jpg){fig-alt="Jordina De Juan Sánchez"}
 
 **Jordina De Juan Sánchez**<br>
 Internship: Nucleus-0 feasibility study (Singular Power)<br>
