@@ -250,3 +250,6 @@ video.media-fixed { width: 100%; aspect-ratio: 16/10; object-fit: contain; backg
 .research-page .video-grid:has(> :nth-child(4):last-child) { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 991px) { .research-page .video-grid:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 575px) { .research-page .video-grid:has(> :nth-child(4):last-child) { grid-template-columns: 1fr; } }
+
+/* page descriptions are for search engines only */
+#title-block-header .description { display: none; }

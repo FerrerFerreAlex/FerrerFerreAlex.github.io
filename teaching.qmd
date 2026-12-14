@@ -1,5 +1,6 @@
 ---
 title: "Teaching"
+description: "Courses, lecture videos and notes by Alex Ferrer on optimization, the finite element method and machine learning."
 ---
 
 ## Current courses (2026–27)
@@ -12,7 +13,7 @@ title: "Teaching"
 ## Previous courses
 
 - Flight Mechanics (responsible), Bachelor in Aerospace Engineering, ESEIAAT-UPC, 2021–2026.
-- Numerical Optimization with applications in Machine Learning and Aeronautical Engineering (responsible; created the course), Bachelor, ESEIAAT-UPC, 2020–2025.
+- Numerical Optimization with applications in Machine Learning and Aeronautical Engineering (responsible; created the course), Bachelor, ESEIAAT-UPC, 2021–2025.
 - Hypersonic Aerodynamics (responsible; created the course), MSc in Aeronautical Engineering, ESEIAAT-UPC, 2023–2025.
 - ENIA: Airspace, Navigation and Infrastructures (responsible), Bachelor, ESEIAAT-UPC, 2024–2025.
 - Aerospace Vehicles (coordinator; created the course), MSc in Aeronautical Engineering, ESEIAAT-UPC, 2014/15–2017/18. Student surveys 4.8–5.0/5.

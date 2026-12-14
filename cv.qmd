@@ -1,5 +1,6 @@
 ---
 title: "Curriculum vitae"
+description: "Curriculum vitae of Alex Ferrer: positions, grants, supervision, teaching and service."
 ---
 
 [Download PDF](files/AlexFerrer_CV.pdf){.btn .btn-outline-primary .btn-sm}

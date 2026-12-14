@@ -1,5 +1,6 @@
 ---
 title: "Talks"
+description: "Invited talks, conference talks, posters and sessions organized by Alex Ferrer since 2013, with slides and videos."
 toc: true
 toc-location: right
 toc-title: "On this page"

@@ -1,5 +1,6 @@
 ---
 title: "News"
+description: "News from Alex Ferrer and his group: papers, talks, defenses, projects and visits."
 ---
 
 What has been going on in the group: defenses, papers, visits, talks and a few other things. Newest first.

@@ -1,5 +1,6 @@
 ---
 title: "Research"
+description: "Research lines of Alex Ferrer: topology optimization, bistable metamaterials, dehomogenization, optimal transport, fracture and reduced-order models."
 toc: true
 body-classes: research-page
 toc-location: right
@@ -95,7 +96,7 @@ The printed lattice, pulled open by hand: the rotating units deploy together.
 [Printed]{.compare-tag .printed}
 
 ```{=html}
-<video src="images/bistable/printed-rotating-lattice-compress.mp4" autoplay muted loop playsinline preload="metadata"></video>
+<video src="images/bistable/printed-rotating-lattice-compress.mp4" poster="images/bistable/printed-rotating-lattice-compress.jpg" autoplay muted loop playsinline preload="metadata"></video>
 ```
 A printed lattice of rotating cells, compressed by hand.
 :::
@@ -230,25 +231,25 @@ The same 3D cantilever optimized for compliance alone, and with total or relativ
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-6}
 ```{=html}
-<video src="images/sims/topopt/perimeter-compliance.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
+<video src="images/sims/topopt/perimeter-compliance.mp4" poster="images/sims/topopt/perimeter-compliance.jpg" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
 ```
 [Compliance only.]{.meta}
 :::
 ::: {.g-col-12 .g-col-md-6}
 ```{=html}
-<video src="images/sims/topopt/perimeter-total.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
+<video src="images/sims/topopt/perimeter-total.mp4" poster="images/sims/topopt/perimeter-total.jpg" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
 ```
 [With total perimeter.]{.meta}
 :::
 ::: {.g-col-12 .g-col-md-6}
 ```{=html}
-<video src="images/sims/topopt/perimeter-relative.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
+<video src="images/sims/topopt/perimeter-relative.mp4" poster="images/sims/topopt/perimeter-relative.jpg" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
 ```
 [With relative perimeter.]{.meta}
 :::
 ::: {.g-col-12 .g-col-md-6}
 ```{=html}
-<video src="images/sims/topopt/perimeter-cantileverflat.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
+<video src="images/sims/topopt/perimeter-cantileverflat.mp4" poster="images/sims/topopt/perimeter-cantileverflat.jpg" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
 ```
 [Thin-plate cantilever with perimeter.]{.meta}
 :::
@@ -417,13 +418,13 @@ Minimizing the maximum stress, rather than compliance, asks the microstructure t
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-6}
 ```{=html}
-<video src="images/stress/stress-cantilever-superellipse-stressnorm.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
+<video src="images/stress/stress-cantilever-superellipse-stressnorm.mp4" poster="images/stress/stress-cantilever-superellipse-stressnorm.jpg" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
 ```
 [Stress-norm minimization of a cantilever with super-ellipse microstructures.]{.meta}
 :::
 ::: {.g-col-12 .g-col-md-6}
 ```{=html}
-<video src="images/stress/stress-arch-superellipse-stressnorm.mp4" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
+<video src="images/stress/stress-arch-superellipse-stressnorm.mp4" poster="images/stress/stress-arch-superellipse-stressnorm.jpg" autoplay muted loop playsinline preload="metadata" class="media-fixed"></video>
 ```
 [The same for an arch, with G. Allaire.]{.meta}
 :::

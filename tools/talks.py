@@ -161,6 +161,7 @@ def section(rows, group=False):
 n_talks = sum(1 for r in INVITED + CONFERENCE if "upcoming" not in r[-1])
 page = f"""---
 title: "Talks"
+description: "Invited talks, conference talks, posters and sessions organized by Alex Ferrer since 2013, with slides and videos."
 toc: true
 toc-location: right
 toc-title: "On this page"

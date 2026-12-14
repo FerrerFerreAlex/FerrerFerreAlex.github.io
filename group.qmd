@@ -1,5 +1,6 @@
 ---
 title: "Group"
+description: "PhD students, postdocs, visitors, interns and theses supervised by Alex Ferrer at UPC and CIMNE."
 ---
 
 I supervise PhD, Master's and Bachelor's students at UPC, within the [CIMNE CAMMS group](https://cimne.com/research/research-clusters/aeronautical-marine-automotive-and-energy-engineering/composites-and-advanced-materials-for-multifunctional-structures/) and [LaCàN](https://www.lacan.upc.edu/). Students work on real research questions, write clean code in [Swan](software.qmd), and quite a few of their theses have become papers, awards and collaborations with companies. Thanks to all of them for the fun along the way!

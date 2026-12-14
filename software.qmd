@@ -1,5 +1,6 @@
 ---
 title: "Software"
+description: "Swan, the open-source MATLAB toolbox for topology optimization, FEM and material design, and related software."
 ---
 
 ## Swan: Topology Optimization Laboratory
