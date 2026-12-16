@@ -10,6 +10,7 @@ s = re.sub(r'\nThe Marie Curie years in Paris.*\n', '\n', s)
 s = re.sub(r" The full list, with slides,.*page\.\n", "\n\n## All talks\n\n" + open(os.path.join(ROOT, "_talks.md")).read(), s)
 s = s.replace('(cv.qmd#grants)', '')
 s = re.sub(r' \{#[a-z-]+\}', '', s)
+s = re.sub(r'\]\(([a-z]+)\.qmd(#[^)]*)?\)', lambda m: '](https://ferrerferrealex.github.io/' + m.group(1) + '.html' + (m.group(2) or '') + ')', s)
 s = re.sub(r'^## ', '# ', s, flags=re.M)
 hdr = f'''---
 title: "Alex Ferrer"
