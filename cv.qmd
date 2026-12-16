@@ -26,7 +26,6 @@ description: "Curriculum vitae of Alex Ferrer: positions, grants, supervision, t
 ![Grégoire Allaire and Samuel Amstutz at the blackboard, Paris.](images/paris/allaire-amstutz-blackboard.jpg){group="paris"}
 :::
 
-The Marie Curie years in Paris (2018–2021), with the MMOF group of [Grégoire Allaire](http://www.cmap.polytechnique.fr/~allaire/) at [CMAP](https://www.cmap.polytechnique.fr/) and the SOFIA consortium: homogenization, optimal transport, convex optimization and a lot of French. The [CIMNE Summer School](https://csums2022.cimne.com/) lectures (2022) are on the [Teaching](teaching.qmd) page.
 
 ## Education
 
