@@ -7,14 +7,14 @@ description: "Curriculum vitae of Alex Ferrer: positions, grants, supervision, t
 
 ## Positions
 
-- **Associate Professor** (Professor Agregat, permanent), Universitat Politècnica de Catalunya, since Sep 2023. Department of Civil and Environmental Engineering (DECA), Applied Mathematics and Statistics section, Escola de Camins, since Sep 2026; previously Department of Physics, Aeronautics section (ESEIAAT).
-- **Researcher at CIMNE**, CAMMS group, since 2021.
+- **Associate Professor** (Professor Agregat, permanent), [Universitat Politècnica de Catalunya](https://www.upc.edu/en), since Sep 2023. Department of Civil and Environmental Engineering ([DECA](https://deca.upc.edu/en)), Applied Mathematics and Statistics section, [Escola de Camins](https://camins.upc.edu/en), since Sep 2026; previously [Department of Physics](https://fisica.upc.edu/en), Aeronautics section ([ESEIAAT](https://eseiaat.upc.edu/es)).
+- **Researcher at [CIMNE](https://www.cimne.com/)**, [CAMMS group](https://cimne.com/research/research-clusters/aeronautical-marine-automotive-and-energy-engineering/composites-and-advanced-materials-for-multifunctional-structures/), since 2021.
 - **Member of [LaCàN](https://www.lacan.upc.edu/)** (Laboratori de Càlcul Numèric, UPC), since 2026.
 - **Serra Húnter Lecturer**, UPC, Department of Physics, 2021–2023.
-- **Sponsored researcher**, Mathematical Institute, University of Oxford, with P. Farrell, 2022–2023 (Ministerio de Universidades, NextGenerationEU).
-- **Marie Skłodowska-Curie fellow**, CMAP, École Polytechnique, with G. Allaire, 2019–2021.
+- **Sponsored researcher**, Mathematical Institute, University of Oxford, with [P. Farrell](https://pefarrell.org/), 2022–2023 (Ministerio de Universidades, NextGenerationEU).
+- **Marie Skłodowska-Curie fellow**, [CMAP](https://www.cmap.polytechnique.fr/), École Polytechnique, with [G. Allaire](http://www.cmap.polytechnique.fr/~allaire/), 2019–2021.
 - **TecnioSpring Marie Curie COFUND fellow**, 2018–2019.
-- **Postdoctoral researcher**, LSSC/FEMPAR group (S. Badia), UPC, HPC for topology optimization, 2017–2018.
+- **Postdoctoral researcher**, LSSC/FEMPAR group ([S. Badia](https://santiagobadia.github.io/)), UPC, HPC for topology optimization, 2017–2018.
 - **Adjunct lecturer** (Professor Associat), UPC, 2015–2018.
 - **Predoctoral researcher**, CIMNE, FPI fellow, 2011–2017.
 
@@ -26,11 +26,11 @@ description: "Curriculum vitae of Alex Ferrer: positions, grants, supervision, t
 ![Grégoire Allaire and Samuel Amstutz at the blackboard, Paris.](images/paris/allaire-amstutz-blackboard.jpg){group="paris"}
 :::
 
-The Marie Curie years in Paris (2018–2021), with the MMOF group of Grégoire Allaire at CMAP and the SOFIA consortium: homogenization, optimal transport, convex optimization and a lot of French. The CIMNE Summer School lectures (2022) are on the [Teaching](teaching.qmd) page.
+The Marie Curie years in Paris (2018–2021), with the MMOF group of [Grégoire Allaire](http://www.cmap.polytechnique.fr/~allaire/) at [CMAP](https://www.cmap.polytechnique.fr/) and the SOFIA consortium: homogenization, optimal transport, convex optimization and a lot of French. The [CIMNE Summer School](https://csums2022.cimne.com/) lectures (2022) are on the [Teaching](teaching.qmd) page.
 
 ## Education
 
-- **PhD in Computational Mechanics**, UPC, 2017, cum laude, European Doctorate. Multiscale topology optimization, supervised by J. Oliver and J. C. Cante ([thesis](https://futur.upc.edu/21128683)). Research stay with S. Amstutz, Université d'Avignon, 2016.
+- **PhD in Computational Mechanics**, UPC, 2017, cum laude, European Doctorate. Multiscale topology optimization, supervised by J. Oliver and J. C. Cante ([thesis](https://futur.upc.edu/21128683)). Research stay with [S. Amstutz](https://samuelamstutz.wordpress.com/), [Université d'Avignon](https://univ-avignon.fr/), 2016.
 - **MSc in Personal Development and Leadership**, Universitat de Barcelona, 2016.
 - **Aeronautical Engineering**, Universidad de Sevilla, 2011.
 
@@ -38,87 +38,87 @@ The Marie Curie years in Paris (2018–2021), with the MMOF group of Grégoire A
 
 **As principal investigator.**
 
-- FLEXION, AEI–DFG bilateral (PCI2024-155060-2), with A. Laurain, 2024–2027.
-- TOMAT, MCIU/AEI (PID2023-153213NA-I00), with F. Otero, 2024–2027.
-- Singular Aircraft, mission management and trajectory optimization (MMS and second phase), co-PI with E. Comellas and F. Otero, 2025–2027.
+- FLEXION, AEI–DFG bilateral (PCI2024-155060-2), with [A. Laurain](https://www.antoinelaurain.com/), 2024–2027.
+- TOMAT, MCIU/AEI (PID2023-153213NA-I00), with [F. Otero](https://web.cimne.upc.edu/users/fotero/), 2024–2027.
+- [Singular Aircraft](https://singularaircraft.com/en), mission management and trajectory optimization (MMS and second phase), co-PI with [E. Comellas](https://www.lacan.upc.edu/author/ester-comellas/) and [F. Otero](https://web.cimne.upc.edu/users/fotero/), 2025–2027.
 - Nucleus-0, Singular Power, work package coordinator, 2026.
-- Know-how licence to Addicraft, co-PI with F. Otero, 2026.
-- TopSat, ESA OSIP, co-PI and CIMNE lead (PI P. Fernandes, INEGI), 2025–2026.
+- Know-how licence to [Addicraft](https://www.addicrafteng.com/), co-PI with F. Otero, 2026.
+- [TopSat](https://cimne.com/advanced-aeronautical-lightweight-structures/), ESA [OSIP](https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/The_Open_Space_Innovation_Platform_OSIP), co-PI and CIMNE lead (PI P. Fernandes, [INEGI](https://www.inegi.pt/en/)), 2025–2026.
 - ShapeBif, Ministerio de Universidades (NextGenerationEU), Oxford stay, 2022–2023.
-- MADAM, MSCA Individual Fellowship 833092, 2019–2021.
+- [MADAM](https://cordis.europa.eu/project/id/833092), MSCA Individual Fellowship 833092, 2019–2021.
 - MAD4AM, TecnioSpring PLUS Marie Curie COFUND, 2018–2019.
 
-**As postdoc supervisor.** SALVE, MSCA Postdoctoral Fellowship (F. Ramírez), 2027–2029; R. Rubio, postdoctoral researcher, since 2026.
+**As postdoc supervisor.** SALVE, MSCA Postdoctoral Fellowship (F. Ramírez), 2027–2029; [R. Rubio](group.qmd), postdoctoral researcher, since 2026.
 
-**As researcher.** Open Arms II (UPC CCD 2026, PI F. Otero), Open Arms Uno energy optimization (UPC, 2023–), FIBREGY and FIBRE4YARDS (H2020, 2021–2024), SOFCAST (RTI2018-096898-B-I00, 2019–2022), ROM (2012–2014, 2019–2022), SOFIA (French AM consortium, 2018–2021), SHAPO (ANR-18-CE40-0013, 2018–2020), ExaQUte (H2020 FET 800898, 2017–2021), COMP-DES-MAT (ERC Advanced Grant, 2014–2018).
+**As researcher.** Open Arms II (UPC [CCD](https://ccd.upc.edu/ca) 2026, PI F. Otero), [Open Arms Uno energy optimization](https://www.upc.edu/en/press-room/news/the-fnb-contributes-innovative-technology-to-reduce-fuel-consumption-on-the-open-arms-rescue-vessel) (UPC, 2023–), [FIBREGY](https://cordis.europa.eu/project/id/952966) and [FIBRE4YARDS](https://fibre4yards.eu/) (H2020, 2021–2024), SOFCAST (RTI2018-096898-B-I00, 2019–2022), ROM (2012–2014, 2019–2022), SOFIA (French AM consortium, 2018–2021), [SHAPO](https://anr.fr/Project-ANR-18-CE40-0013) (ANR-18-CE40-0013, 2018–2020), [ExaQUte](https://cordis.europa.eu/project/id/800898) (H2020 FET 800898, 2017–2021), [COMP-DES-MAT](https://cordis.europa.eu/project/id/320815) (ERC Advanced Grant, 2014–2018).
 
 ## Awards and distinctions
 
-- Supervisor of a finalist of the Robert J. Melosh Medal Competition (A. J. Bertrán), Duke University, 2026.
-- R3 certification as established researcher, Spanish State Research Agency, 2023.
+- Supervisor of a finalist of the [Robert J. Melosh Medal Competition](https://cee.duke.edu/about/awards/melosh/) ([A. J. Bertrán](group.qmd#masters-and-bachelors-theses)), Duke University, 2026.
+- R3 certification as established researcher, [Spanish State Research Agency](https://www.aei.gob.es/), 2023.
 - IV UPC Social Commitment Award, Open Arms Uno project, 2023.
-- AQU research accreditation (Professor Agregat), 2021.
+- [AQU](https://www.aqu.cat/en) research accreditation (Professor Agregat), 2021.
 - Serra Húnter fellowship, 2021.
 - Marie Skłodowska-Curie Individual Fellowship, 2019; Hadamard fellowship, 2018 (declined); TecnioSpring COFUND fellowship, 2018; FPI fellowship, 2012.
-- SIMP-ALL among the top-10 most downloaded papers of IJNME, 2018 and 2020.
-- JEC Innovation Award to the FIBRE4YARDS consortium (H2020), collected at JEC World, Paris, 2025.
+- [SIMP-ALL](https://doi.org/10.1002/nme.6140) among the top-10 most downloaded papers of IJNME, 2018 and 2020.
+- JEC Innovation Award to the [FIBRE4YARDS](https://fibre4yards.eu/) consortium (H2020), collected at [JEC World](https://www.jec-world.events/), Paris, 2025.
 - Supervisor of the second-prize best Master's thesis in aeronautics (COIAE), 2018 ([press](https://actualidadaeroespacial.com/25323-2/)).
-- Supervisor of a Ministry of Universities research-initiation project (MATNESS, Y. Akhazzan), 2022, and of a Terrassa City Council research fellowship (A. Sorribas), 2022.
+- Supervisor of a Ministry of Universities research-initiation project (MATNESS, [Y. Akhazzan](group.qmd#masters-and-bachelors-theses)), 2022, and of a Terrassa City Council research fellowship ([A. Sorribas](group.qmd#masters-and-bachelors-theses)), 2022.
 - Nominated by the Physics Department for the UPC teaching innovation award, 2017.
 
 ## Selected invited talks
 
 - **Keynote**, MECOM 2021, Argentine Congress on Computational Mechanics (online). [Video](https://www.youtube.com/watch?v=byX-h1FdMdQ)
-- *Additive manufacturing constraints in topology optimization.* EPFL, Lausanne, 2025; RICAM Special Semester on design optimization, Linz, 2025.
-- 1st GIMC–SEMNI joint workshop, Barcelona, 2025: *Dehomogenization of structures with spatially varying complex inclusions*.
-- New Frontiers in Homogenization and Fractional Calculus, CRM, Barcelona, 2025.
+- *Additive manufacturing constraints in topology optimization.* [EPFL](https://www.epfl.ch/en/), Lausanne, 2025; [RICAM Special Semester](https://www.ricam.oeaw.ac.at/specsem/specsem2025/workshop2/) on design optimization, Linz, 2025.
+- [1st GIMC–SEMNI joint workshop](https://gimc.semni.org/), Barcelona, 2025: *Dehomogenization of structures with spatially varying complex inclusions*.
+- [New Frontiers in Homogenization and Fractional Calculus](https://www.crm.cat/school-on-new-frontiers-in-homogenization-and-fractional-calculus/), [CRM](https://www.crm.cat/), Barcelona, 2025.
 - *Structural optimization: past and recent advances.* TU Wien, JKU Linz and Oxford PDE group, 2023.
-- *Dehomogenization: a new technique for multiscale topology optimization.* Numerical Analysis Group, Oxford, 2023.
-- *Dehomogenization in stress minimization problems.* ICIAM, Tokyo, 2023; WCSMO-15, Cork, 2023; EUCCO, Heidelberg, 2023; ECCOMAS, Lisbon, 2024; A 3 × 60 tour of optimal design, Autrans, 2024.
+- *Dehomogenization: a new technique for multiscale topology optimization.* [Numerical Analysis Group](https://www.maths.ox.ac.uk/node/62251), Oxford, 2023.
+- *Dehomogenization in stress minimization problems.* [ICIAM](https://iciam2023.org/), Tokyo, 2023; WCSMO-15, Cork, 2023; EUCCO, Heidelberg, 2023; [ECCOMAS](https://eccomas2024.org/), Lisbon, 2024; [A 3 × 60 tour of optimal design](https://membres-ljk.imag.fr/Charles.Dapogny/180.html), Autrans, 2024.
 - *PDE-constrained optimization using homogenization for topology optimization and phase-field fracture.* Math to Product, Valencia, 2025.
 - *Stress minimization for lattice structures.* WCCM-ECCOMAS 2020, MS122 (online, 2021).
-- ANR-SHAPO Shape Optimization days, Grenoble, 2018; CMAP seminar, École Polytechnique, 2018.
+- [ANR-SHAPO Shape Optimization days](http://www.velichkov.it/workshop_shapo.html), Grenoble, 2018; CMAP seminar, École Polytechnique, 2018.
 - Seminars at Universidad de Castilla-La Mancha (2017), Universidade de Lisboa (2017) and Université d'Avignon (2016).
 
 Over forty talks since 2013 (ECCOMAS, WCCM, WCSMO, SIM-AM, COMPLAS, CMN, EUCCO and others). The full list, with slides, posters, sessions organized and talks by the group, is on the [Talks](talks.qmd) page.
 
 ## PhD juries and evaluation panels
 
-- PhD committee, G. Castello de Andrade, IME-USP, São Paulo, 2026.
+- PhD committee, [G. Castello de Andrade](https://www.uni-due.de/mathematik/ag_laurain/andrade.php), [IME-USP](https://www.ime.usp.br/), São Paulo, 2026.
 - PhD committee, G. Boscolo, Università di Padova–UPC, 2026–27.
 - Secretary of the PhD jury of Z. Dar, UPC, 2026; PhD jury of R. Bravo, UPC, 2025; substitute jury member for the PhD theses of M. Dolz Ripollés, UPC, 2026, and M. Castillón, UPM, 2026 (with suitability report).
-- External PhD examiner, C. N. Mallon, Monash University, 2024.
-- PhD jury of P. Fernandes, University of Porto, 2022.
+- External PhD examiner, C. N. Mallon ([thesis](https://bridges.monash.edu/articles/thesis/Multi-physics_Topology_Optimization_with_Applications_to_Swing_Adsorption_Systems/27927147)), Monash University, 2024.
+- PhD jury of [P. Fernandes](group.qmd), University of Porto, 2022.
 - Project juries, MAP511 and PSC (Projet scientifique collectif), École Polytechnique, 2018–19.
 - Research-plan evaluation panels, UPC Applied Mathematics PhD programme, 2024–2026.
 - Expert evaluator for the European Commission (MSCA Postdoctoral Fellowships, since 2022) and the Spanish State Research Agency (AEI, since 2025).
 
 ## Organization
 
-- **HyperTop 2026**, workshop on hyperelastic shape and topology optimization, CIMNE, Barcelona, 2026.
-- **LaCàN seminar series**, UPC and CIMNE, co-organizer with M. Giacomini, M. Aguirre, A. Muixí and D. Codony, from 2027.
-- Mini-symposia on shape and topology optimization at ESMC 2027 (with F. Jouve), SIM-AM 2025, ESMC 2025 (with F. Jouve), CMN 2026, ADMOS 2025, CMN 2024, SIM-AM 2023, M2P 2023, SIAM MS 2020/21, PGMO Days 2019 and CMN 2019.
-- Organizing committee, Math-SOMMa Junior Meeting, CRM, Barcelona, 2024.
-- Scientific committees: MATCOMP 2025, JOFA 4 (Paris, 2019), 22nd UPC final bachelor project award (2021).
-- Scientific organizer of the CIMNE Summer School on Machine Learning, 2022.
+- **[HyperTop 2026](https://hypertop.cimne.com/)**, workshop on hyperelastic shape and topology optimization, CIMNE, Barcelona, 2026.
+- **[LaCàN](https://www.lacan.upc.edu/) seminar series**, UPC and CIMNE, co-organizer with [M. Giacomini](https://www.lacan.upc.edu/author/matteo-giacomini/), M. Aguirre, A. Muixí and D. Codony, from 2027.
+- Mini-symposia on shape and topology optimization at [ESMC 2027](https://esmc2027.sciencesconf.org/) (with [F. Jouve](https://scholar.google.com/citations?user=oTkaqKwAAAAJ)), [SIM-AM 2025](https://sim-am2025.cimne.com/), [ESMC 2025](https://esmc2025.sciencesconf.org/) (with F. Jouve), [CMN 2026](https://cmn2026.semni.org/), [ADMOS 2025](https://admos2025.cimne.com/), [CMN 2024](https://www.ua.pt/en/cmn), [SIM-AM 2023](https://sim-am2023.cimne.com/), M2P 2023, SIAM MS 2020/21, PGMO Days 2019 and CMN 2019.
+- Organizing committee, [Math-SOMMa Junior Meeting](https://www.crm.cat/math-somma-junior-meeting-2024/), [CRM](https://www.crm.cat/), Barcelona, 2024.
+- Scientific committees: [MATCOMP 2025](https://matcomp2025.cimne.com/), JOFA 4 (Paris, 2019), 22nd UPC final bachelor project award (2021).
+- Scientific organizer of the [CIMNE Summer School](https://csums2022.cimne.com/) on Machine Learning, 2022 ([lectures](teaching.qmd)).
 
 ## Service and memberships
 
-- **Executive Commission of SEMNI** (Spanish Society for Numerical Methods in Engineering), since 2025: award committees and liaison with the young members (SEMNIj), including a video-interview series.
-- Co-instructor with E. Comellas of the *Write winning proposals* MSCA course, UPC Doctoral School, since 2026.
-- UPC faculty-selection committees and the MUEA master's restructuring.
+- **Executive Commission of [SEMNI](https://semni.org/)** (Spanish Society for Numerical Methods in Engineering), since 2025: award committees and liaison with the young members (SEMNIj), including a video-interview series.
+- Co-instructor with [E. Comellas](https://www.lacan.upc.edu/author/ester-comellas/) of the [*Write winning proposals*](https://doctorat.upc.edu/en/doctoral-candidates/cross-disciplinary-training/courses/write-winning-proposals-a-hands-on-marie-curie-proposal-writing-course) MSCA course, [UPC Doctoral School](https://doctorat.upc.edu/en), since 2026.
+- UPC faculty-selection committees and the [MUEA](https://eseiaat.upc.edu/ca/estudis/estudis-en-enginyeria-aeroespacial/master-universitari-en-enginyeria-aeronautica) master's restructuring.
 - Referee for CMAME, IJNME, SMO, SICON, Mathematics and Mechanics of Solids, MMAS, Mathematics and Computers in Simulation, Applied Mathematical Modelling, Comptes Rendus Mécanique, Composite Structures, AES, JSV, FEAD and SN Applied Sciences.
-- Member of SEMNI, IACM and ISSMO (since 2016).
+- Member of [SEMNI](https://semni.org/), [IACM](https://www.iacm.info/) and [ISSMO](https://www.issmo.net/) (since 2016).
 - Academic tutor of external internships of ESEIAAT students in industry, 2022–2025.
 
 ## Outreach
 
-- SEMNI video-interview series with leading researchers in computational mechanics (first episode with E. Cueto, Universidad de Zaragoza, 2025).
-- Energy optimization of the humanitarian vessel Open Arms Uno: applied research with social impact, IV UPC Social Commitment Award 2023 ([UPC news](https://www.upc.edu/en/press-room/news/the-fnb-contributes-innovative-technology-to-reduce-fuel-consumption-on-the-open-arms-rescue-vessel)).
-- Talk on CubeSat design with topology optimization at Secpho, the Catalan photonics and deep-tech cluster, 2025.
-- Organizer of the Math-SOMMa Junior Meeting for young mathematicians, CRM, 2024.
+- SEMNI video-interview series with leading researchers in computational mechanics (first episode with [E. Cueto](https://amb.unizar.es/people/elias-cueto/), Universidad de Zaragoza, 2025).
+- Energy optimization of the humanitarian vessel [Open Arms](https://www.openarms.es/en) Uno: applied research with social impact, IV UPC Social Commitment Award 2023 ([UPC news](https://www.upc.edu/en/press-room/news/the-fnb-contributes-innovative-technology-to-reduce-fuel-consumption-on-the-open-arms-rescue-vessel)).
+- Talk on CubeSat design with topology optimization at [Secpho](https://www.secpho.org/), the Catalan photonics and deep-tech cluster, 2025 ([video](https://www.youtube.com/watch?v=N3NHclIc6kE)).
+- Organizer of the [Math-SOMMa Junior Meeting](https://www.crm.cat/math-somma-junior-meeting-2024/) for young mathematicians, CRM, 2024.
 - Supervised theses featured in the press: best Master thesis in aeronautics, 2018 ([Actualidad Aeroespacial](https://actualidadaeroespacial.com/25323-2/)).
-- Physics Department teaching days, UPC (talks on teaching methodology), 2024.
+- [Physics Department teaching days](https://fisica.upc.edu/ca/shared/esdeveniments/programa_jornada_docent_fisica.pdf), UPC (talks on teaching methodology), 2024.
 
 ## Software
 
