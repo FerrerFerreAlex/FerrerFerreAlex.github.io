@@ -7,16 +7,16 @@ description: "Curriculum vitae of Alex Ferrer: positions, grants, supervision, t
 
 ## Positions
 
-- **Associate Professor** (Professor Agregat, permanent), [Universitat Politècnica de Catalunya](https://www.upc.edu/en), since Sep 2023. Department of Civil and Environmental Engineering ([DECA](https://deca.upc.edu/en)), Applied Mathematics and Statistics section, [Escola de Camins](https://camins.upc.edu/en), since Sep 2026; previously [Department of Physics](https://fisica.upc.edu/en), Aeronautics section ([ESEIAAT](https://eseiaat.upc.edu/es)).
-- **Researcher at [CIMNE](https://www.cimne.com/)**, [CAMMS group](https://cimne.com/research/research-clusters/aeronautical-marine-automotive-and-energy-engineering/composites-and-advanced-materials-for-multifunctional-structures/), since 2021.
-- **Member of [LaCàN](https://www.lacan.upc.edu/)** (Laboratori de Càlcul Numèric, UPC), since 2026.
-- **Serra Húnter Lecturer**, UPC, Department of Physics, 2021–2023.
-- **Sponsored researcher**, Mathematical Institute, University of Oxford, with [P. Farrell](https://pefarrell.org/), 2022–2023 (Ministerio de Universidades, NextGenerationEU).
-- **Marie Skłodowska-Curie fellow**, [CMAP](https://www.cmap.polytechnique.fr/), École Polytechnique, with [G. Allaire](http://www.cmap.polytechnique.fr/~allaire/), 2019–2021.
-- **TecnioSpring Marie Curie COFUND fellow**, 2018–2019.
-- **Postdoctoral researcher**, LSSC/FEMPAR group ([S. Badia](https://santiagobadia.github.io/)), UPC, HPC for topology optimization, 2017–2018.
-- **Adjunct lecturer** (Professor Associat), UPC, 2015–2018.
-- **Predoctoral researcher**, CIMNE, FPI fellow, 2011–2017.
+- **2023–** · **Associate Professor** (Professor Agregat, permanent), [Universitat Politècnica de Catalunya](https://www.upc.edu/en). Department of Civil and Environmental Engineering ([DECA](https://deca.upc.edu/en)), Applied Mathematics and Statistics section, [Escola de Camins](https://camins.upc.edu/en), since Sep 2026; previously [Department of Physics](https://fisica.upc.edu/en), Aeronautics section ([ESEIAAT](https://eseiaat.upc.edu/es)).
+- **2021–** · **Researcher at [CIMNE](https://www.cimne.com/)**, [CAMMS group](https://cimne.com/research/research-clusters/aeronautical-marine-automotive-and-energy-engineering/composites-and-advanced-materials-for-multifunctional-structures/).
+- **2026–** · **Member of [LaCàN](https://www.lacan.upc.edu/)** (Laboratori de Càlcul Numèric, UPC).
+- **2022–2023** · **Sponsored researcher**, Mathematical Institute, University of Oxford, with [P. Farrell](https://pefarrell.org/) (Ministerio de Universidades, NextGenerationEU).
+- **2021–2023** · **Serra Húnter Lecturer**, UPC, Department of Physics.
+- **2019–2021** · **Marie Skłodowska-Curie fellow**, [CMAP](https://www.cmap.polytechnique.fr/), École Polytechnique, with [G. Allaire](http://www.cmap.polytechnique.fr/~allaire/).
+- **2018–2019** · **TecnioSpring Marie Curie COFUND fellow**.
+- **2017–2018** · **Postdoctoral researcher**, LSSC/FEMPAR group ([S. Badia](https://santiagobadia.github.io/)), UPC, HPC for topology optimization.
+- **2015–2018** · **Adjunct lecturer** (Professor Associat), UPC.
+- **2011–2017** · **Predoctoral researcher**, CIMNE, FPI fellow.
 
 ::: {.paris-strip}
 ![Lecturing on continuous optimization at the CIMNE Summer School, 2022.](images/teaching/summer-school-2022-board.jpg){group="paris"}
